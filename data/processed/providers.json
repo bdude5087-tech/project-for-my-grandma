@@ -1,8 +1,8 @@
 {
   "meta": {
     "source": "meisim_usa_api",
-    "last_updated": "2026-11-28T08:03:28Z",
-    "plan_count": 450
+    "last_updated": "2026-11-28T20:19:40Z",
+    "plan_count": 502
   },
   "providers": [
     {
@@ -337,7 +337,7 @@
     {
       "name": "MeiSIM",
       "logo": null,
-      "plan_count": 108,
+      "plan_count": 160,
       "country_codes": [
         "ES",
         "FR",
@@ -345,6 +345,7 @@
         "IN",
         "IT",
         "JP",
+        "MX",
         "TH",
         "US",
         "VN"
