@@ -1,8 +1,8 @@
 {
   "meta": {
     "source": "meisim_usa_api",
-    "last_updated": "2026-11-29T07:41:56Z",
-    "plan_count": 502
+    "last_updated": "2026-11-29T20:41:30Z",
+    "plan_count": 499
   },
   "providers": [
     {
@@ -619,7 +619,7 @@
     {
       "name": "TSimTech",
       "logo": "https://meisimusa-backend.vercel.app/img/logo/22bdccd74c78afb6e36cc003",
-      "plan_count": 49,
+      "plan_count": 46,
       "country_codes": [
         "BD",
         "CN",
@@ -639,7 +639,7 @@
         "TW",
         "VN"
       ],
-      "price_min": 3.49,
+      "price_min": 3.99,
       "price_max": 67.99,
       "website_url": "https://www.tsimtech.com"
     },
