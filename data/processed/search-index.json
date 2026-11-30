@@ -1,8 +1,8 @@
 {
   "meta": {
     "source": "meisim_usa_api",
-    "last_updated": "2026-11-29T20:41:30Z",
-    "plan_count": 499
+    "last_updated": "2026-11-30T08:42:27Z",
+    "plan_count": 502
   },
   "destinations": [
     {
@@ -4034,7 +4034,7 @@
       "name": "Thailand",
       "slug": "thailand",
       "url_name": null,
-      "plan_count": 92,
+      "plan_count": 95,
       "provider_count": 9,
       "cheapest_price": 3.49,
       "plans": [
@@ -4286,6 +4286,19 @@
           "value_score": 70
         },
         {
+          "plan_name": "Singapore Malaysia Thailand 20 GB",
+          "provider": "TSimTech",
+          "price": 12.99,
+          "currency": "USD",
+          "data_gb": 20.0,
+          "unlimited": false,
+          "price_per_gb": 0.65,
+          "validity_days": 30,
+          "network": "5G",
+          "hotspot": true,
+          "value_score": 70
+        },
+        {
           "plan_name": "Thailand 20 GB",
           "provider": "RoamVault",
           "price": 13.99,
@@ -4414,6 +4427,19 @@
           "network": "5G",
           "hotspot": true,
           "value_score": 68
+        },
+        {
+          "plan_name": "Singapore Malaysia Thailand 10 GB",
+          "provider": "TSimTech",
+          "price": 7.99,
+          "currency": "USD",
+          "data_gb": 10.0,
+          "unlimited": false,
+          "price_per_gb": 0.8,
+          "validity_days": 30,
+          "network": "5G",
+          "hotspot": true,
+          "value_score": 67
         },
         {
           "plan_name": "Thailand 10 GB",
@@ -4791,6 +4817,19 @@
           "network": "4G",
           "hotspot": true,
           "value_score": 62
+        },
+        {
+          "plan_name": "Singapore Malaysia Thailand 3 GB",
+          "provider": "TSimTech",
+          "price": 3.49,
+          "currency": "USD",
+          "data_gb": 3.0,
+          "unlimited": false,
+          "price_per_gb": 1.16,
+          "validity_days": 7,
+          "network": "5G",
+          "hotspot": true,
+          "value_score": 61
         },
         {
           "plan_name": "Vietnam Plus 3 GB",
