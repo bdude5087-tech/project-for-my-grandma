@@ -1,8 +1,8 @@
 {
   "meta": {
     "source": "meisim_usa_api",
-    "last_updated": "2026-12-06T20:43:17Z",
-    "plan_count": 418
+    "last_updated": "2026-12-07T08:34:59Z",
+    "plan_count": 503
   },
   "providers": [
     {
@@ -337,14 +337,18 @@
     {
       "name": "MeiSIM",
       "logo": null,
-      "plan_count": 76,
+      "plan_count": 160,
       "country_codes": [
         "ES",
         "FR",
         "GB",
+        "IN",
         "IT",
         "JP",
-        "US"
+        "MX",
+        "TH",
+        "US",
+        "VN"
       ],
       "price_min": 2.49,
       "price_max": 288.0,
@@ -653,13 +657,14 @@
     {
       "name": "Ubigi",
       "logo": "https://meisimusa-backend.vercel.app/img/logo/d10f5f51164398df745403c1",
-      "plan_count": 6,
+      "plan_count": 7,
       "country_codes": [
         "AD",
         "AE",
         "AG",
         "AI",
         "AL",
+        "AM",
         "AR",
         "AT",
         "AU",
@@ -668,6 +673,7 @@
         "BA",
         "BB",
         "BE",
+        "BF",
         "BG",
         "BH",
         "BJ",
@@ -680,6 +686,7 @@
         "BS",
         "BW",
         "BY",
+        "BZ",
         "CA",
         "CG",
         "CH",
@@ -689,6 +696,7 @@
         "CN",
         "CO",
         "CR",
+        "CV",
         "CW",
         "CY",
         "CZ",
@@ -719,6 +727,7 @@
         "GP",
         "GR",
         "GT",
+        "GU",
         "GW",
         "GY",
         "HK",
@@ -751,6 +760,7 @@
         "LI",
         "LK",
         "LR",
+        "LS",
         "LT",
         "LU",
         "LV",
@@ -770,10 +780,13 @@
         "MU",
         "MX",
         "MY",
+        "MZ",
+        "NC",
         "NG",
         "NI",
         "NL",
         "NO",
+        "NP",
         "NR",
         "NZ",
         "OM",
@@ -806,6 +819,8 @@
         "SX",
         "SZ",
         "TC",
+        "TD",
+        "TG",
         "TH",
         "TJ",
         "TN",
