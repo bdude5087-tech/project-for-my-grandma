@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "meisim_usa_api",
-    "last_updated": "2026-12-07T08:34:59Z",
+    "last_updated": "2026-12-08T02:18:01Z",
     "plan_count": 503
   },
   "destinations": [
@@ -7222,11 +7222,11 @@
         {
           "plan_name": "Europe 15 GB",
           "provider": "eSIMGo",
-          "price": 12.99,
+          "price": 13.49,
           "currency": "USD",
           "data_gb": 15.0,
           "unlimited": false,
-          "price_per_gb": 0.87,
+          "price_per_gb": 0.9,
           "validity_days": 15,
           "network": "5G",
           "hotspot": true,
@@ -8559,11 +8559,11 @@
         {
           "plan_name": "Europe 15 GB",
           "provider": "eSIMGo",
-          "price": 12.99,
+          "price": 13.49,
           "currency": "USD",
           "data_gb": 15.0,
           "unlimited": false,
-          "price_per_gb": 0.87,
+          "price_per_gb": 0.9,
           "validity_days": 15,
           "network": "5G",
           "hotspot": true,
@@ -11025,11 +11025,11 @@
         {
           "plan_name": "Europe 15 GB",
           "provider": "eSIMGo",
-          "price": 12.99,
+          "price": 13.49,
           "currency": "USD",
           "data_gb": 15.0,
           "unlimited": false,
-          "price_per_gb": 0.87,
+          "price_per_gb": 0.9,
           "validity_days": 15,
           "network": "5G",
           "hotspot": true,
@@ -12531,11 +12531,11 @@
         {
           "plan_name": "Europe 15 GB",
           "provider": "eSIMGo",
-          "price": 12.99,
+          "price": 13.49,
           "currency": "USD",
           "data_gb": 15.0,
           "unlimited": false,
-          "price_per_gb": 0.87,
+          "price_per_gb": 0.9,
           "validity_days": 15,
           "network": "5G",
           "hotspot": true,
