@@ -1,13 +1,13 @@
 {
   "meta": {
     "source": "meisim_usa_api",
-    "last_updated": "2026-12-08T23:38:06Z",
-    "plan_count": 502
+    "last_updated": "2026-12-09T11:41:42Z",
+    "plan_count": 475
   },
   "providers": [
     {
       "name": "3",
-      "logo": "https://meisimusa-backend.vercel.app/img/logo/34cd8d5387a293bce8f96a05",
+      "logo": "https://meisimusa-backend.vercel.app/img/logo/ad4e621cc545f81b9107a591",
       "plan_count": 21,
       "country_codes": [
         "AE",
@@ -116,7 +116,7 @@
     },
     {
       "name": "Airalo",
-      "logo": "https://meisimusa-backend.vercel.app/img/logo/8242b4b5ae840875e6100750",
+      "logo": "https://meisimusa-backend.vercel.app/img/logo/37f49010f8864af63a2da65f",
       "plan_count": 48,
       "country_codes": [
         "AD",
@@ -281,7 +281,7 @@
     },
     {
       "name": "Bouygues",
-      "logo": "https://meisimusa-backend.vercel.app/img/logo/dd0e3be2ca9536bd8374a8e7",
+      "logo": "https://meisimusa-backend.vercel.app/img/logo/6dcbc72c19441a4c43997f05",
       "plan_count": 3,
       "country_codes": [
         "AD",
@@ -325,7 +325,7 @@
     },
     {
       "name": "IIJ",
-      "logo": "https://meisimusa-backend.vercel.app/img/logo/3004c54462bb70c0b3b6a3d0",
+      "logo": "https://meisimusa-backend.vercel.app/img/logo/d2db2e31ccac8a0e6f7347f2",
       "plan_count": 8,
       "country_codes": [
         "JP"
@@ -337,7 +337,7 @@
     {
       "name": "MeiSIM",
       "logo": null,
-      "plan_count": 160,
+      "plan_count": 133,
       "country_codes": [
         "ES",
         "FR",
@@ -345,7 +345,6 @@
         "IN",
         "IT",
         "JP",
-        "MX",
         "TH",
         "US",
         "VN"
@@ -356,7 +355,7 @@
     },
     {
       "name": "NextLink",
-      "logo": "https://meisimusa-backend.vercel.app/img/logo/99d1324bd53a2baa08fe0985",
+      "logo": "https://meisimusa-backend.vercel.app/img/logo/eba7d0454c71b6f98c42ac64",
       "plan_count": 34,
       "country_codes": [
         "AG",
@@ -440,7 +439,7 @@
     },
     {
       "name": "RoamVault",
-      "logo": "https://meisimusa-backend.vercel.app/img/logo/f352c0225f948a9a286863b3",
+      "logo": "https://meisimusa-backend.vercel.app/img/logo/5d5f099b8e30e056959accd4",
       "plan_count": 12,
       "country_codes": [
         "JP",
@@ -453,7 +452,7 @@
     },
     {
       "name": "Sparks",
-      "logo": "https://meisimusa-backend.vercel.app/img/logo/e801a6dc70ec83df8d33e98c",
+      "logo": "https://meisimusa-backend.vercel.app/img/logo/d012f843ac652c615d80228c",
       "plan_count": 83,
       "country_codes": [
         "AD",
@@ -618,7 +617,7 @@
     },
     {
       "name": "TSimTech",
-      "logo": "https://meisimusa-backend.vercel.app/img/logo/22bdccd74c78afb6e36cc003",
+      "logo": "https://meisimusa-backend.vercel.app/img/logo/a5dce99f6caba62d942cc6be",
       "plan_count": 49,
       "country_codes": [
         "BD",
@@ -645,7 +644,7 @@
     },
     {
       "name": "True",
-      "logo": "https://meisimusa-backend.vercel.app/img/logo/f65caaf43d3f1939146a0050",
+      "logo": "https://meisimusa-backend.vercel.app/img/logo/40ae5b21fda1548a57e22b6a",
       "plan_count": 1,
       "country_codes": [
         "TH"
@@ -656,7 +655,7 @@
     },
     {
       "name": "Ubigi",
-      "logo": "https://meisimusa-backend.vercel.app/img/logo/d10f5f51164398df745403c1",
+      "logo": "https://meisimusa-backend.vercel.app/img/logo/6b2d66e25c370537e497a946",
       "plan_count": 6,
       "country_codes": [
         "AD",
@@ -841,7 +840,7 @@
     },
     {
       "name": "Vinaphone",
-      "logo": "https://meisimusa-backend.vercel.app/img/logo/1aaa2c14152291b4f83d1fe5",
+      "logo": "https://meisimusa-backend.vercel.app/img/logo/5ac45ab163c05f5e155c5dd9",
       "plan_count": 4,
       "country_codes": [
         "VN"
@@ -852,7 +851,7 @@
     },
     {
       "name": "eSIMGo",
-      "logo": "https://meisimusa-backend.vercel.app/img/logo/c9c6f45e110ebe00c040d7d3",
+      "logo": "https://meisimusa-backend.vercel.app/img/logo/aa609641b051a9b35fdfbee4",
       "plan_count": 63,
       "country_codes": [
         "AR",
@@ -925,7 +924,7 @@
     },
     {
       "name": "eSIMPlus",
-      "logo": "https://meisimusa-backend.vercel.app/img/logo/9bf2fe0ee79ad7c2f96936b6",
+      "logo": "https://meisimusa-backend.vercel.app/img/logo/61f553c3bd5652a20bee4f82",
       "plan_count": 10,
       "country_codes": [
         "JP"
