@@ -1,9 +1,9 @@
 {
   "meta": {
     "source": "meisim_usa_api",
-    "last_updated": "2026-12-17T06:07:48Z",
+    "last_updated": "2026-12-17T17:57:32Z",
     "plan_count": 502,
-    "flagged_count": 34
+    "flagged_count": 28
   },
   "flagged_records": [
     {
@@ -127,48 +127,6 @@
     },
     {
       "id": "p3:318:702",
-      "provider": "MeiSIM",
-      "reasons": [
-        "no data limit or unlimited flag"
-      ]
-    },
-    {
-      "id": "p3:445:747",
-      "provider": "MeiSIM",
-      "reasons": [
-        "no data limit or unlimited flag"
-      ]
-    },
-    {
-      "id": "p3:445:749",
-      "provider": "MeiSIM",
-      "reasons": [
-        "no data limit or unlimited flag"
-      ]
-    },
-    {
-      "id": "p3:445:750",
-      "provider": "MeiSIM",
-      "reasons": [
-        "no data limit or unlimited flag"
-      ]
-    },
-    {
-      "id": "p3:445:771",
-      "provider": "MeiSIM",
-      "reasons": [
-        "no data limit or unlimited flag"
-      ]
-    },
-    {
-      "id": "p3:445:772",
-      "provider": "MeiSIM",
-      "reasons": [
-        "no data limit or unlimited flag"
-      ]
-    },
-    {
-      "id": "p3:445:799",
       "provider": "MeiSIM",
       "reasons": [
         "no data limit or unlimited flag"
