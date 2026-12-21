@@ -1,89 +1,89 @@
 {
   "meta": {
     "source": "meisim_usa_api",
-    "last_updated": "2026-12-21T05:54:18Z",
-    "plan_count": 306
+    "last_updated": "2026-12-21T21:09:50Z",
+    "plan_count": 431
   },
   "destinations": [
     {
       "country_code": "JP",
-      "plan_count": 88,
-      "provider_count": 8,
-      "cheapest_price": 4.49,
+      "plan_count": 102,
+      "provider_count": 9,
+      "cheapest_price": 3.99,
       "best_value_plan_name": "Japan Premium Unlimited 15 Days",
-      "last_updated": "2026-12-21T05:54:18Z"
+      "last_updated": "2026-12-21T21:09:50Z"
     },
     {
       "country_code": "US",
-      "plan_count": 107,
+      "plan_count": 122,
       "provider_count": 7,
-      "cheapest_price": 3.49,
+      "cheapest_price": 2.99,
       "best_value_plan_name": "Half Global 120 GB Yearly",
-      "last_updated": "2026-12-21T05:54:18Z"
+      "last_updated": "2026-12-21T21:09:50Z"
     },
     {
       "country_code": "IN",
-      "plan_count": 49,
-      "provider_count": 6,
+      "plan_count": 64,
+      "provider_count": 7,
       "cheapest_price": 3.99,
       "best_value_plan_name": "Best World 50 GB 180 Days",
-      "last_updated": "2026-12-21T05:54:18Z"
+      "last_updated": "2026-12-21T21:09:50Z"
     },
     {
       "country_code": "TH",
-      "plan_count": 80,
+      "plan_count": 89,
       "provider_count": 8,
       "cheapest_price": 3.49,
       "best_value_plan_name": "Asia 7 Countries 50 GB",
-      "last_updated": "2026-12-21T05:54:18Z"
+      "last_updated": "2026-12-21T21:09:50Z"
     },
     {
       "country_code": "MX",
-      "plan_count": 50,
-      "provider_count": 6,
+      "plan_count": 57,
+      "provider_count": 7,
       "cheapest_price": 3.99,
       "best_value_plan_name": "Best World 50 GB 180 Days",
-      "last_updated": "2026-12-21T05:54:18Z"
+      "last_updated": "2026-12-21T21:09:50Z"
     },
     {
       "country_code": "GB",
-      "plan_count": 81,
+      "plan_count": 86,
       "provider_count": 7,
-      "cheapest_price": 3.49,
+      "cheapest_price": 2.49,
       "best_value_plan_name": "Half Global 120 GB Yearly",
-      "last_updated": "2026-12-21T05:54:18Z"
+      "last_updated": "2026-12-21T21:09:50Z"
     },
     {
       "country_code": "IT",
-      "plan_count": 79,
+      "plan_count": 87,
       "provider_count": 7,
-      "cheapest_price": 3.49,
+      "cheapest_price": 2.49,
       "best_value_plan_name": "Half Global 120 GB Yearly",
-      "last_updated": "2026-12-21T05:54:18Z"
+      "last_updated": "2026-12-21T21:09:50Z"
     },
     {
       "country_code": "VN",
-      "plan_count": 69,
+      "plan_count": 78,
       "provider_count": 7,
-      "cheapest_price": 3.99,
+      "cheapest_price": 3.53,
       "best_value_plan_name": "Asia 7 Countries 50 GB",
-      "last_updated": "2026-12-21T05:54:18Z"
+      "last_updated": "2026-12-21T21:09:50Z"
     },
     {
       "country_code": "ES",
-      "plan_count": 83,
+      "plan_count": 91,
       "provider_count": 7,
-      "cheapest_price": 3.49,
+      "cheapest_price": 2.49,
       "best_value_plan_name": "Half Global 120 GB Yearly",
-      "last_updated": "2026-12-21T05:54:18Z"
+      "last_updated": "2026-12-21T21:09:50Z"
     },
     {
       "country_code": "FR",
-      "plan_count": 90,
+      "plan_count": 98,
       "provider_count": 7,
-      "cheapest_price": 3.49,
+      "cheapest_price": 2.49,
       "best_value_plan_name": "France 100 GB 360 Days",
-      "last_updated": "2026-12-21T05:54:18Z"
+      "last_updated": "2026-12-21T21:09:50Z"
     }
   ]
 }
