@@ -1,8 +1,8 @@
 {
   "meta": {
     "source": "meisim_usa_api",
-    "last_updated": "2026-12-21T21:09:50Z",
-    "plan_count": 431
+    "last_updated": "2026-12-22T06:51:06Z",
+    "plan_count": 446
   },
   "aggregates": {
     "JP": {
@@ -171,7 +171,7 @@
           "value_score": 71
         }
       ],
-      "last_updated": "2026-12-21T21:09:50Z"
+      "last_updated": "2026-12-22T06:51:06Z"
     },
     "US": {
       "country_code": "US",
@@ -337,7 +337,7 @@
           "value_score": 73
         }
       ],
-      "last_updated": "2026-12-21T21:09:50Z"
+      "last_updated": "2026-12-22T06:51:06Z"
     },
     "IN": {
       "country_code": "IN",
@@ -503,7 +503,7 @@
           "value_score": 71
         }
       ],
-      "last_updated": "2026-12-21T21:09:50Z"
+      "last_updated": "2026-12-22T06:51:06Z"
     },
     "TH": {
       "country_code": "TH",
@@ -670,15 +670,16 @@
           "value_score": 73
         }
       ],
-      "last_updated": "2026-12-21T21:09:50Z"
+      "last_updated": "2026-12-22T06:51:06Z"
     },
     "MX": {
       "country_code": "MX",
-      "plan_count": 57,
-      "provider_count": 7,
+      "plan_count": 72,
+      "provider_count": 8,
       "provider_names": [
         "3",
         "Airalo",
+        "MeiSIM",
         "NextLink",
         "Sparks",
         "TSimTech",
@@ -707,9 +708,9 @@
         "validity_days": 180,
         "network": "4G"
       },
-      "best_value_score": 94,
-      "median_price_per_gb": 4.3,
-      "avg_price_per_gb": 4.5,
+      "best_value_score": 82,
+      "median_price_per_gb": 4.0,
+      "avg_price_per_gb": 4.22,
       "price_range": {
         "min": 3.99,
         "max": 155.99
@@ -725,19 +726,7 @@
           "unlimited": false,
           "validity_days": 180,
           "network": "4G",
-          "value_score": 94
-        },
-        {
-          "plan_name": "LatAm 50 GB",
-          "provider": "eSIMGo",
-          "price": 155.99,
-          "currency": "USD",
-          "data_gb": 50.0,
-          "price_per_gb": 3.12,
-          "unlimited": false,
-          "validity_days": 30,
-          "network": "4G",
-          "value_score": 83
+          "value_score": 82
         },
         {
           "plan_name": "Global 26 GB Yearly",
@@ -749,7 +738,7 @@
           "unlimited": false,
           "validity_days": 365,
           "network": "4G",
-          "value_score": 81
+          "value_score": 75
         },
         {
           "plan_name": "Global Special 20 GB Yearly",
@@ -761,7 +750,7 @@
           "unlimited": false,
           "validity_days": 365,
           "network": "4G",
-          "value_score": 78
+          "value_score": 73
         },
         {
           "plan_name": "Global 13 GB Yearly",
@@ -773,19 +762,19 @@
           "unlimited": false,
           "validity_days": 365,
           "network": "4G",
-          "value_score": 74
+          "value_score": 71
         },
         {
-          "plan_name": "Mexico 30 GB",
-          "provider": "TSimTech",
-          "price": 47.99,
+          "plan_name": "LatAm 50 GB",
+          "provider": "eSIMGo",
+          "price": 155.99,
           "currency": "USD",
-          "data_gb": 30.0,
-          "price_per_gb": 1.6,
+          "data_gb": 50.0,
+          "price_per_gb": 3.12,
           "unlimited": false,
           "validity_days": 30,
           "network": "4G",
-          "value_score": 74
+          "value_score": 71
         },
         {
           "plan_name": "Global Special 10 GB",
@@ -797,46 +786,58 @@
           "unlimited": false,
           "validity_days": 180,
           "network": "4G",
-          "value_score": 72
+          "value_score": 70
         },
         {
-          "plan_name": "Mexico 20 GB",
-          "provider": "TSimTech",
-          "price": 34.99,
+          "plan_name": "Unlimited · 30 days · Mexico",
+          "provider": "MeiSIM",
+          "price": 67.88,
           "currency": "USD",
-          "data_gb": 20.0,
-          "price_per_gb": 1.75,
+          "data_gb": null,
+          "price_per_gb": null,
+          "unlimited": true,
+          "validity_days": 30,
+          "network": "Unknown",
+          "value_score": 70
+        },
+        {
+          "plan_name": "97.66 GB · 30 days · Mexico",
+          "provider": "MeiSIM",
+          "price": 88.58,
+          "currency": "USD",
+          "data_gb": 97.66,
+          "price_per_gb": 0.91,
           "unlimited": false,
           "validity_days": 30,
-          "network": "4G",
+          "network": "Unknown",
           "value_score": 69
         },
         {
-          "plan_name": "Mexico and USA 20 GB",
-          "provider": "NextLink",
-          "price": 44.99,
+          "plan_name": "Unlimited · 10 days · Mexico",
+          "provider": "MeiSIM",
+          "price": 23.92,
           "currency": "USD",
-          "data_gb": 20.0,
-          "price_per_gb": 2.25,
-          "unlimited": false,
-          "validity_days": 30,
-          "network": "4G",
-          "value_score": 68
+          "data_gb": null,
+          "price_per_gb": null,
+          "unlimited": true,
+          "validity_days": 10,
+          "network": "Unknown",
+          "value_score": 67
         },
         {
-          "plan_name": "Latin America 20 GB",
-          "provider": "Airalo",
-          "price": 54.99,
+          "plan_name": "Unlimited · 15 days · Mexico",
+          "provider": "MeiSIM",
+          "price": 35.35,
           "currency": "USD",
-          "data_gb": 20.0,
-          "price_per_gb": 2.75,
-          "unlimited": false,
-          "validity_days": 30,
-          "network": "4G",
-          "value_score": 68
+          "data_gb": null,
+          "price_per_gb": null,
+          "unlimited": true,
+          "validity_days": 15,
+          "network": "Unknown",
+          "value_score": 67
         }
       ],
-      "last_updated": "2026-12-21T21:09:50Z"
+      "last_updated": "2026-12-22T06:51:06Z"
     },
     "GB": {
       "country_code": "GB",
@@ -1002,7 +1003,7 @@
           "value_score": 77
         }
       ],
-      "last_updated": "2026-12-21T21:09:50Z"
+      "last_updated": "2026-12-22T06:51:06Z"
     },
     "IT": {
       "country_code": "IT",
@@ -1168,7 +1169,7 @@
           "value_score": 77
         }
       ],
-      "last_updated": "2026-12-21T21:09:50Z"
+      "last_updated": "2026-12-22T06:51:06Z"
     },
     "VN": {
       "country_code": "VN",
@@ -1334,7 +1335,7 @@
           "value_score": 73
         }
       ],
-      "last_updated": "2026-12-21T21:09:50Z"
+      "last_updated": "2026-12-22T06:51:06Z"
     },
     "ES": {
       "country_code": "ES",
@@ -1500,7 +1501,7 @@
           "value_score": 77
         }
       ],
-      "last_updated": "2026-12-21T21:09:50Z"
+      "last_updated": "2026-12-22T06:51:06Z"
     },
     "FR": {
       "country_code": "FR",
@@ -1666,7 +1667,7 @@
           "value_score": 79
         }
       ],
-      "last_updated": "2026-12-21T21:09:50Z"
+      "last_updated": "2026-12-22T06:51:06Z"
     }
   }
 }
