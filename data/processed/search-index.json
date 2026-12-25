@@ -1,8 +1,8 @@
 {
   "meta": {
     "source": "meisim_usa_api",
-    "last_updated": "2026-12-25T06:27:50Z",
-    "plan_count": 394
+    "last_updated": "2026-12-25T18:50:41Z",
+    "plan_count": 446
   },
   "destinations": [
     {
@@ -10,7 +10,7 @@
       "name": "Japan",
       "slug": "japan",
       "url_name": null,
-      "plan_count": 94,
+      "plan_count": 102,
       "provider_count": 9,
       "cheapest_price": 3.99,
       "plans": [
@@ -366,6 +366,19 @@
           "value_score": 67
         },
         {
+          "plan_name": "Unlimited · 10 days · Japan",
+          "provider": "MeiSIM",
+          "price": 22.38,
+          "currency": "USD",
+          "data_gb": null,
+          "unlimited": true,
+          "price_per_gb": null,
+          "validity_days": 10,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 67
+        },
+        {
           "plan_name": "China Korea Japan 25 GB",
           "provider": "TSimTech",
           "price": 23.99,
@@ -389,6 +402,19 @@
           "validity_days": 30,
           "network": "5G",
           "hotspot": true,
+          "value_score": 67
+        },
+        {
+          "plan_name": "Unlimited · 15 days · Japan",
+          "provider": "MeiSIM",
+          "price": 33.14,
+          "currency": "USD",
+          "data_gb": null,
+          "unlimited": true,
+          "price_per_gb": null,
+          "validity_days": 15,
+          "network": "Unknown",
+          "hotspot": false,
           "value_score": 67
         },
         {
@@ -431,6 +457,19 @@
           "value_score": 66
         },
         {
+          "plan_name": "Unlimited · 5 days · Japan",
+          "provider": "MeiSIM",
+          "price": 12.13,
+          "currency": "USD",
+          "data_gb": null,
+          "unlimited": true,
+          "price_per_gb": null,
+          "validity_days": 5,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 66
+        },
+        {
           "plan_name": "Japan 15 GB",
           "provider": "TSimTech",
           "price": 12.99,
@@ -454,6 +493,19 @@
           "validity_days": 30,
           "network": "5G",
           "hotspot": true,
+          "value_score": 66
+        },
+        {
+          "plan_name": "Unlimited · 7 days · Japan",
+          "provider": "MeiSIM",
+          "price": 15.92,
+          "currency": "USD",
+          "data_gb": null,
+          "unlimited": true,
+          "price_per_gb": null,
+          "validity_days": 7,
+          "network": "Unknown",
+          "hotspot": false,
           "value_score": 66
         },
         {
@@ -1107,6 +1159,19 @@
           "value_score": 56
         },
         {
+          "plan_name": "97.66 GB · 30 days · Japan",
+          "provider": "MeiSIM",
+          "price": 92.85,
+          "currency": "USD",
+          "data_gb": 97.66,
+          "unlimited": false,
+          "price_per_gb": 0.95,
+          "validity_days": 30,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 55
+        },
+        {
           "plan_name": "Best World 1 GB",
           "provider": "Ubigi",
           "price": 8.99,
@@ -1183,6 +1248,45 @@
           "network": "4G",
           "hotspot": true,
           "value_score": 50
+        },
+        {
+          "plan_name": "48.83 GB · 30 days · Japan",
+          "provider": "MeiSIM",
+          "price": 59.06,
+          "currency": "USD",
+          "data_gb": 48.83,
+          "unlimited": false,
+          "price_per_gb": 1.21,
+          "validity_days": 30,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 50
+        },
+        {
+          "plan_name": "19.53 GB · 30 days · Japan",
+          "provider": "MeiSIM",
+          "price": 23.65,
+          "currency": "USD",
+          "data_gb": 19.53,
+          "unlimited": false,
+          "price_per_gb": 1.21,
+          "validity_days": 30,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 46
+        },
+        {
+          "plan_name": "9.77 GB · 30 days · Japan",
+          "provider": "MeiSIM",
+          "price": 14.91,
+          "currency": "USD",
+          "data_gb": 9.77,
+          "unlimited": false,
+          "price_per_gb": 1.53,
+          "validity_days": 30,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 45
         },
         {
           "plan_name": "4.88 GB · 30 days · Japan",
@@ -1677,19 +1781,6 @@
           "value_score": 68
         },
         {
-          "plan_name": "USA 20 GB",
-          "provider": "Airalo",
-          "price": 37.0,
-          "currency": "USD",
-          "data_gb": 20.0,
-          "unlimited": false,
-          "price_per_gb": 1.85,
-          "validity_days": 30,
-          "network": "5G",
-          "hotspot": true,
-          "value_score": 68
-        },
-        {
           "plan_name": "Europe and USA 12 GB",
           "provider": "Sparks",
           "price": 12.99,
@@ -1898,19 +1989,6 @@
           "value_score": 65
         },
         {
-          "plan_name": "USA 10 GB",
-          "provider": "Airalo",
-          "price": 23.0,
-          "currency": "USD",
-          "data_gb": 10.0,
-          "unlimited": false,
-          "price_per_gb": 2.3,
-          "validity_days": 30,
-          "network": "5G",
-          "hotspot": true,
-          "value_score": 65
-        },
-        {
           "plan_name": "Canada and USA 10 GB",
           "provider": "Sparks",
           "price": 29.99,
@@ -1976,32 +2054,6 @@
           "value_score": 64
         },
         {
-          "plan_name": "USA 3 GB",
-          "provider": "Airalo",
-          "price": 9.0,
-          "currency": "USD",
-          "data_gb": 3.0,
-          "unlimited": false,
-          "price_per_gb": 3.0,
-          "validity_days": 30,
-          "network": "5G",
-          "hotspot": true,
-          "value_score": 64
-        },
-        {
-          "plan_name": "USA 5 GB",
-          "provider": "Airalo",
-          "price": 14.0,
-          "currency": "USD",
-          "data_gb": 5.0,
-          "unlimited": false,
-          "price_per_gb": 2.8,
-          "validity_days": 30,
-          "network": "5G",
-          "hotspot": true,
-          "value_score": 64
-        },
-        {
           "plan_name": "Canada and USA 5 GB",
           "provider": "Sparks",
           "price": 16.99,
@@ -2054,19 +2106,6 @@
           "value_score": 63
         },
         {
-          "plan_name": "USA 5 GB 50 Minutes",
-          "provider": "Airalo",
-          "price": 19.49,
-          "currency": "USD",
-          "data_gb": 5.0,
-          "unlimited": false,
-          "price_per_gb": 3.9,
-          "validity_days": 30,
-          "network": "5G",
-          "hotspot": true,
-          "value_score": 63
-        },
-        {
           "plan_name": "Global Special 5 GB",
           "provider": "Sparks",
           "price": 23.49,
@@ -2075,6 +2114,19 @@
           "unlimited": false,
           "price_per_gb": 4.7,
           "validity_days": 60,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 63
+        },
+        {
+          "plan_name": "USA 20 GB",
+          "provider": "Airalo",
+          "price": 37.0,
+          "currency": "USD",
+          "data_gb": 20.0,
+          "unlimited": false,
+          "price_per_gb": 1.85,
+          "validity_days": 30,
           "network": "4G",
           "hotspot": true,
           "value_score": 63
@@ -2210,28 +2262,15 @@
           "value_score": 60
         },
         {
-          "plan_name": "USA 2 GB",
+          "plan_name": "USA 10 GB",
           "provider": "Airalo",
-          "price": 7.0,
+          "price": 23.0,
           "currency": "USD",
-          "data_gb": 2.0,
+          "data_gb": 10.0,
           "unlimited": false,
-          "price_per_gb": 3.5,
-          "validity_days": 15,
-          "network": "5G",
-          "hotspot": true,
-          "value_score": 60
-        },
-        {
-          "plan_name": "USA 2 GB 20 Minutes",
-          "provider": "Airalo",
-          "price": 8.99,
-          "currency": "USD",
-          "data_gb": 2.0,
-          "unlimited": false,
-          "price_per_gb": 4.5,
-          "validity_days": 15,
-          "network": "5G",
+          "price_per_gb": 2.3,
+          "validity_days": 30,
+          "network": "4G",
           "hotspot": true,
           "value_score": 60
         },
@@ -2301,6 +2340,32 @@
           "value_score": 59
         },
         {
+          "plan_name": "USA 3 GB",
+          "provider": "Airalo",
+          "price": 9.0,
+          "currency": "USD",
+          "data_gb": 3.0,
+          "unlimited": false,
+          "price_per_gb": 3.0,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 59
+        },
+        {
+          "plan_name": "USA 5 GB",
+          "provider": "Airalo",
+          "price": 14.0,
+          "currency": "USD",
+          "data_gb": 5.0,
+          "unlimited": false,
+          "price_per_gb": 2.8,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 59
+        },
+        {
           "plan_name": "Mexico and USA 5 GB",
           "provider": "NextLink",
           "price": 14.99,
@@ -2366,19 +2431,6 @@
           "value_score": 59
         },
         {
-          "plan_name": "USA 1 GB 10 Minutes",
-          "provider": "Airalo",
-          "price": 4.99,
-          "currency": "USD",
-          "data_gb": 1.0,
-          "unlimited": false,
-          "price_per_gb": 4.99,
-          "validity_days": 7,
-          "network": "5G",
-          "hotspot": true,
-          "value_score": 58
-        },
-        {
           "plan_name": "Mexico and USA 3 GB",
           "provider": "NextLink",
           "price": 10.49,
@@ -2399,6 +2451,19 @@
           "data_gb": 3.0,
           "unlimited": false,
           "price_per_gb": 4.0,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 58
+        },
+        {
+          "plan_name": "USA 5 GB 50 Minutes",
+          "provider": "Airalo",
+          "price": 19.49,
+          "currency": "USD",
+          "data_gb": 5.0,
+          "unlimited": false,
+          "price_per_gb": 3.9,
           "validity_days": 30,
           "network": "4G",
           "hotspot": true,
@@ -2522,6 +2587,19 @@
           "value_score": 56
         },
         {
+          "plan_name": "USA 2 GB",
+          "provider": "Airalo",
+          "price": 7.0,
+          "currency": "USD",
+          "data_gb": 2.0,
+          "unlimited": false,
+          "price_per_gb": 3.5,
+          "validity_days": 15,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 55
+        },
+        {
           "plan_name": "Mexico and USA 2 GB",
           "provider": "NextLink",
           "price": 7.49,
@@ -2529,6 +2607,19 @@
           "data_gb": 2.0,
           "unlimited": false,
           "price_per_gb": 3.75,
+          "validity_days": 15,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 55
+        },
+        {
+          "plan_name": "USA 2 GB 20 Minutes",
+          "provider": "Airalo",
+          "price": 8.99,
+          "currency": "USD",
+          "data_gb": 2.0,
+          "unlimited": false,
+          "price_per_gb": 4.5,
           "validity_days": 15,
           "network": "4G",
           "hotspot": true,
@@ -2659,6 +2750,19 @@
           "data_gb": 1.0,
           "unlimited": false,
           "price_per_gb": 4.49,
+          "validity_days": 7,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 53
+        },
+        {
+          "plan_name": "USA 1 GB 10 Minutes",
+          "provider": "Airalo",
+          "price": 4.99,
+          "currency": "USD",
+          "data_gb": 1.0,
+          "unlimited": false,
+          "price_per_gb": 4.99,
           "validity_days": 7,
           "network": "4G",
           "hotspot": true,
@@ -2840,7 +2944,7 @@
       "name": "India",
       "slug": "india",
       "url_name": null,
-      "plan_count": 52,
+      "plan_count": 64,
       "provider_count": 7,
       "cheapest_price": 3.99,
       "plans": [
@@ -2855,7 +2959,7 @@
           "validity_days": 180,
           "network": "4G",
           "hotspot": true,
-          "value_score": 94
+          "value_score": 82
         },
         {
           "plan_name": "Europe Asia and USA 40 GB Yearly",
@@ -2868,7 +2972,7 @@
           "validity_days": 365,
           "network": "4G",
           "hotspot": true,
-          "value_score": 89
+          "value_score": 79
         },
         {
           "plan_name": "APAC 34 GB Yearly",
@@ -2881,7 +2985,7 @@
           "validity_days": 365,
           "network": "4G",
           "hotspot": true,
-          "value_score": 85
+          "value_score": 77
         },
         {
           "plan_name": "Global 26 GB Yearly",
@@ -2894,33 +2998,7 @@
           "validity_days": 365,
           "network": "4G",
           "hotspot": true,
-          "value_score": 81
-        },
-        {
-          "plan_name": "India 30 GB",
-          "provider": "TSimTech",
-          "price": 34.99,
-          "currency": "USD",
-          "data_gb": 30.0,
-          "unlimited": false,
-          "price_per_gb": 1.17,
-          "validity_days": 30,
-          "network": "5G",
-          "hotspot": true,
-          "value_score": 79
-        },
-        {
-          "plan_name": "Asia 15 Countries 30 GB",
-          "provider": "TSimTech",
-          "price": 37.99,
-          "currency": "USD",
-          "data_gb": 30.0,
-          "unlimited": false,
-          "price_per_gb": 1.27,
-          "validity_days": 30,
-          "network": "5G",
-          "hotspot": true,
-          "value_score": 79
+          "value_score": 75
         },
         {
           "plan_name": "Europe Asia and USA 20 GB Yearly",
@@ -2933,20 +3011,7 @@
           "validity_days": 365,
           "network": "4G",
           "hotspot": true,
-          "value_score": 79
-        },
-        {
-          "plan_name": "Global Special 20 GB Yearly",
-          "provider": "Sparks",
-          "price": 67.49,
-          "currency": "USD",
-          "data_gb": 20.0,
-          "unlimited": false,
-          "price_per_gb": 3.37,
-          "validity_days": 365,
-          "network": "4G",
-          "hotspot": true,
-          "value_score": 78
+          "value_score": 74
         },
         {
           "plan_name": "APAC 17 GB Yearly",
@@ -2959,33 +3024,46 @@
           "validity_days": 365,
           "network": "4G",
           "hotspot": true,
-          "value_score": 77
+          "value_score": 73
         },
         {
-          "plan_name": "Asia 15 Countries 20 GB",
-          "provider": "TSimTech",
-          "price": 24.99,
+          "plan_name": "Global Special 20 GB Yearly",
+          "provider": "Sparks",
+          "price": 67.49,
           "currency": "USD",
           "data_gb": 20.0,
           "unlimited": false,
-          "price_per_gb": 1.25,
-          "validity_days": 30,
-          "network": "5G",
+          "price_per_gb": 3.37,
+          "validity_days": 365,
+          "network": "4G",
           "hotspot": true,
-          "value_score": 74
+          "value_score": 73
         },
         {
-          "plan_name": "India 20 GB",
+          "plan_name": "India 30 GB",
           "provider": "TSimTech",
-          "price": 26.49,
+          "price": 34.99,
           "currency": "USD",
-          "data_gb": 20.0,
+          "data_gb": 30.0,
           "unlimited": false,
-          "price_per_gb": 1.32,
+          "price_per_gb": 1.17,
           "validity_days": 30,
           "network": "5G",
           "hotspot": true,
-          "value_score": 74
+          "value_score": 72
+        },
+        {
+          "plan_name": "Asia 15 Countries 30 GB",
+          "provider": "TSimTech",
+          "price": 37.99,
+          "currency": "USD",
+          "data_gb": 30.0,
+          "unlimited": false,
+          "price_per_gb": 1.27,
+          "validity_days": 30,
+          "network": "5G",
+          "hotspot": true,
+          "value_score": 72
         },
         {
           "plan_name": "Global 13 GB Yearly",
@@ -2998,20 +3076,7 @@
           "validity_days": 365,
           "network": "4G",
           "hotspot": true,
-          "value_score": 74
-        },
-        {
-          "plan_name": "India 20 GB",
-          "provider": "Sparks",
-          "price": 44.99,
-          "currency": "USD",
-          "data_gb": 20.0,
-          "unlimited": false,
-          "price_per_gb": 2.25,
-          "validity_days": 30,
-          "network": "5G",
-          "hotspot": true,
-          "value_score": 73
+          "value_score": 71
         },
         {
           "plan_name": "Global Special 10 GB",
@@ -3024,20 +3089,72 @@
           "validity_days": 180,
           "network": "4G",
           "hotspot": true,
-          "value_score": 72
+          "value_score": 70
         },
         {
-          "plan_name": "India 25 GB",
-          "provider": "Ubigi",
-          "price": 39.99,
+          "plan_name": "Unlimited · 30 days · India",
+          "provider": "MeiSIM",
+          "price": 101.04,
           "currency": "USD",
-          "data_gb": 25.0,
-          "unlimited": false,
-          "price_per_gb": 1.6,
+          "data_gb": null,
+          "unlimited": true,
+          "price_per_gb": null,
           "validity_days": 30,
-          "network": "4G",
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 70
+        },
+        {
+          "plan_name": "Asia 15 Countries 20 GB",
+          "provider": "TSimTech",
+          "price": 24.99,
+          "currency": "USD",
+          "data_gb": 20.0,
+          "unlimited": false,
+          "price_per_gb": 1.25,
+          "validity_days": 30,
+          "network": "5G",
           "hotspot": true,
-          "value_score": 71
+          "value_score": 69
+        },
+        {
+          "plan_name": "India 20 GB",
+          "provider": "TSimTech",
+          "price": 26.49,
+          "currency": "USD",
+          "data_gb": 20.0,
+          "unlimited": false,
+          "price_per_gb": 1.32,
+          "validity_days": 30,
+          "network": "5G",
+          "hotspot": true,
+          "value_score": 69
+        },
+        {
+          "plan_name": "India 20 GB",
+          "provider": "Sparks",
+          "price": 44.99,
+          "currency": "USD",
+          "data_gb": 20.0,
+          "unlimited": false,
+          "price_per_gb": 2.25,
+          "validity_days": 30,
+          "network": "5G",
+          "hotspot": true,
+          "value_score": 69
+        },
+        {
+          "plan_name": "97.66 GB · 30 days · India",
+          "provider": "MeiSIM",
+          "price": 138.0,
+          "currency": "USD",
+          "data_gb": 97.66,
+          "unlimited": false,
+          "price_per_gb": 1.41,
+          "validity_days": 30,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 69
         },
         {
           "plan_name": "Asia 15 Countries 10 GB",
@@ -3050,7 +3167,7 @@
           "validity_days": 30,
           "network": "5G",
           "hotspot": true,
-          "value_score": 69
+          "value_score": 67
         },
         {
           "plan_name": "India 10 GB",
@@ -3063,46 +3180,59 @@
           "validity_days": 30,
           "network": "5G",
           "hotspot": true,
-          "value_score": 69
+          "value_score": 67
         },
         {
-          "plan_name": "India 20 GB",
-          "provider": "NextLink",
-          "price": 29.99,
+          "plan_name": "Unlimited · 10 days · India",
+          "provider": "MeiSIM",
+          "price": 35.09,
           "currency": "USD",
-          "data_gb": 20.0,
-          "unlimited": false,
-          "price_per_gb": 1.5,
-          "validity_days": 30,
-          "network": "4G",
-          "hotspot": true,
-          "value_score": 69
+          "data_gb": null,
+          "unlimited": true,
+          "price_per_gb": null,
+          "validity_days": 10,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 67
         },
         {
-          "plan_name": "India 10 GB",
-          "provider": "Sparks",
-          "price": 31.99,
+          "plan_name": "Unlimited · 15 days · India",
+          "provider": "MeiSIM",
+          "price": 52.25,
           "currency": "USD",
-          "data_gb": 10.0,
-          "unlimited": false,
-          "price_per_gb": 3.2,
-          "validity_days": 30,
-          "network": "5G",
-          "hotspot": true,
-          "value_score": 68
+          "data_gb": null,
+          "unlimited": true,
+          "price_per_gb": null,
+          "validity_days": 15,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 67
         },
         {
-          "plan_name": "Europe Asia and USA 20 GB",
-          "provider": "Sparks",
-          "price": 52.99,
+          "plan_name": "Unlimited · 5 days · India",
+          "provider": "MeiSIM",
+          "price": 18.69,
           "currency": "USD",
-          "data_gb": 20.0,
-          "unlimited": false,
-          "price_per_gb": 2.65,
-          "validity_days": 30,
-          "network": "4G",
-          "hotspot": true,
-          "value_score": 68
+          "data_gb": null,
+          "unlimited": true,
+          "price_per_gb": null,
+          "validity_days": 5,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 66
+        },
+        {
+          "plan_name": "Unlimited · 7 days · India",
+          "provider": "MeiSIM",
+          "price": 24.78,
+          "currency": "USD",
+          "data_gb": null,
+          "unlimited": true,
+          "price_per_gb": null,
+          "validity_days": 7,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 66
         },
         {
           "plan_name": "Unlimited · 1 day · India",
@@ -3118,6 +3248,45 @@
           "value_score": 65
         },
         {
+          "plan_name": "Unlimited · 3 days · India",
+          "provider": "MeiSIM",
+          "price": 12.49,
+          "currency": "USD",
+          "data_gb": null,
+          "unlimited": true,
+          "price_per_gb": null,
+          "validity_days": 3,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 65
+        },
+        {
+          "plan_name": "India 10 GB",
+          "provider": "Sparks",
+          "price": 31.99,
+          "currency": "USD",
+          "data_gb": 10.0,
+          "unlimited": false,
+          "price_per_gb": 3.2,
+          "validity_days": 30,
+          "network": "5G",
+          "hotspot": true,
+          "value_score": 65
+        },
+        {
+          "plan_name": "India 25 GB",
+          "provider": "Ubigi",
+          "price": 39.99,
+          "currency": "USD",
+          "data_gb": 25.0,
+          "unlimited": false,
+          "price_per_gb": 1.6,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 65
+        },
+        {
           "plan_name": "India 5 GB",
           "provider": "Sparks",
           "price": 17.99,
@@ -3128,20 +3297,20 @@
           "validity_days": 30,
           "network": "5G",
           "hotspot": true,
-          "value_score": 65
+          "value_score": 64
         },
         {
-          "plan_name": "APAC 12 GB",
-          "provider": "3",
-          "price": 22.99,
+          "plan_name": "India 20 GB",
+          "provider": "NextLink",
+          "price": 29.99,
           "currency": "USD",
-          "data_gb": 12.0,
+          "data_gb": 20.0,
           "unlimited": false,
-          "price_per_gb": 1.92,
+          "price_per_gb": 1.5,
           "validity_days": 30,
           "network": "4G",
           "hotspot": true,
-          "value_score": 65
+          "value_score": 64
         },
         {
           "plan_name": "Asia 15 Countries 5 GB",
@@ -3154,7 +3323,7 @@
           "validity_days": 15,
           "network": "5G",
           "hotspot": true,
-          "value_score": 64
+          "value_score": 63
         },
         {
           "plan_name": "India 5 GB",
@@ -3167,7 +3336,7 @@
           "validity_days": 15,
           "network": "5G",
           "hotspot": true,
-          "value_score": 64
+          "value_score": 63
         },
         {
           "plan_name": "India 3 GB",
@@ -3180,20 +3349,7 @@
           "validity_days": 30,
           "network": "5G",
           "hotspot": true,
-          "value_score": 64
-        },
-        {
-          "plan_name": "India 10 GB",
-          "provider": "NextLink",
-          "price": 19.99,
-          "currency": "USD",
-          "data_gb": 10.0,
-          "unlimited": false,
-          "price_per_gb": 2.0,
-          "validity_days": 30,
-          "network": "4G",
-          "hotspot": true,
-          "value_score": 64
+          "value_score": 63
         },
         {
           "plan_name": "Global Special 5 GB",
@@ -3206,7 +3362,20 @@
           "validity_days": 60,
           "network": "4G",
           "hotspot": true,
-          "value_score": 64
+          "value_score": 63
+        },
+        {
+          "plan_name": "Europe Asia and USA 20 GB",
+          "provider": "Sparks",
+          "price": 52.99,
+          "currency": "USD",
+          "data_gb": 20.0,
+          "unlimited": false,
+          "price_per_gb": 2.65,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 63
         },
         {
           "plan_name": "Asia 15 Countries 3 GB",
@@ -3219,7 +3388,33 @@
           "validity_days": 15,
           "network": "5G",
           "hotspot": true,
-          "value_score": 63
+          "value_score": 62
+        },
+        {
+          "plan_name": "APAC 12 GB",
+          "provider": "3",
+          "price": 22.99,
+          "currency": "USD",
+          "data_gb": 12.0,
+          "unlimited": false,
+          "price_per_gb": 1.92,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 62
+        },
+        {
+          "plan_name": "India 10 GB",
+          "provider": "NextLink",
+          "price": 19.99,
+          "currency": "USD",
+          "data_gb": 10.0,
+          "unlimited": false,
+          "price_per_gb": 2.0,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 61
         },
         {
           "plan_name": "Europe Asia and USA 10 GB",
@@ -3232,46 +3427,7 @@
           "validity_days": 30,
           "network": "4G",
           "hotspot": true,
-          "value_score": 63
-        },
-        {
-          "plan_name": "APAC 7 GB",
-          "provider": "3",
-          "price": 13.99,
-          "currency": "USD",
-          "data_gb": 7.0,
-          "unlimited": false,
-          "price_per_gb": 2.0,
-          "validity_days": 30,
-          "network": "4G",
-          "hotspot": true,
-          "value_score": 62
-        },
-        {
-          "plan_name": "Discover Global 10 GB",
-          "provider": "Airalo",
-          "price": 35.99,
-          "currency": "USD",
-          "data_gb": 10.0,
-          "unlimited": false,
-          "price_per_gb": 3.6,
-          "validity_days": 30,
-          "network": "4G",
-          "hotspot": true,
-          "value_score": 62
-        },
-        {
-          "plan_name": "Best World 10 GB",
-          "provider": "Ubigi",
-          "price": 39.99,
-          "currency": "USD",
-          "data_gb": 10.0,
-          "unlimited": false,
-          "price_per_gb": 4.0,
-          "validity_days": 30,
-          "network": "4G",
-          "hotspot": true,
-          "value_score": 62
+          "value_score": 61
         },
         {
           "plan_name": "India Short Trip",
@@ -3284,42 +3440,42 @@
           "validity_days": 5,
           "network": "5G",
           "hotspot": true,
-          "value_score": 61
+          "value_score": 60
         },
         {
-          "plan_name": "India 5 GB",
-          "provider": "NextLink",
-          "price": 12.99,
+          "plan_name": "APAC 7 GB",
+          "provider": "3",
+          "price": 13.99,
           "currency": "USD",
-          "data_gb": 5.0,
+          "data_gb": 7.0,
           "unlimited": false,
-          "price_per_gb": 2.6,
-          "validity_days": 30,
-          "network": "4G",
-          "hotspot": true,
-          "value_score": 61
-        },
-        {
-          "plan_name": "India 3 GB",
-          "provider": "NextLink",
-          "price": 7.99,
-          "currency": "USD",
-          "data_gb": 3.0,
-          "unlimited": false,
-          "price_per_gb": 2.66,
+          "price_per_gb": 2.0,
           "validity_days": 30,
           "network": "4G",
           "hotspot": true,
           "value_score": 60
         },
         {
-          "plan_name": "Europe Asia and USA 5 GB",
-          "provider": "Sparks",
-          "price": 16.99,
+          "plan_name": "Discover Global 10 GB",
+          "provider": "Airalo",
+          "price": 35.99,
           "currency": "USD",
-          "data_gb": 5.0,
+          "data_gb": 10.0,
           "unlimited": false,
-          "price_per_gb": 3.4,
+          "price_per_gb": 3.6,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 60
+        },
+        {
+          "plan_name": "Best World 10 GB",
+          "provider": "Ubigi",
+          "price": 39.99,
+          "currency": "USD",
+          "data_gb": 10.0,
+          "unlimited": false,
+          "price_per_gb": 4.0,
           "validity_days": 30,
           "network": "4G",
           "hotspot": true,
@@ -3339,6 +3495,45 @@
           "value_score": 59
         },
         {
+          "plan_name": "India 3 GB",
+          "provider": "NextLink",
+          "price": 7.99,
+          "currency": "USD",
+          "data_gb": 3.0,
+          "unlimited": false,
+          "price_per_gb": 2.66,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 59
+        },
+        {
+          "plan_name": "India 5 GB",
+          "provider": "NextLink",
+          "price": 12.99,
+          "currency": "USD",
+          "data_gb": 5.0,
+          "unlimited": false,
+          "price_per_gb": 2.6,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 59
+        },
+        {
+          "plan_name": "Europe Asia and USA 5 GB",
+          "provider": "Sparks",
+          "price": 16.99,
+          "currency": "USD",
+          "data_gb": 5.0,
+          "unlimited": false,
+          "price_per_gb": 3.4,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 59
+        },
+        {
           "plan_name": "Europe Asia and USA 3 GB",
           "provider": "Sparks",
           "price": 11.99,
@@ -3349,7 +3544,7 @@
           "validity_days": 30,
           "network": "4G",
           "hotspot": true,
-          "value_score": 59
+          "value_score": 58
         },
         {
           "plan_name": "Discover Global 5 GB",
@@ -3362,7 +3557,7 @@
           "validity_days": 30,
           "network": "4G",
           "hotspot": true,
-          "value_score": 59
+          "value_score": 58
         },
         {
           "plan_name": "Discover Global 3 GB",
@@ -3375,7 +3570,7 @@
           "validity_days": 30,
           "network": "4G",
           "hotspot": true,
-          "value_score": 58
+          "value_score": 57
         },
         {
           "plan_name": "Global Special 3 GB",
@@ -3388,7 +3583,7 @@
           "validity_days": 30,
           "network": "4G",
           "hotspot": true,
-          "value_score": 58
+          "value_score": 57
         },
         {
           "plan_name": "Best World 3 GB",
@@ -3401,7 +3596,20 @@
           "validity_days": 30,
           "network": "4G",
           "hotspot": true,
-          "value_score": 57
+          "value_score": 56
+        },
+        {
+          "plan_name": "48.83 GB · 30 days · India",
+          "provider": "MeiSIM",
+          "price": 77.96,
+          "currency": "USD",
+          "data_gb": 48.83,
+          "unlimited": false,
+          "price_per_gb": 1.6,
+          "validity_days": 30,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 56
         },
         {
           "plan_name": "Global Special 2 GB",
@@ -3411,19 +3619,6 @@
           "data_gb": 2.0,
           "unlimited": false,
           "price_per_gb": 5.0,
-          "validity_days": 15,
-          "network": "4G",
-          "hotspot": true,
-          "value_score": 55
-        },
-        {
-          "plan_name": "Discover Global 2 GB",
-          "provider": "Airalo",
-          "price": 10.99,
-          "currency": "USD",
-          "data_gb": 2.0,
-          "unlimited": false,
-          "price_per_gb": 5.5,
           "validity_days": 15,
           "network": "4G",
           "hotspot": true,
@@ -3443,19 +3638,6 @@
           "value_score": 54
         },
         {
-          "plan_name": "Europe Asia and USA 1 GB",
-          "provider": "Sparks",
-          "price": 5.99,
-          "currency": "USD",
-          "data_gb": 1.0,
-          "unlimited": false,
-          "price_per_gb": 5.99,
-          "validity_days": 14,
-          "network": "4G",
-          "hotspot": true,
-          "value_score": 54
-        },
-        {
           "plan_name": "Best World 1 GB",
           "provider": "Ubigi",
           "price": 8.99,
@@ -3467,6 +3649,32 @@
           "network": "4G",
           "hotspot": true,
           "value_score": 54
+        },
+        {
+          "plan_name": "Discover Global 2 GB",
+          "provider": "Airalo",
+          "price": 10.99,
+          "currency": "USD",
+          "data_gb": 2.0,
+          "unlimited": false,
+          "price_per_gb": 5.5,
+          "validity_days": 15,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 54
+        },
+        {
+          "plan_name": "Europe Asia and USA 1 GB",
+          "provider": "Sparks",
+          "price": 5.99,
+          "currency": "USD",
+          "data_gb": 1.0,
+          "unlimited": false,
+          "price_per_gb": 5.99,
+          "validity_days": 14,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 53
         },
         {
           "plan_name": "Global Special 1 GB",
@@ -3493,6 +3701,58 @@
           "network": "4G",
           "hotspot": true,
           "value_score": 50
+        },
+        {
+          "plan_name": "19.53 GB · 30 days · India",
+          "provider": "MeiSIM",
+          "price": 36.02,
+          "currency": "USD",
+          "data_gb": 19.53,
+          "unlimited": false,
+          "price_per_gb": 1.84,
+          "validity_days": 30,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 49
+        },
+        {
+          "plan_name": "9.77 GB · 30 days · India",
+          "provider": "MeiSIM",
+          "price": 22.89,
+          "currency": "USD",
+          "data_gb": 9.77,
+          "unlimited": false,
+          "price_per_gb": 2.34,
+          "validity_days": 30,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 46
+        },
+        {
+          "plan_name": "4.88 GB · 30 days · India",
+          "provider": "MeiSIM",
+          "price": 14.84,
+          "currency": "USD",
+          "data_gb": 4.88,
+          "unlimited": false,
+          "price_per_gb": 3.04,
+          "validity_days": 30,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 44
+        },
+        {
+          "plan_name": "2.93 GB · 30 days · India",
+          "provider": "MeiSIM",
+          "price": 12.24,
+          "currency": "USD",
+          "data_gb": 2.93,
+          "unlimited": false,
+          "price_per_gb": 4.18,
+          "validity_days": 30,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 43
         },
         {
           "plan_name": "1.95 GB · 15 days · India",
@@ -3527,7 +3787,7 @@
       "name": "Thailand",
       "slug": "thailand",
       "url_name": null,
-      "plan_count": 80,
+      "plan_count": 89,
       "provider_count": 8,
       "cheapest_price": 3.49,
       "plans": [
@@ -3542,7 +3802,7 @@
           "validity_days": 90,
           "network": "5G",
           "hotspot": true,
-          "value_score": 93
+          "value_score": 87
         },
         {
           "plan_name": "Vietnam Plus 60 GB 60 Days",
@@ -3555,7 +3815,7 @@
           "validity_days": 60,
           "network": "5G",
           "hotspot": true,
-          "value_score": 92
+          "value_score": 85
         },
         {
           "plan_name": "Best World 50 GB 180 Days",
@@ -3568,20 +3828,7 @@
           "validity_days": 180,
           "network": "4G",
           "hotspot": true,
-          "value_score": 88
-        },
-        {
-          "plan_name": "Thailand 50 GB",
-          "provider": "TSimTech",
-          "price": 23.99,
-          "currency": "USD",
-          "data_gb": 50.0,
-          "unlimited": false,
-          "price_per_gb": 0.48,
-          "validity_days": 30,
-          "network": "5G",
-          "hotspot": true,
-          "value_score": 84
+          "value_score": 82
         },
         {
           "plan_name": "Europe Asia and USA 40 GB Yearly",
@@ -3594,20 +3841,20 @@
           "validity_days": 365,
           "network": "4G",
           "hotspot": true,
-          "value_score": 84
+          "value_score": 79
         },
         {
-          "plan_name": "Asialink Unlimited 10 Days",
-          "provider": "Airalo",
-          "price": 21.99,
+          "plan_name": "Thailand 50 GB",
+          "provider": "TSimTech",
+          "price": 23.99,
           "currency": "USD",
-          "data_gb": 66.0,
+          "data_gb": 50.0,
           "unlimited": false,
-          "price_per_gb": 0.33,
-          "validity_days": 10,
-          "network": "4G",
+          "price_per_gb": 0.48,
+          "validity_days": 30,
+          "network": "5G",
           "hotspot": true,
-          "value_score": 81
+          "value_score": 77
         },
         {
           "plan_name": "APAC 34 GB Yearly",
@@ -3620,20 +3867,7 @@
           "validity_days": 365,
           "network": "4G",
           "hotspot": true,
-          "value_score": 81
-        },
-        {
-          "plan_name": "Thailand Happy Tourist",
-          "provider": "True",
-          "price": 9.2,
-          "currency": "USD",
-          "data_gb": 50.0,
-          "unlimited": false,
-          "price_per_gb": 0.18,
-          "validity_days": 10,
-          "network": "5G",
-          "hotspot": true,
-          "value_score": 80
+          "value_score": 77
         },
         {
           "plan_name": "Global 26 GB Yearly",
@@ -3646,59 +3880,20 @@
           "validity_days": 365,
           "network": "4G",
           "hotspot": true,
-          "value_score": 78
+          "value_score": 75
         },
         {
-          "plan_name": "Singapore Malaysia Thailand 30 GB",
-          "provider": "3",
-          "price": 13.99,
+          "plan_name": "Thailand Happy Tourist",
+          "provider": "True",
+          "price": 9.2,
           "currency": "USD",
-          "data_gb": 30.0,
+          "data_gb": 50.0,
           "unlimited": false,
-          "price_per_gb": 0.47,
-          "validity_days": 30,
+          "price_per_gb": 0.18,
+          "validity_days": 10,
           "network": "5G",
           "hotspot": true,
-          "value_score": 76
-        },
-        {
-          "plan_name": "Thailand 30 GB",
-          "provider": "TSimTech",
-          "price": 14.99,
-          "currency": "USD",
-          "data_gb": 30.0,
-          "unlimited": false,
-          "price_per_gb": 0.5,
-          "validity_days": 30,
-          "network": "5G",
-          "hotspot": true,
-          "value_score": 76
-        },
-        {
-          "plan_name": "Asialink Unlimited 7 Days",
-          "provider": "Airalo",
-          "price": 17.99,
-          "currency": "USD",
-          "data_gb": 53.0,
-          "unlimited": false,
-          "price_per_gb": 0.34,
-          "validity_days": 7,
-          "network": "4G",
-          "hotspot": true,
-          "value_score": 76
-        },
-        {
-          "plan_name": "Vietnam Plus 30 GB",
-          "provider": "TSimTech",
-          "price": 29.99,
-          "currency": "USD",
-          "data_gb": 30.0,
-          "unlimited": false,
-          "price_per_gb": 1.0,
-          "validity_days": 30,
-          "network": "5G",
-          "hotspot": true,
-          "value_score": 76
+          "value_score": 74
         },
         {
           "plan_name": "Europe Asia and USA 20 GB Yearly",
@@ -3711,20 +3906,20 @@
           "validity_days": 365,
           "network": "4G",
           "hotspot": true,
-          "value_score": 76
+          "value_score": 74
         },
         {
-          "plan_name": "Asia 15 Countries 30 GB",
-          "provider": "TSimTech",
-          "price": 37.99,
+          "plan_name": "Asialink Unlimited 10 Days",
+          "provider": "Airalo",
+          "price": 21.99,
           "currency": "USD",
-          "data_gb": 30.0,
+          "data_gb": 66.0,
           "unlimited": false,
-          "price_per_gb": 1.27,
-          "validity_days": 30,
-          "network": "5G",
+          "price_per_gb": 0.33,
+          "validity_days": 10,
+          "network": "4G",
           "hotspot": true,
-          "value_score": 75
+          "value_score": 73
         },
         {
           "plan_name": "APAC 17 GB Yearly",
@@ -3737,20 +3932,7 @@
           "validity_days": 365,
           "network": "4G",
           "hotspot": true,
-          "value_score": 75
-        },
-        {
-          "plan_name": "Asia Premium 30 GB",
-          "provider": "TSimTech",
-          "price": 49.99,
-          "currency": "USD",
-          "data_gb": 30.0,
-          "unlimited": false,
-          "price_per_gb": 1.67,
-          "validity_days": 30,
-          "network": "5G",
-          "hotspot": true,
-          "value_score": 75
+          "value_score": 73
         },
         {
           "plan_name": "Global Special 20 GB Yearly",
@@ -3763,7 +3945,72 @@
           "validity_days": 365,
           "network": "4G",
           "hotspot": true,
-          "value_score": 75
+          "value_score": 73
+        },
+        {
+          "plan_name": "Singapore Malaysia Thailand 30 GB",
+          "provider": "3",
+          "price": 13.99,
+          "currency": "USD",
+          "data_gb": 30.0,
+          "unlimited": false,
+          "price_per_gb": 0.47,
+          "validity_days": 30,
+          "network": "5G",
+          "hotspot": true,
+          "value_score": 72
+        },
+        {
+          "plan_name": "Thailand 30 GB",
+          "provider": "TSimTech",
+          "price": 14.99,
+          "currency": "USD",
+          "data_gb": 30.0,
+          "unlimited": false,
+          "price_per_gb": 0.5,
+          "validity_days": 30,
+          "network": "5G",
+          "hotspot": true,
+          "value_score": 72
+        },
+        {
+          "plan_name": "Vietnam Plus 30 GB",
+          "provider": "TSimTech",
+          "price": 29.99,
+          "currency": "USD",
+          "data_gb": 30.0,
+          "unlimited": false,
+          "price_per_gb": 1.0,
+          "validity_days": 30,
+          "network": "5G",
+          "hotspot": true,
+          "value_score": 72
+        },
+        {
+          "plan_name": "Asia 15 Countries 30 GB",
+          "provider": "TSimTech",
+          "price": 37.99,
+          "currency": "USD",
+          "data_gb": 30.0,
+          "unlimited": false,
+          "price_per_gb": 1.27,
+          "validity_days": 30,
+          "network": "5G",
+          "hotspot": true,
+          "value_score": 72
+        },
+        {
+          "plan_name": "Asia Premium 30 GB",
+          "provider": "TSimTech",
+          "price": 49.99,
+          "currency": "USD",
+          "data_gb": 30.0,
+          "unlimited": false,
+          "price_per_gb": 1.67,
+          "validity_days": 30,
+          "network": "5G",
+          "hotspot": true,
+          "value_score": 72
         },
         {
           "plan_name": "Global 13 GB Yearly",
@@ -3776,7 +4023,7 @@
           "validity_days": 365,
           "network": "4G",
           "hotspot": true,
-          "value_score": 73
+          "value_score": 71
         },
         {
           "plan_name": "Thailand 20 GB",
@@ -3789,7 +4036,7 @@
           "validity_days": 30,
           "network": "5G",
           "hotspot": true,
-          "value_score": 72
+          "value_score": 70
         },
         {
           "plan_name": "Singapore Malaysia Thailand 20 GB",
@@ -3802,7 +4049,7 @@
           "validity_days": 30,
           "network": "5G",
           "hotspot": true,
-          "value_score": 72
+          "value_score": 70
         },
         {
           "plan_name": "Thailand 20 GB",
@@ -3815,72 +4062,7 @@
           "validity_days": 30,
           "network": "5G",
           "hotspot": true,
-          "value_score": 72
-        },
-        {
-          "plan_name": "Asialink Unlimited 5 Days",
-          "provider": "Airalo",
-          "price": 14.99,
-          "currency": "USD",
-          "data_gb": 43.0,
-          "unlimited": false,
-          "price_per_gb": 0.35,
-          "validity_days": 5,
-          "network": "4G",
-          "hotspot": true,
-          "value_score": 72
-        },
-        {
-          "plan_name": "Vietnam Plus 20 GB",
-          "provider": "TSimTech",
-          "price": 20.99,
-          "currency": "USD",
-          "data_gb": 20.0,
-          "unlimited": false,
-          "price_per_gb": 1.05,
-          "validity_days": 30,
-          "network": "5G",
-          "hotspot": true,
-          "value_score": 72
-        },
-        {
-          "plan_name": "Asia 15 Countries 20 GB",
-          "provider": "TSimTech",
-          "price": 24.99,
-          "currency": "USD",
-          "data_gb": 20.0,
-          "unlimited": false,
-          "price_per_gb": 1.25,
-          "validity_days": 30,
-          "network": "5G",
-          "hotspot": true,
-          "value_score": 72
-        },
-        {
-          "plan_name": "Asia 7 Countries 20 GB",
-          "provider": "Sparks",
-          "price": 24.99,
-          "currency": "USD",
-          "data_gb": 20.0,
-          "unlimited": false,
-          "price_per_gb": 1.25,
-          "validity_days": 30,
-          "network": "5G",
-          "hotspot": true,
-          "value_score": 72
-        },
-        {
-          "plan_name": "Asia Premium 20 GB",
-          "provider": "TSimTech",
-          "price": 34.99,
-          "currency": "USD",
-          "data_gb": 20.0,
-          "unlimited": false,
-          "price_per_gb": 1.75,
-          "validity_days": 30,
-          "network": "5G",
-          "hotspot": true,
-          "value_score": 71
+          "value_score": 70
         },
         {
           "plan_name": "Global Special 10 GB",
@@ -3893,7 +4075,98 @@
           "validity_days": 180,
           "network": "4G",
           "hotspot": true,
-          "value_score": 71
+          "value_score": 70
+        },
+        {
+          "plan_name": "Unlimited · 30 days · Thailand",
+          "provider": "MeiSIM",
+          "price": 74.68,
+          "currency": "USD",
+          "data_gb": null,
+          "unlimited": true,
+          "price_per_gb": null,
+          "validity_days": 30,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 70
+        },
+        {
+          "plan_name": "Asialink Unlimited 7 Days",
+          "provider": "Airalo",
+          "price": 17.99,
+          "currency": "USD",
+          "data_gb": 53.0,
+          "unlimited": false,
+          "price_per_gb": 0.34,
+          "validity_days": 7,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 69
+        },
+        {
+          "plan_name": "Vietnam Plus 20 GB",
+          "provider": "TSimTech",
+          "price": 20.99,
+          "currency": "USD",
+          "data_gb": 20.0,
+          "unlimited": false,
+          "price_per_gb": 1.05,
+          "validity_days": 30,
+          "network": "5G",
+          "hotspot": true,
+          "value_score": 69
+        },
+        {
+          "plan_name": "Asia 15 Countries 20 GB",
+          "provider": "TSimTech",
+          "price": 24.99,
+          "currency": "USD",
+          "data_gb": 20.0,
+          "unlimited": false,
+          "price_per_gb": 1.25,
+          "validity_days": 30,
+          "network": "5G",
+          "hotspot": true,
+          "value_score": 69
+        },
+        {
+          "plan_name": "Asia 7 Countries 20 GB",
+          "provider": "Sparks",
+          "price": 24.99,
+          "currency": "USD",
+          "data_gb": 20.0,
+          "unlimited": false,
+          "price_per_gb": 1.25,
+          "validity_days": 30,
+          "network": "5G",
+          "hotspot": true,
+          "value_score": 69
+        },
+        {
+          "plan_name": "Asia Premium 20 GB",
+          "provider": "TSimTech",
+          "price": 34.99,
+          "currency": "USD",
+          "data_gb": 20.0,
+          "unlimited": false,
+          "price_per_gb": 1.75,
+          "validity_days": 30,
+          "network": "5G",
+          "hotspot": true,
+          "value_score": 69
+        },
+        {
+          "plan_name": "97.66 GB · 30 days · Thailand",
+          "provider": "MeiSIM",
+          "price": 107.92,
+          "currency": "USD",
+          "data_gb": 97.66,
+          "unlimited": false,
+          "price_per_gb": 1.11,
+          "validity_days": 30,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 69
         },
         {
           "plan_name": "Singapore Malaysia Thailand 15 GB",
@@ -3906,7 +4179,7 @@
           "validity_days": 30,
           "network": "5G",
           "hotspot": true,
-          "value_score": 70
+          "value_score": 68
         },
         {
           "plan_name": "Singapore Malaysia Thailand 10 GB",
@@ -3919,7 +4192,7 @@
           "validity_days": 30,
           "network": "5G",
           "hotspot": true,
-          "value_score": 68
+          "value_score": 67
         },
         {
           "plan_name": "Thailand 10 GB",
@@ -3932,7 +4205,7 @@
           "validity_days": 30,
           "network": "5G",
           "hotspot": true,
-          "value_score": 68
+          "value_score": 67
         },
         {
           "plan_name": "Vietnam Plus 10 GB",
@@ -3945,7 +4218,7 @@
           "validity_days": 30,
           "network": "5G",
           "hotspot": true,
-          "value_score": 68
+          "value_score": 67
         },
         {
           "plan_name": "Asia 15 Countries 10 GB",
@@ -3958,7 +4231,20 @@
           "validity_days": 30,
           "network": "5G",
           "hotspot": true,
-          "value_score": 68
+          "value_score": 67
+        },
+        {
+          "plan_name": "Asialink Unlimited 5 Days",
+          "provider": "Airalo",
+          "price": 14.99,
+          "currency": "USD",
+          "data_gb": 43.0,
+          "unlimited": false,
+          "price_per_gb": 0.35,
+          "validity_days": 5,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 67
         },
         {
           "plan_name": "Asia 7 Countries 10 GB",
@@ -3971,32 +4257,32 @@
           "validity_days": 30,
           "network": "5G",
           "hotspot": true,
-          "value_score": 68
-        },
-        {
-          "plan_name": "Asia Premium 10 GB",
-          "provider": "TSimTech",
-          "price": 18.99,
-          "currency": "USD",
-          "data_gb": 10.0,
-          "unlimited": false,
-          "price_per_gb": 1.9,
-          "validity_days": 30,
-          "network": "5G",
-          "hotspot": true,
           "value_score": 67
         },
         {
-          "plan_name": "Asialink 20 GB",
-          "provider": "Airalo",
-          "price": 19.99,
+          "plan_name": "Unlimited · 10 days · Thailand",
+          "provider": "MeiSIM",
+          "price": 26.34,
           "currency": "USD",
-          "data_gb": 20.0,
-          "unlimited": false,
-          "price_per_gb": 1.0,
-          "validity_days": 30,
-          "network": "4G",
-          "hotspot": true,
+          "data_gb": null,
+          "unlimited": true,
+          "price_per_gb": null,
+          "validity_days": 10,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 67
+        },
+        {
+          "plan_name": "Unlimited · 15 days · Thailand",
+          "provider": "MeiSIM",
+          "price": 38.58,
+          "currency": "USD",
+          "data_gb": null,
+          "unlimited": true,
+          "price_per_gb": null,
+          "validity_days": 15,
+          "network": "Unknown",
+          "hotspot": false,
           "value_score": 67
         },
         {
@@ -4013,55 +4299,42 @@
           "value_score": 66
         },
         {
-          "plan_name": "Thailand 10 GB",
+          "plan_name": "Unlimited · 5 days · Thailand",
+          "provider": "MeiSIM",
+          "price": 15.07,
+          "currency": "USD",
+          "data_gb": null,
+          "unlimited": true,
+          "price_per_gb": null,
+          "validity_days": 5,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 66
+        },
+        {
+          "plan_name": "Asia Premium 10 GB",
           "provider": "TSimTech",
-          "price": 6.49,
+          "price": 18.99,
           "currency": "USD",
           "data_gb": 10.0,
           "unlimited": false,
-          "price_per_gb": 0.65,
-          "validity_days": 15,
-          "network": "5G",
-          "hotspot": true,
-          "value_score": 66
-        },
-        {
-          "plan_name": "Asia 7 Countries 5 GB",
-          "provider": "Sparks",
-          "price": 8.99,
-          "currency": "USD",
-          "data_gb": 5.0,
-          "unlimited": false,
-          "price_per_gb": 1.8,
+          "price_per_gb": 1.9,
           "validity_days": 30,
           "network": "5G",
           "hotspot": true,
           "value_score": 66
         },
         {
-          "plan_name": "Asialink Unlimited 3 Days",
-          "provider": "Airalo",
-          "price": 9.99,
+          "plan_name": "Unlimited · 7 days · Thailand",
+          "provider": "MeiSIM",
+          "price": 19.29,
           "currency": "USD",
-          "data_gb": 28.0,
-          "unlimited": false,
-          "price_per_gb": 0.36,
-          "validity_days": 3,
-          "network": "4G",
-          "hotspot": true,
-          "value_score": 66
-        },
-        {
-          "plan_name": "Europe Asia and USA 20 GB",
-          "provider": "Sparks",
-          "price": 52.99,
-          "currency": "USD",
-          "data_gb": 20.0,
-          "unlimited": false,
-          "price_per_gb": 2.65,
-          "validity_days": 30,
-          "network": "4G",
-          "hotspot": true,
+          "data_gb": null,
+          "unlimited": true,
+          "price_per_gb": null,
+          "validity_days": 7,
+          "network": "Unknown",
+          "hotspot": false,
           "value_score": 66
         },
         {
@@ -4078,13 +4351,26 @@
           "value_score": 65
         },
         {
-          "plan_name": "Asia 7 Countries 3 GB",
-          "provider": "Sparks",
+          "plan_name": "Thailand 10 GB",
+          "provider": "TSimTech",
           "price": 6.49,
           "currency": "USD",
-          "data_gb": 3.0,
+          "data_gb": 10.0,
           "unlimited": false,
-          "price_per_gb": 2.16,
+          "price_per_gb": 0.65,
+          "validity_days": 15,
+          "network": "5G",
+          "hotspot": true,
+          "value_score": 65
+        },
+        {
+          "plan_name": "Asia 7 Countries 5 GB",
+          "provider": "Sparks",
+          "price": 8.99,
+          "currency": "USD",
+          "data_gb": 5.0,
+          "unlimited": false,
+          "price_per_gb": 1.8,
           "validity_days": 30,
           "network": "5G",
           "hotspot": true,
@@ -4104,6 +4390,32 @@
           "value_score": 65
         },
         {
+          "plan_name": "Asia 7 Countries 3 GB",
+          "provider": "Sparks",
+          "price": 6.49,
+          "currency": "USD",
+          "data_gb": 3.0,
+          "unlimited": false,
+          "price_per_gb": 2.16,
+          "validity_days": 30,
+          "network": "5G",
+          "hotspot": true,
+          "value_score": 64
+        },
+        {
+          "plan_name": "Asialink 20 GB",
+          "provider": "Airalo",
+          "price": 19.99,
+          "currency": "USD",
+          "data_gb": 20.0,
+          "unlimited": false,
+          "price_per_gb": 1.0,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 64
+        },
+        {
           "plan_name": "Thailand 5 GB",
           "provider": "TSimTech",
           "price": 4.49,
@@ -4114,7 +4426,7 @@
           "validity_days": 15,
           "network": "5G",
           "hotspot": true,
-          "value_score": 64
+          "value_score": 63
         },
         {
           "plan_name": "Singapore Malaysia Thailand 5 GB",
@@ -4127,20 +4439,7 @@
           "validity_days": 15,
           "network": "5G",
           "hotspot": true,
-          "value_score": 64
-        },
-        {
-          "plan_name": "Global Special 5 GB",
-          "provider": "Sparks",
-          "price": 23.49,
-          "currency": "USD",
-          "data_gb": 5.0,
-          "unlimited": false,
-          "price_per_gb": 4.7,
-          "validity_days": 60,
-          "network": "4G",
-          "hotspot": true,
-          "value_score": 64
+          "value_score": 63
         },
         {
           "plan_name": "Vietnam Plus 5 GB",
@@ -4169,39 +4468,26 @@
           "value_score": 63
         },
         {
-          "plan_name": "Asia Premium 5 GB",
-          "provider": "TSimTech",
-          "price": 9.99,
+          "plan_name": "Global Special 5 GB",
+          "provider": "Sparks",
+          "price": 23.49,
           "currency": "USD",
           "data_gb": 5.0,
           "unlimited": false,
-          "price_per_gb": 2.0,
-          "validity_days": 15,
-          "network": "5G",
-          "hotspot": true,
-          "value_score": 63
-        },
-        {
-          "plan_name": "Asialink 10 GB",
-          "provider": "Airalo",
-          "price": 14.99,
-          "currency": "USD",
-          "data_gb": 10.0,
-          "unlimited": false,
-          "price_per_gb": 1.5,
-          "validity_days": 30,
+          "price_per_gb": 4.7,
+          "validity_days": 60,
           "network": "4G",
           "hotspot": true,
           "value_score": 63
         },
         {
-          "plan_name": "APAC 12 GB",
-          "provider": "3",
-          "price": 22.99,
+          "plan_name": "Europe Asia and USA 20 GB",
+          "provider": "Sparks",
+          "price": 52.99,
           "currency": "USD",
-          "data_gb": 12.0,
+          "data_gb": 20.0,
           "unlimited": false,
-          "price_per_gb": 1.92,
+          "price_per_gb": 2.65,
           "validity_days": 30,
           "network": "4G",
           "hotspot": true,
@@ -4221,13 +4507,52 @@
           "value_score": 62
         },
         {
-          "plan_name": "Europe Asia and USA 10 GB",
-          "provider": "Sparks",
-          "price": 27.99,
+          "plan_name": "Asialink Unlimited 3 Days",
+          "provider": "Airalo",
+          "price": 9.99,
+          "currency": "USD",
+          "data_gb": 28.0,
+          "unlimited": false,
+          "price_per_gb": 0.36,
+          "validity_days": 3,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 62
+        },
+        {
+          "plan_name": "Asia Premium 5 GB",
+          "provider": "TSimTech",
+          "price": 9.99,
+          "currency": "USD",
+          "data_gb": 5.0,
+          "unlimited": false,
+          "price_per_gb": 2.0,
+          "validity_days": 15,
+          "network": "5G",
+          "hotspot": true,
+          "value_score": 62
+        },
+        {
+          "plan_name": "Asialink 10 GB",
+          "provider": "Airalo",
+          "price": 14.99,
           "currency": "USD",
           "data_gb": 10.0,
           "unlimited": false,
-          "price_per_gb": 2.8,
+          "price_per_gb": 1.5,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 62
+        },
+        {
+          "plan_name": "APAC 12 GB",
+          "provider": "3",
+          "price": 22.99,
+          "currency": "USD",
+          "data_gb": 12.0,
+          "unlimited": false,
+          "price_per_gb": 1.92,
           "validity_days": 30,
           "network": "4G",
           "hotspot": true,
@@ -4260,65 +4585,13 @@
           "value_score": 61
         },
         {
-          "plan_name": "Asia Premium Short Trip",
-          "provider": "TSimTech",
-          "price": 5.99,
-          "currency": "USD",
-          "data_gb": 3.0,
-          "unlimited": false,
-          "price_per_gb": 2.0,
-          "validity_days": 5,
-          "network": "5G",
-          "hotspot": true,
-          "value_score": 61
-        },
-        {
-          "plan_name": "Asia Premium 3 GB",
-          "provider": "TSimTech",
-          "price": 6.99,
-          "currency": "USD",
-          "data_gb": 3.0,
-          "unlimited": false,
-          "price_per_gb": 2.33,
-          "validity_days": 7,
-          "network": "5G",
-          "hotspot": true,
-          "value_score": 61
-        },
-        {
-          "plan_name": "APAC 7 GB",
-          "provider": "3",
-          "price": 13.99,
-          "currency": "USD",
-          "data_gb": 7.0,
-          "unlimited": false,
-          "price_per_gb": 2.0,
-          "validity_days": 30,
-          "network": "4G",
-          "hotspot": true,
-          "value_score": 61
-        },
-        {
-          "plan_name": "Discover Global 10 GB",
-          "provider": "Airalo",
-          "price": 35.99,
+          "plan_name": "Europe Asia and USA 10 GB",
+          "provider": "Sparks",
+          "price": 27.99,
           "currency": "USD",
           "data_gb": 10.0,
           "unlimited": false,
-          "price_per_gb": 3.6,
-          "validity_days": 30,
-          "network": "4G",
-          "hotspot": true,
-          "value_score": 61
-        },
-        {
-          "plan_name": "Best World 10 GB",
-          "provider": "Ubigi",
-          "price": 39.99,
-          "currency": "USD",
-          "data_gb": 10.0,
-          "unlimited": false,
-          "price_per_gb": 4.0,
+          "price_per_gb": 2.8,
           "validity_days": 30,
           "network": "4G",
           "hotspot": true,
@@ -4338,6 +4611,32 @@
           "value_score": 60
         },
         {
+          "plan_name": "Asia Premium Short Trip",
+          "provider": "TSimTech",
+          "price": 5.99,
+          "currency": "USD",
+          "data_gb": 3.0,
+          "unlimited": false,
+          "price_per_gb": 2.0,
+          "validity_days": 5,
+          "network": "5G",
+          "hotspot": true,
+          "value_score": 60
+        },
+        {
+          "plan_name": "Asia Premium 3 GB",
+          "provider": "TSimTech",
+          "price": 6.99,
+          "currency": "USD",
+          "data_gb": 3.0,
+          "unlimited": false,
+          "price_per_gb": 2.33,
+          "validity_days": 7,
+          "network": "5G",
+          "hotspot": true,
+          "value_score": 60
+        },
+        {
           "plan_name": "Asialink 5 GB",
           "provider": "Airalo",
           "price": 9.99,
@@ -4351,13 +4650,39 @@
           "value_score": 60
         },
         {
-          "plan_name": "Europe Asia and USA 5 GB",
-          "provider": "Sparks",
-          "price": 16.99,
+          "plan_name": "APAC 7 GB",
+          "provider": "3",
+          "price": 13.99,
           "currency": "USD",
-          "data_gb": 5.0,
+          "data_gb": 7.0,
           "unlimited": false,
-          "price_per_gb": 3.4,
+          "price_per_gb": 2.0,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 60
+        },
+        {
+          "plan_name": "Discover Global 10 GB",
+          "provider": "Airalo",
+          "price": 35.99,
+          "currency": "USD",
+          "data_gb": 10.0,
+          "unlimited": false,
+          "price_per_gb": 3.6,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 60
+        },
+        {
+          "plan_name": "Best World 10 GB",
+          "provider": "Ubigi",
+          "price": 39.99,
+          "currency": "USD",
+          "data_gb": 10.0,
+          "unlimited": false,
+          "price_per_gb": 4.0,
           "validity_days": 30,
           "network": "4G",
           "hotspot": true,
@@ -4377,13 +4702,13 @@
           "value_score": 59
         },
         {
-          "plan_name": "Discover Global 5 GB",
-          "provider": "Airalo",
-          "price": 21.99,
+          "plan_name": "Europe Asia and USA 5 GB",
+          "provider": "Sparks",
+          "price": 16.99,
           "currency": "USD",
           "data_gb": 5.0,
           "unlimited": false,
-          "price_per_gb": 4.4,
+          "price_per_gb": 3.4,
           "validity_days": 30,
           "network": "4G",
           "hotspot": true,
@@ -4403,6 +4728,19 @@
           "value_score": 58
         },
         {
+          "plan_name": "Discover Global 5 GB",
+          "provider": "Airalo",
+          "price": 21.99,
+          "currency": "USD",
+          "data_gb": 5.0,
+          "unlimited": false,
+          "price_per_gb": 4.4,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 58
+        },
+        {
           "plan_name": "Discover Global 3 GB",
           "provider": "Airalo",
           "price": 14.99,
@@ -4413,7 +4751,7 @@
           "validity_days": 30,
           "network": "4G",
           "hotspot": true,
-          "value_score": 58
+          "value_score": 57
         },
         {
           "plan_name": "Global Special 3 GB",
@@ -4426,7 +4764,20 @@
           "validity_days": 30,
           "network": "4G",
           "hotspot": true,
-          "value_score": 58
+          "value_score": 57
+        },
+        {
+          "plan_name": "48.83 GB · 30 days · Thailand",
+          "provider": "MeiSIM",
+          "price": 61.19,
+          "currency": "USD",
+          "data_gb": 48.83,
+          "unlimited": false,
+          "price_per_gb": 1.25,
+          "validity_days": 30,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 57
         },
         {
           "plan_name": "Best World 3 GB",
@@ -4439,7 +4790,7 @@
           "validity_days": 30,
           "network": "4G",
           "hotspot": true,
-          "value_score": 57
+          "value_score": 56
         },
         {
           "plan_name": "Global Special 2 GB",
@@ -4453,19 +4804,6 @@
           "network": "4G",
           "hotspot": true,
           "value_score": 55
-        },
-        {
-          "plan_name": "Europe Asia and USA 1 GB",
-          "provider": "Sparks",
-          "price": 5.99,
-          "currency": "USD",
-          "data_gb": 1.0,
-          "unlimited": false,
-          "price_per_gb": 5.99,
-          "validity_days": 14,
-          "network": "4G",
-          "hotspot": true,
-          "value_score": 54
         },
         {
           "plan_name": "Best World 1 GB",
@@ -4494,6 +4832,19 @@
           "value_score": 54
         },
         {
+          "plan_name": "Europe Asia and USA 1 GB",
+          "provider": "Sparks",
+          "price": 5.99,
+          "currency": "USD",
+          "data_gb": 1.0,
+          "unlimited": false,
+          "price_per_gb": 5.99,
+          "validity_days": 14,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 53
+        },
+        {
           "plan_name": "Global Special 1 GB",
           "provider": "Sparks",
           "price": 7.49,
@@ -4518,6 +4869,32 @@
           "network": "4G",
           "hotspot": true,
           "value_score": 50
+        },
+        {
+          "plan_name": "19.53 GB · 30 days · Thailand",
+          "provider": "MeiSIM",
+          "price": 27.94,
+          "currency": "USD",
+          "data_gb": 19.53,
+          "unlimited": false,
+          "price_per_gb": 1.43,
+          "validity_days": 30,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 49
+        },
+        {
+          "plan_name": "9.77 GB · 30 days · Thailand",
+          "provider": "MeiSIM",
+          "price": 16.71,
+          "currency": "USD",
+          "data_gb": 9.77,
+          "unlimited": false,
+          "price_per_gb": 1.71,
+          "validity_days": 30,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 46
         },
         {
           "plan_name": "4.88 GB · 30 days · Thailand",
@@ -4578,8 +4955,8 @@
       "name": "Mexico",
       "slug": "mexico",
       "url_name": null,
-      "plan_count": 57,
-      "provider_count": 7,
+      "plan_count": 72,
+      "provider_count": 8,
       "cheapest_price": 3.99,
       "plans": [
         {
@@ -4593,20 +4970,7 @@
           "validity_days": 180,
           "network": "4G",
           "hotspot": true,
-          "value_score": 94
-        },
-        {
-          "plan_name": "LatAm 50 GB",
-          "provider": "eSIMGo",
-          "price": 155.99,
-          "currency": "USD",
-          "data_gb": 50.0,
-          "unlimited": false,
-          "price_per_gb": 3.12,
-          "validity_days": 30,
-          "network": "4G",
-          "hotspot": true,
-          "value_score": 83
+          "value_score": 82
         },
         {
           "plan_name": "Global 26 GB Yearly",
@@ -4619,7 +4983,7 @@
           "validity_days": 365,
           "network": "4G",
           "hotspot": true,
-          "value_score": 81
+          "value_score": 75
         },
         {
           "plan_name": "Global Special 20 GB Yearly",
@@ -4632,7 +4996,7 @@
           "validity_days": 365,
           "network": "4G",
           "hotspot": true,
-          "value_score": 78
+          "value_score": 73
         },
         {
           "plan_name": "Global 13 GB Yearly",
@@ -4645,20 +5009,20 @@
           "validity_days": 365,
           "network": "4G",
           "hotspot": true,
-          "value_score": 74
+          "value_score": 71
         },
         {
-          "plan_name": "Mexico 30 GB",
-          "provider": "TSimTech",
-          "price": 47.99,
+          "plan_name": "LatAm 50 GB",
+          "provider": "eSIMGo",
+          "price": 155.99,
           "currency": "USD",
-          "data_gb": 30.0,
+          "data_gb": 50.0,
           "unlimited": false,
-          "price_per_gb": 1.6,
+          "price_per_gb": 3.12,
           "validity_days": 30,
           "network": "4G",
           "hotspot": true,
-          "value_score": 74
+          "value_score": 71
         },
         {
           "plan_name": "Global Special 10 GB",
@@ -4671,59 +5035,124 @@
           "validity_days": 180,
           "network": "4G",
           "hotspot": true,
-          "value_score": 72
+          "value_score": 70
         },
         {
-          "plan_name": "Mexico 20 GB",
-          "provider": "TSimTech",
-          "price": 34.99,
+          "plan_name": "Unlimited · 30 days · Mexico",
+          "provider": "MeiSIM",
+          "price": 67.88,
           "currency": "USD",
-          "data_gb": 20.0,
-          "unlimited": false,
-          "price_per_gb": 1.75,
+          "data_gb": null,
+          "unlimited": true,
+          "price_per_gb": null,
           "validity_days": 30,
-          "network": "4G",
-          "hotspot": true,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 70
+        },
+        {
+          "plan_name": "97.66 GB · 30 days · Mexico",
+          "provider": "MeiSIM",
+          "price": 88.58,
+          "currency": "USD",
+          "data_gb": 97.66,
+          "unlimited": false,
+          "price_per_gb": 0.91,
+          "validity_days": 30,
+          "network": "Unknown",
+          "hotspot": false,
           "value_score": 69
         },
         {
-          "plan_name": "Mexico and USA 20 GB",
-          "provider": "NextLink",
-          "price": 44.99,
+          "plan_name": "Unlimited · 10 days · Mexico",
+          "provider": "MeiSIM",
+          "price": 23.92,
           "currency": "USD",
-          "data_gb": 20.0,
-          "unlimited": false,
-          "price_per_gb": 2.25,
-          "validity_days": 30,
-          "network": "4G",
-          "hotspot": true,
-          "value_score": 68
+          "data_gb": null,
+          "unlimited": true,
+          "price_per_gb": null,
+          "validity_days": 10,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 67
         },
         {
-          "plan_name": "Latin America 20 GB",
-          "provider": "Airalo",
-          "price": 54.99,
+          "plan_name": "Unlimited · 15 days · Mexico",
+          "provider": "MeiSIM",
+          "price": 35.35,
           "currency": "USD",
-          "data_gb": 20.0,
-          "unlimited": false,
-          "price_per_gb": 2.75,
-          "validity_days": 30,
-          "network": "4G",
-          "hotspot": true,
-          "value_score": 68
+          "data_gb": null,
+          "unlimited": true,
+          "price_per_gb": null,
+          "validity_days": 15,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 67
         },
         {
-          "plan_name": "LatAm 20 GB",
-          "provider": "eSIMGo",
-          "price": 68.99,
+          "plan_name": "Mexico 30 GB",
+          "provider": "TSimTech",
+          "price": 47.99,
           "currency": "USD",
-          "data_gb": 20.0,
+          "data_gb": 30.0,
           "unlimited": false,
-          "price_per_gb": 3.45,
+          "price_per_gb": 1.6,
           "validity_days": 30,
           "network": "4G",
           "hotspot": true,
-          "value_score": 68
+          "value_score": 67
+        },
+        {
+          "plan_name": "Unlimited · 5 days · Mexico",
+          "provider": "MeiSIM",
+          "price": 13.01,
+          "currency": "USD",
+          "data_gb": null,
+          "unlimited": true,
+          "price_per_gb": null,
+          "validity_days": 5,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 66
+        },
+        {
+          "plan_name": "Unlimited · 7 days · Mexico",
+          "provider": "MeiSIM",
+          "price": 17.06,
+          "currency": "USD",
+          "data_gb": null,
+          "unlimited": true,
+          "price_per_gb": null,
+          "validity_days": 7,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 66
+        },
+        {
+          "plan_name": "Unlimited · 1 day · Mexico",
+          "provider": "MeiSIM",
+          "price": 4.05,
+          "currency": "USD",
+          "data_gb": null,
+          "unlimited": true,
+          "price_per_gb": null,
+          "validity_days": 1,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 65
+        },
+        {
+          "plan_name": "Unlimited · 3 days · Mexico",
+          "provider": "MeiSIM",
+          "price": 8.92,
+          "currency": "USD",
+          "data_gb": null,
+          "unlimited": true,
+          "price_per_gb": null,
+          "validity_days": 3,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 65
         },
         {
           "plan_name": "Mexico 10 GB",
@@ -4736,33 +5165,33 @@
           "validity_days": 30,
           "network": "5G",
           "hotspot": true,
-          "value_score": 67
+          "value_score": 65
         },
         {
-          "plan_name": "Americas 20 GB",
-          "provider": "NextLink",
-          "price": 84.99,
+          "plan_name": "Mexico 20 GB",
+          "provider": "TSimTech",
+          "price": 34.99,
           "currency": "USD",
           "data_gb": 20.0,
           "unlimited": false,
-          "price_per_gb": 4.25,
+          "price_per_gb": 1.75,
           "validity_days": 30,
           "network": "4G",
           "hotspot": true,
-          "value_score": 67
+          "value_score": 64
         },
         {
-          "plan_name": "Mexico and USA 15 GB",
+          "plan_name": "Mexico and USA 20 GB",
           "provider": "NextLink",
-          "price": 37.99,
+          "price": 44.99,
           "currency": "USD",
-          "data_gb": 15.0,
+          "data_gb": 20.0,
           "unlimited": false,
-          "price_per_gb": 2.53,
+          "price_per_gb": 2.25,
           "validity_days": 30,
           "network": "4G",
           "hotspot": true,
-          "value_score": 66
+          "value_score": 64
         },
         {
           "plan_name": "Global Special 5 GB",
@@ -4775,29 +5204,29 @@
           "validity_days": 60,
           "network": "4G",
           "hotspot": true,
-          "value_score": 64
+          "value_score": 63
         },
         {
-          "plan_name": "Mexico and USA 10 GB",
-          "provider": "NextLink",
-          "price": 26.99,
+          "plan_name": "Latin America 20 GB",
+          "provider": "Airalo",
+          "price": 54.99,
           "currency": "USD",
-          "data_gb": 10.0,
+          "data_gb": 20.0,
           "unlimited": false,
-          "price_per_gb": 2.7,
+          "price_per_gb": 2.75,
           "validity_days": 30,
           "network": "4G",
           "hotspot": true,
           "value_score": 63
         },
         {
-          "plan_name": "North America 10 GB",
-          "provider": "Airalo",
-          "price": 29.99,
+          "plan_name": "LatAm 20 GB",
+          "provider": "eSIMGo",
+          "price": 68.99,
           "currency": "USD",
-          "data_gb": 10.0,
+          "data_gb": 20.0,
           "unlimited": false,
-          "price_per_gb": 3.0,
+          "price_per_gb": 3.45,
           "validity_days": 30,
           "network": "4G",
           "hotspot": true,
@@ -4814,7 +5243,59 @@
           "validity_days": 30,
           "network": "5G",
           "hotspot": true,
-          "value_score": 63
+          "value_score": 62
+        },
+        {
+          "plan_name": "Mexico and USA 15 GB",
+          "provider": "NextLink",
+          "price": 37.99,
+          "currency": "USD",
+          "data_gb": 15.0,
+          "unlimited": false,
+          "price_per_gb": 2.53,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 62
+        },
+        {
+          "plan_name": "Americas 20 GB",
+          "provider": "NextLink",
+          "price": 84.99,
+          "currency": "USD",
+          "data_gb": 20.0,
+          "unlimited": false,
+          "price_per_gb": 4.25,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 62
+        },
+        {
+          "plan_name": "Mexico and USA 10 GB",
+          "provider": "NextLink",
+          "price": 26.99,
+          "currency": "USD",
+          "data_gb": 10.0,
+          "unlimited": false,
+          "price_per_gb": 2.7,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 61
+        },
+        {
+          "plan_name": "North America 10 GB",
+          "provider": "Airalo",
+          "price": 29.99,
+          "currency": "USD",
+          "data_gb": 10.0,
+          "unlimited": false,
+          "price_per_gb": 3.0,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 60
         },
         {
           "plan_name": "Latin America 10 GB",
@@ -4827,7 +5308,7 @@
           "validity_days": 30,
           "network": "4G",
           "hotspot": true,
-          "value_score": 63
+          "value_score": 60
         },
         {
           "plan_name": "Discover Global 10 GB",
@@ -4840,7 +5321,7 @@
           "validity_days": 30,
           "network": "4G",
           "hotspot": true,
-          "value_score": 62
+          "value_score": 60
         },
         {
           "plan_name": "LatAm 10 GB",
@@ -4853,7 +5334,7 @@
           "validity_days": 30,
           "network": "4G",
           "hotspot": true,
-          "value_score": 62
+          "value_score": 60
         },
         {
           "plan_name": "Best World 10 GB",
@@ -4866,33 +5347,7 @@
           "validity_days": 30,
           "network": "4G",
           "hotspot": true,
-          "value_score": 62
-        },
-        {
-          "plan_name": "Americas 10 GB",
-          "provider": "NextLink",
-          "price": 44.99,
-          "currency": "USD",
-          "data_gb": 10.0,
-          "unlimited": false,
-          "price_per_gb": 4.5,
-          "validity_days": 30,
-          "network": "4G",
-          "hotspot": true,
-          "value_score": 62
-        },
-        {
-          "plan_name": "Mexico 10 GB",
-          "provider": "TSimTech",
-          "price": 19.99,
-          "currency": "USD",
-          "data_gb": 10.0,
-          "unlimited": false,
-          "price_per_gb": 2.0,
-          "validity_days": 15,
-          "network": "4G",
-          "hotspot": true,
-          "value_score": 61
+          "value_score": 60
         },
         {
           "plan_name": "Mexico and USA 5 GB",
@@ -4905,7 +5360,7 @@
           "validity_days": 30,
           "network": "4G",
           "hotspot": true,
-          "value_score": 60
+          "value_score": 59
         },
         {
           "plan_name": "Latin America 5 GB",
@@ -4918,7 +5373,33 @@
           "validity_days": 30,
           "network": "4G",
           "hotspot": true,
-          "value_score": 60
+          "value_score": 59
+        },
+        {
+          "plan_name": "Mexico 10 GB",
+          "provider": "TSimTech",
+          "price": 19.99,
+          "currency": "USD",
+          "data_gb": 10.0,
+          "unlimited": false,
+          "price_per_gb": 2.0,
+          "validity_days": 15,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 59
+        },
+        {
+          "plan_name": "Americas 10 GB",
+          "provider": "NextLink",
+          "price": 44.99,
+          "currency": "USD",
+          "data_gb": 10.0,
+          "unlimited": false,
+          "price_per_gb": 4.5,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 59
         },
         {
           "plan_name": "Mexico and USA 3 GB",
@@ -4929,71 +5410,6 @@
           "unlimited": false,
           "price_per_gb": 3.5,
           "validity_days": 30,
-          "network": "4G",
-          "hotspot": true,
-          "value_score": 59
-        },
-        {
-          "plan_name": "LatAm 5 GB",
-          "provider": "eSIMGo",
-          "price": 21.49,
-          "currency": "USD",
-          "data_gb": 5.0,
-          "unlimited": false,
-          "price_per_gb": 4.3,
-          "validity_days": 30,
-          "network": "4G",
-          "hotspot": true,
-          "value_score": 59
-        },
-        {
-          "plan_name": "Discover Global 5 GB",
-          "provider": "Airalo",
-          "price": 21.99,
-          "currency": "USD",
-          "data_gb": 5.0,
-          "unlimited": false,
-          "price_per_gb": 4.4,
-          "validity_days": 30,
-          "network": "4G",
-          "hotspot": true,
-          "value_score": 59
-        },
-        {
-          "plan_name": "Americas 5 GB",
-          "provider": "NextLink",
-          "price": 22.99,
-          "currency": "USD",
-          "data_gb": 5.0,
-          "unlimited": false,
-          "price_per_gb": 4.6,
-          "validity_days": 30,
-          "network": "4G",
-          "hotspot": true,
-          "value_score": 59
-        },
-        {
-          "plan_name": "North America 5 GB",
-          "provider": "Airalo",
-          "price": 25.5,
-          "currency": "USD",
-          "data_gb": 5.0,
-          "unlimited": false,
-          "price_per_gb": 5.1,
-          "validity_days": 30,
-          "network": "4G",
-          "hotspot": true,
-          "value_score": 59
-        },
-        {
-          "plan_name": "Mexico 5 GB",
-          "provider": "TSimTech",
-          "price": 11.99,
-          "currency": "USD",
-          "data_gb": 5.0,
-          "unlimited": false,
-          "price_per_gb": 2.4,
-          "validity_days": 15,
           "network": "4G",
           "hotspot": true,
           "value_score": 58
@@ -5025,6 +5441,71 @@
           "value_score": 58
         },
         {
+          "plan_name": "LatAm 5 GB",
+          "provider": "eSIMGo",
+          "price": 21.49,
+          "currency": "USD",
+          "data_gb": 5.0,
+          "unlimited": false,
+          "price_per_gb": 4.3,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 58
+        },
+        {
+          "plan_name": "Discover Global 5 GB",
+          "provider": "Airalo",
+          "price": 21.99,
+          "currency": "USD",
+          "data_gb": 5.0,
+          "unlimited": false,
+          "price_per_gb": 4.4,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 58
+        },
+        {
+          "plan_name": "Americas 5 GB",
+          "provider": "NextLink",
+          "price": 22.99,
+          "currency": "USD",
+          "data_gb": 5.0,
+          "unlimited": false,
+          "price_per_gb": 4.6,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 58
+        },
+        {
+          "plan_name": "North America 5 GB",
+          "provider": "Airalo",
+          "price": 25.5,
+          "currency": "USD",
+          "data_gb": 5.0,
+          "unlimited": false,
+          "price_per_gb": 5.1,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 58
+        },
+        {
+          "plan_name": "Mexico 5 GB",
+          "provider": "TSimTech",
+          "price": 11.99,
+          "currency": "USD",
+          "data_gb": 5.0,
+          "unlimited": false,
+          "price_per_gb": 2.4,
+          "validity_days": 15,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 57
+        },
+        {
           "plan_name": "Discover Global 3 GB",
           "provider": "Airalo",
           "price": 14.99,
@@ -5035,7 +5516,7 @@
           "validity_days": 30,
           "network": "4G",
           "hotspot": true,
-          "value_score": 58
+          "value_score": 57
         },
         {
           "plan_name": "Americas 3 GB",
@@ -5048,7 +5529,7 @@
           "validity_days": 30,
           "network": "4G",
           "hotspot": true,
-          "value_score": 58
+          "value_score": 57
         },
         {
           "plan_name": "Global Special 3 GB",
@@ -5061,7 +5542,7 @@
           "validity_days": 30,
           "network": "4G",
           "hotspot": true,
-          "value_score": 58
+          "value_score": 57
         },
         {
           "plan_name": "North America 3 GB",
@@ -5074,7 +5555,20 @@
           "validity_days": 30,
           "network": "4G",
           "hotspot": true,
-          "value_score": 58
+          "value_score": 57
+        },
+        {
+          "plan_name": "48.83 GB · 30 days · Mexico",
+          "provider": "MeiSIM",
+          "price": 50.54,
+          "currency": "USD",
+          "data_gb": 48.83,
+          "unlimited": false,
+          "price_per_gb": 1.04,
+          "validity_days": 30,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 57
         },
         {
           "plan_name": "Mexico 1 GB",
@@ -5087,7 +5581,7 @@
           "validity_days": 14,
           "network": "5G",
           "hotspot": true,
-          "value_score": 57
+          "value_score": 56
         },
         {
           "plan_name": "Best World 3 GB",
@@ -5100,7 +5594,7 @@
           "validity_days": 30,
           "network": "4G",
           "hotspot": true,
-          "value_score": 57
+          "value_score": 56
         },
         {
           "plan_name": "Latin America 3 GB",
@@ -5113,7 +5607,7 @@
           "validity_days": 30,
           "network": "4G",
           "hotspot": true,
-          "value_score": 57
+          "value_score": 56
         },
         {
           "plan_name": "Mexico and USA 2 GB",
@@ -5126,7 +5620,7 @@
           "validity_days": 15,
           "network": "4G",
           "hotspot": true,
-          "value_score": 56
+          "value_score": 55
         },
         {
           "plan_name": "Mexico 3 GB",
@@ -5139,7 +5633,7 @@
           "validity_days": 7,
           "network": "4G",
           "hotspot": true,
-          "value_score": 56
+          "value_score": 55
         },
         {
           "plan_name": "LatAm 2 GB",
@@ -5181,45 +5675,6 @@
           "value_score": 55
         },
         {
-          "plan_name": "Discover Global 2 GB",
-          "provider": "Airalo",
-          "price": 10.99,
-          "currency": "USD",
-          "data_gb": 2.0,
-          "unlimited": false,
-          "price_per_gb": 5.5,
-          "validity_days": 15,
-          "network": "4G",
-          "hotspot": true,
-          "value_score": 55
-        },
-        {
-          "plan_name": "Mexico 1 GB",
-          "provider": "TSimTech",
-          "price": 3.99,
-          "currency": "USD",
-          "data_gb": 1.0,
-          "unlimited": false,
-          "price_per_gb": 3.99,
-          "validity_days": 5,
-          "network": "4G",
-          "hotspot": true,
-          "value_score": 54
-        },
-        {
-          "plan_name": "Mexico and USA 1 GB",
-          "provider": "NextLink",
-          "price": 4.49,
-          "currency": "USD",
-          "data_gb": 1.0,
-          "unlimited": false,
-          "price_per_gb": 4.49,
-          "validity_days": 7,
-          "network": "4G",
-          "hotspot": true,
-          "value_score": 54
-        },
-        {
           "plan_name": "Best World 1 GB",
           "provider": "Ubigi",
           "price": 8.99,
@@ -5228,6 +5683,19 @@
           "unlimited": false,
           "price_per_gb": 8.99,
           "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 54
+        },
+        {
+          "plan_name": "Discover Global 2 GB",
+          "provider": "Airalo",
+          "price": 10.99,
+          "currency": "USD",
+          "data_gb": 2.0,
+          "unlimited": false,
+          "price_per_gb": 5.5,
+          "validity_days": 15,
           "network": "4G",
           "hotspot": true,
           "value_score": 54
@@ -5244,6 +5712,32 @@
           "network": "4G",
           "hotspot": true,
           "value_score": 54
+        },
+        {
+          "plan_name": "Mexico 1 GB",
+          "provider": "TSimTech",
+          "price": 3.99,
+          "currency": "USD",
+          "data_gb": 1.0,
+          "unlimited": false,
+          "price_per_gb": 3.99,
+          "validity_days": 5,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 53
+        },
+        {
+          "plan_name": "Mexico and USA 1 GB",
+          "provider": "NextLink",
+          "price": 4.49,
+          "currency": "USD",
+          "data_gb": 1.0,
+          "unlimited": false,
+          "price_per_gb": 4.49,
+          "validity_days": 7,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 53
         },
         {
           "plan_name": "LatAm 1 GB",
@@ -5322,6 +5816,84 @@
           "network": "4G",
           "hotspot": true,
           "value_score": 50
+        },
+        {
+          "plan_name": "19.53 GB · 30 days · Mexico",
+          "provider": "MeiSIM",
+          "price": 28.79,
+          "currency": "USD",
+          "data_gb": 19.53,
+          "unlimited": false,
+          "price_per_gb": 1.47,
+          "validity_days": 30,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 49
+        },
+        {
+          "plan_name": "9.77 GB · 30 days · Mexico",
+          "provider": "MeiSIM",
+          "price": 18.41,
+          "currency": "USD",
+          "data_gb": 9.77,
+          "unlimited": false,
+          "price_per_gb": 1.88,
+          "validity_days": 30,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 46
+        },
+        {
+          "plan_name": "4.88 GB · 30 days · Mexico",
+          "provider": "MeiSIM",
+          "price": 10.02,
+          "currency": "USD",
+          "data_gb": 4.88,
+          "unlimited": false,
+          "price_per_gb": 2.05,
+          "validity_days": 30,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 45
+        },
+        {
+          "plan_name": "2.93 GB · 30 days · Mexico",
+          "provider": "MeiSIM",
+          "price": 8.49,
+          "currency": "USD",
+          "data_gb": 2.93,
+          "unlimited": false,
+          "price_per_gb": 2.9,
+          "validity_days": 30,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 44
+        },
+        {
+          "plan_name": "1.95 GB · 15 days · Mexico",
+          "provider": "MeiSIM",
+          "price": 6.42,
+          "currency": "USD",
+          "data_gb": 1.95,
+          "unlimited": false,
+          "price_per_gb": 3.29,
+          "validity_days": 15,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 41
+        },
+        {
+          "plan_name": "1000 MB · 7 days · Mexico",
+          "provider": "MeiSIM",
+          "price": 4.02,
+          "currency": "USD",
+          "data_gb": 0.9765625,
+          "unlimited": false,
+          "price_per_gb": 4.12,
+          "validity_days": 7,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 39
         }
       ]
     },
@@ -7601,7 +8173,7 @@
       "name": "Vietnam",
       "slug": "vietnam",
       "url_name": null,
-      "plan_count": 70,
+      "plan_count": 78,
       "provider_count": 7,
       "cheapest_price": 3.53,
       "plans": [
@@ -7616,7 +8188,7 @@
           "validity_days": 90,
           "network": "5G",
           "hotspot": true,
-          "value_score": 93
+          "value_score": 87
         },
         {
           "plan_name": "Vietnam Plus 60 GB 60 Days",
@@ -7629,7 +8201,7 @@
           "validity_days": 60,
           "network": "5G",
           "hotspot": true,
-          "value_score": 92
+          "value_score": 85
         },
         {
           "plan_name": "Best World 50 GB 180 Days",
@@ -7642,20 +8214,7 @@
           "validity_days": 180,
           "network": "4G",
           "hotspot": true,
-          "value_score": 88
-        },
-        {
-          "plan_name": "Vietnam 50 GB",
-          "provider": "Vinaphone",
-          "price": 26.99,
-          "currency": "USD",
-          "data_gb": 50.0,
-          "unlimited": false,
-          "price_per_gb": 0.54,
-          "validity_days": 30,
-          "network": "5G",
-          "hotspot": true,
-          "value_score": 84
+          "value_score": 82
         },
         {
           "plan_name": "Europe Asia and USA 40 GB Yearly",
@@ -7668,20 +8227,20 @@
           "validity_days": 365,
           "network": "4G",
           "hotspot": true,
-          "value_score": 84
+          "value_score": 79
         },
         {
-          "plan_name": "Asialink Unlimited 10 Days",
-          "provider": "Airalo",
-          "price": 21.99,
+          "plan_name": "Vietnam 50 GB",
+          "provider": "Vinaphone",
+          "price": 26.99,
           "currency": "USD",
-          "data_gb": 66.0,
+          "data_gb": 50.0,
           "unlimited": false,
-          "price_per_gb": 0.33,
-          "validity_days": 10,
-          "network": "4G",
+          "price_per_gb": 0.54,
+          "validity_days": 30,
+          "network": "5G",
           "hotspot": true,
-          "value_score": 81
+          "value_score": 77
         },
         {
           "plan_name": "APAC 34 GB Yearly",
@@ -7694,7 +8253,7 @@
           "validity_days": 365,
           "network": "4G",
           "hotspot": true,
-          "value_score": 81
+          "value_score": 77
         },
         {
           "plan_name": "Global 26 GB Yearly",
@@ -7707,46 +8266,7 @@
           "validity_days": 365,
           "network": "4G",
           "hotspot": true,
-          "value_score": 78
-        },
-        {
-          "plan_name": "Vietnam 30 GB",
-          "provider": "Vinaphone",
-          "price": 17.49,
-          "currency": "USD",
-          "data_gb": 30.0,
-          "unlimited": false,
-          "price_per_gb": 0.58,
-          "validity_days": 30,
-          "network": "5G",
-          "hotspot": true,
-          "value_score": 76
-        },
-        {
-          "plan_name": "Asialink Unlimited 7 Days",
-          "provider": "Airalo",
-          "price": 17.99,
-          "currency": "USD",
-          "data_gb": 53.0,
-          "unlimited": false,
-          "price_per_gb": 0.34,
-          "validity_days": 7,
-          "network": "4G",
-          "hotspot": true,
-          "value_score": 76
-        },
-        {
-          "plan_name": "Vietnam Plus 30 GB",
-          "provider": "TSimTech",
-          "price": 29.99,
-          "currency": "USD",
-          "data_gb": 30.0,
-          "unlimited": false,
-          "price_per_gb": 1.0,
-          "validity_days": 30,
-          "network": "5G",
-          "hotspot": true,
-          "value_score": 76
+          "value_score": 75
         },
         {
           "plan_name": "Europe Asia and USA 20 GB Yearly",
@@ -7759,20 +8279,20 @@
           "validity_days": 365,
           "network": "4G",
           "hotspot": true,
-          "value_score": 76
+          "value_score": 74
         },
         {
-          "plan_name": "Asia 15 Countries 30 GB",
-          "provider": "TSimTech",
-          "price": 37.99,
+          "plan_name": "Asialink Unlimited 10 Days",
+          "provider": "Airalo",
+          "price": 21.99,
           "currency": "USD",
-          "data_gb": 30.0,
+          "data_gb": 66.0,
           "unlimited": false,
-          "price_per_gb": 1.27,
-          "validity_days": 30,
-          "network": "5G",
+          "price_per_gb": 0.33,
+          "validity_days": 10,
+          "network": "4G",
           "hotspot": true,
-          "value_score": 75
+          "value_score": 73
         },
         {
           "plan_name": "APAC 17 GB Yearly",
@@ -7785,20 +8305,7 @@
           "validity_days": 365,
           "network": "4G",
           "hotspot": true,
-          "value_score": 75
-        },
-        {
-          "plan_name": "Asia Premium 30 GB",
-          "provider": "TSimTech",
-          "price": 49.99,
-          "currency": "USD",
-          "data_gb": 30.0,
-          "unlimited": false,
-          "price_per_gb": 1.67,
-          "validity_days": 30,
-          "network": "5G",
-          "hotspot": true,
-          "value_score": 75
+          "value_score": 73
         },
         {
           "plan_name": "Global Special 20 GB Yearly",
@@ -7811,7 +8318,59 @@
           "validity_days": 365,
           "network": "4G",
           "hotspot": true,
-          "value_score": 75
+          "value_score": 73
+        },
+        {
+          "plan_name": "Vietnam 30 GB",
+          "provider": "Vinaphone",
+          "price": 17.49,
+          "currency": "USD",
+          "data_gb": 30.0,
+          "unlimited": false,
+          "price_per_gb": 0.58,
+          "validity_days": 30,
+          "network": "5G",
+          "hotspot": true,
+          "value_score": 72
+        },
+        {
+          "plan_name": "Vietnam Plus 30 GB",
+          "provider": "TSimTech",
+          "price": 29.99,
+          "currency": "USD",
+          "data_gb": 30.0,
+          "unlimited": false,
+          "price_per_gb": 1.0,
+          "validity_days": 30,
+          "network": "5G",
+          "hotspot": true,
+          "value_score": 72
+        },
+        {
+          "plan_name": "Asia 15 Countries 30 GB",
+          "provider": "TSimTech",
+          "price": 37.99,
+          "currency": "USD",
+          "data_gb": 30.0,
+          "unlimited": false,
+          "price_per_gb": 1.27,
+          "validity_days": 30,
+          "network": "5G",
+          "hotspot": true,
+          "value_score": 72
+        },
+        {
+          "plan_name": "Asia Premium 30 GB",
+          "provider": "TSimTech",
+          "price": 49.99,
+          "currency": "USD",
+          "data_gb": 30.0,
+          "unlimited": false,
+          "price_per_gb": 1.67,
+          "validity_days": 30,
+          "network": "5G",
+          "hotspot": true,
+          "value_score": 72
         },
         {
           "plan_name": "Global 13 GB Yearly",
@@ -7824,7 +8383,7 @@
           "validity_days": 365,
           "network": "4G",
           "hotspot": true,
-          "value_score": 73
+          "value_score": 71
         },
         {
           "plan_name": "Vietnam 20 GB",
@@ -7837,72 +8396,7 @@
           "validity_days": 30,
           "network": "5G",
           "hotspot": true,
-          "value_score": 72
-        },
-        {
-          "plan_name": "Asialink Unlimited 5 Days",
-          "provider": "Airalo",
-          "price": 14.99,
-          "currency": "USD",
-          "data_gb": 43.0,
-          "unlimited": false,
-          "price_per_gb": 0.35,
-          "validity_days": 5,
-          "network": "4G",
-          "hotspot": true,
-          "value_score": 72
-        },
-        {
-          "plan_name": "Vietnam Plus 20 GB",
-          "provider": "TSimTech",
-          "price": 20.99,
-          "currency": "USD",
-          "data_gb": 20.0,
-          "unlimited": false,
-          "price_per_gb": 1.05,
-          "validity_days": 30,
-          "network": "5G",
-          "hotspot": true,
-          "value_score": 72
-        },
-        {
-          "plan_name": "Asia 15 Countries 20 GB",
-          "provider": "TSimTech",
-          "price": 24.99,
-          "currency": "USD",
-          "data_gb": 20.0,
-          "unlimited": false,
-          "price_per_gb": 1.25,
-          "validity_days": 30,
-          "network": "5G",
-          "hotspot": true,
-          "value_score": 72
-        },
-        {
-          "plan_name": "Asia 7 Countries 20 GB",
-          "provider": "Sparks",
-          "price": 24.99,
-          "currency": "USD",
-          "data_gb": 20.0,
-          "unlimited": false,
-          "price_per_gb": 1.25,
-          "validity_days": 30,
-          "network": "5G",
-          "hotspot": true,
-          "value_score": 72
-        },
-        {
-          "plan_name": "Asia Premium 20 GB",
-          "provider": "TSimTech",
-          "price": 34.99,
-          "currency": "USD",
-          "data_gb": 20.0,
-          "unlimited": false,
-          "price_per_gb": 1.75,
-          "validity_days": 30,
-          "network": "5G",
-          "hotspot": true,
-          "value_score": 71
+          "value_score": 70
         },
         {
           "plan_name": "Global Special 10 GB",
@@ -7915,7 +8409,98 @@
           "validity_days": 180,
           "network": "4G",
           "hotspot": true,
-          "value_score": 71
+          "value_score": 70
+        },
+        {
+          "plan_name": "Unlimited · 30 days · Vietnam",
+          "provider": "MeiSIM",
+          "price": 55.77,
+          "currency": "USD",
+          "data_gb": null,
+          "unlimited": true,
+          "price_per_gb": null,
+          "validity_days": 30,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 70
+        },
+        {
+          "plan_name": "Asialink Unlimited 7 Days",
+          "provider": "Airalo",
+          "price": 17.99,
+          "currency": "USD",
+          "data_gb": 53.0,
+          "unlimited": false,
+          "price_per_gb": 0.34,
+          "validity_days": 7,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 69
+        },
+        {
+          "plan_name": "Vietnam Plus 20 GB",
+          "provider": "TSimTech",
+          "price": 20.99,
+          "currency": "USD",
+          "data_gb": 20.0,
+          "unlimited": false,
+          "price_per_gb": 1.05,
+          "validity_days": 30,
+          "network": "5G",
+          "hotspot": true,
+          "value_score": 69
+        },
+        {
+          "plan_name": "Asia 15 Countries 20 GB",
+          "provider": "TSimTech",
+          "price": 24.99,
+          "currency": "USD",
+          "data_gb": 20.0,
+          "unlimited": false,
+          "price_per_gb": 1.25,
+          "validity_days": 30,
+          "network": "5G",
+          "hotspot": true,
+          "value_score": 69
+        },
+        {
+          "plan_name": "Asia 7 Countries 20 GB",
+          "provider": "Sparks",
+          "price": 24.99,
+          "currency": "USD",
+          "data_gb": 20.0,
+          "unlimited": false,
+          "price_per_gb": 1.25,
+          "validity_days": 30,
+          "network": "5G",
+          "hotspot": true,
+          "value_score": 69
+        },
+        {
+          "plan_name": "Asia Premium 20 GB",
+          "provider": "TSimTech",
+          "price": 34.99,
+          "currency": "USD",
+          "data_gb": 20.0,
+          "unlimited": false,
+          "price_per_gb": 1.75,
+          "validity_days": 30,
+          "network": "5G",
+          "hotspot": true,
+          "value_score": 69
+        },
+        {
+          "plan_name": "97.66 GB · 30 days · Vietnam",
+          "provider": "MeiSIM",
+          "price": 89.08,
+          "currency": "USD",
+          "data_gb": 97.66,
+          "unlimited": false,
+          "price_per_gb": 0.91,
+          "validity_days": 30,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 69
         },
         {
           "plan_name": "Vietnam Plus 10 GB",
@@ -7928,7 +8513,7 @@
           "validity_days": 30,
           "network": "5G",
           "hotspot": true,
-          "value_score": 68
+          "value_score": 67
         },
         {
           "plan_name": "Asia 15 Countries 10 GB",
@@ -7941,7 +8526,20 @@
           "validity_days": 30,
           "network": "5G",
           "hotspot": true,
-          "value_score": 68
+          "value_score": 67
+        },
+        {
+          "plan_name": "Asialink Unlimited 5 Days",
+          "provider": "Airalo",
+          "price": 14.99,
+          "currency": "USD",
+          "data_gb": 43.0,
+          "unlimited": false,
+          "price_per_gb": 0.35,
+          "validity_days": 5,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 67
         },
         {
           "plan_name": "Asia 7 Countries 10 GB",
@@ -7954,72 +8552,33 @@
           "validity_days": 30,
           "network": "5G",
           "hotspot": true,
-          "value_score": 68
-        },
-        {
-          "plan_name": "Asia Premium 10 GB",
-          "provider": "TSimTech",
-          "price": 18.99,
-          "currency": "USD",
-          "data_gb": 10.0,
-          "unlimited": false,
-          "price_per_gb": 1.9,
-          "validity_days": 30,
-          "network": "5G",
-          "hotspot": true,
           "value_score": 67
         },
         {
-          "plan_name": "Asialink 20 GB",
-          "provider": "Airalo",
-          "price": 19.99,
+          "plan_name": "Unlimited · 10 days · Vietnam",
+          "provider": "MeiSIM",
+          "price": 19.77,
           "currency": "USD",
-          "data_gb": 20.0,
-          "unlimited": false,
-          "price_per_gb": 1.0,
-          "validity_days": 30,
-          "network": "4G",
-          "hotspot": true,
+          "data_gb": null,
+          "unlimited": true,
+          "price_per_gb": null,
+          "validity_days": 10,
+          "network": "Unknown",
+          "hotspot": false,
           "value_score": 67
         },
         {
-          "plan_name": "Vietnam 10 GB",
-          "provider": "Vinaphone",
-          "price": 6.99,
+          "plan_name": "Unlimited · 15 days · Vietnam",
+          "provider": "MeiSIM",
+          "price": 29.14,
           "currency": "USD",
-          "data_gb": 10.0,
-          "unlimited": false,
-          "price_per_gb": 0.7,
+          "data_gb": null,
+          "unlimited": true,
+          "price_per_gb": null,
           "validity_days": 15,
-          "network": "5G",
-          "hotspot": true,
-          "value_score": 66
-        },
-        {
-          "plan_name": "Asia 7 Countries 5 GB",
-          "provider": "Sparks",
-          "price": 8.99,
-          "currency": "USD",
-          "data_gb": 5.0,
-          "unlimited": false,
-          "price_per_gb": 1.8,
-          "validity_days": 30,
-          "network": "5G",
-          "hotspot": true,
-          "value_score": 66
-        },
-        {
-          "plan_name": "Asialink Unlimited 3 Days",
-          "provider": "Airalo",
-          "price": 9.99,
-          "currency": "USD",
-          "data_gb": 28.0,
-          "unlimited": false,
-          "price_per_gb": 0.36,
-          "validity_days": 3,
-          "network": "4G",
-          "hotspot": true,
-          "value_score": 66
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 67
         },
         {
           "plan_name": "Unlimited · 5 days · Vietnam",
@@ -8035,15 +8594,28 @@
           "value_score": 66
         },
         {
-          "plan_name": "Europe Asia and USA 20 GB",
-          "provider": "Sparks",
-          "price": 52.99,
+          "plan_name": "Unlimited · 7 days · Vietnam",
+          "provider": "MeiSIM",
+          "price": 14.14,
           "currency": "USD",
-          "data_gb": 20.0,
+          "data_gb": null,
+          "unlimited": true,
+          "price_per_gb": null,
+          "validity_days": 7,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 66
+        },
+        {
+          "plan_name": "Asia Premium 10 GB",
+          "provider": "TSimTech",
+          "price": 18.99,
+          "currency": "USD",
+          "data_gb": 10.0,
           "unlimited": false,
-          "price_per_gb": 2.65,
+          "price_per_gb": 1.9,
           "validity_days": 30,
-          "network": "4G",
+          "network": "5G",
           "hotspot": true,
           "value_score": 66
         },
@@ -8061,14 +8633,14 @@
           "value_score": 65
         },
         {
-          "plan_name": "Asia 7 Countries 3 GB",
-          "provider": "Sparks",
-          "price": 6.49,
+          "plan_name": "Vietnam 10 GB",
+          "provider": "Vinaphone",
+          "price": 6.99,
           "currency": "USD",
-          "data_gb": 3.0,
+          "data_gb": 10.0,
           "unlimited": false,
-          "price_per_gb": 2.16,
-          "validity_days": 30,
+          "price_per_gb": 0.7,
+          "validity_days": 15,
           "network": "5G",
           "hotspot": true,
           "value_score": 65
@@ -8087,14 +8659,40 @@
           "value_score": 65
         },
         {
-          "plan_name": "Global Special 5 GB",
+          "plan_name": "Asia 7 Countries 5 GB",
           "provider": "Sparks",
-          "price": 23.49,
+          "price": 8.99,
           "currency": "USD",
           "data_gb": 5.0,
           "unlimited": false,
-          "price_per_gb": 4.7,
-          "validity_days": 60,
+          "price_per_gb": 1.8,
+          "validity_days": 30,
+          "network": "5G",
+          "hotspot": true,
+          "value_score": 65
+        },
+        {
+          "plan_name": "Asia 7 Countries 3 GB",
+          "provider": "Sparks",
+          "price": 6.49,
+          "currency": "USD",
+          "data_gb": 3.0,
+          "unlimited": false,
+          "price_per_gb": 2.16,
+          "validity_days": 30,
+          "network": "5G",
+          "hotspot": true,
+          "value_score": 64
+        },
+        {
+          "plan_name": "Asialink 20 GB",
+          "provider": "Airalo",
+          "price": 19.99,
+          "currency": "USD",
+          "data_gb": 20.0,
+          "unlimited": false,
+          "price_per_gb": 1.0,
+          "validity_days": 30,
           "network": "4G",
           "hotspot": true,
           "value_score": 64
@@ -8126,39 +8724,26 @@
           "value_score": 63
         },
         {
-          "plan_name": "Asia Premium 5 GB",
-          "provider": "TSimTech",
-          "price": 9.99,
+          "plan_name": "Global Special 5 GB",
+          "provider": "Sparks",
+          "price": 23.49,
           "currency": "USD",
           "data_gb": 5.0,
           "unlimited": false,
-          "price_per_gb": 2.0,
-          "validity_days": 15,
-          "network": "5G",
-          "hotspot": true,
-          "value_score": 63
-        },
-        {
-          "plan_name": "Asialink 10 GB",
-          "provider": "Airalo",
-          "price": 14.99,
-          "currency": "USD",
-          "data_gb": 10.0,
-          "unlimited": false,
-          "price_per_gb": 1.5,
-          "validity_days": 30,
+          "price_per_gb": 4.7,
+          "validity_days": 60,
           "network": "4G",
           "hotspot": true,
           "value_score": 63
         },
         {
-          "plan_name": "APAC 12 GB",
-          "provider": "3",
-          "price": 22.99,
+          "plan_name": "Europe Asia and USA 20 GB",
+          "provider": "Sparks",
+          "price": 52.99,
           "currency": "USD",
-          "data_gb": 12.0,
+          "data_gb": 20.0,
           "unlimited": false,
-          "price_per_gb": 1.92,
+          "price_per_gb": 2.65,
           "validity_days": 30,
           "network": "4G",
           "hotspot": true,
@@ -8178,13 +8763,52 @@
           "value_score": 62
         },
         {
-          "plan_name": "Europe Asia and USA 10 GB",
-          "provider": "Sparks",
-          "price": 27.99,
+          "plan_name": "Asialink Unlimited 3 Days",
+          "provider": "Airalo",
+          "price": 9.99,
+          "currency": "USD",
+          "data_gb": 28.0,
+          "unlimited": false,
+          "price_per_gb": 0.36,
+          "validity_days": 3,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 62
+        },
+        {
+          "plan_name": "Asia Premium 5 GB",
+          "provider": "TSimTech",
+          "price": 9.99,
+          "currency": "USD",
+          "data_gb": 5.0,
+          "unlimited": false,
+          "price_per_gb": 2.0,
+          "validity_days": 15,
+          "network": "5G",
+          "hotspot": true,
+          "value_score": 62
+        },
+        {
+          "plan_name": "Asialink 10 GB",
+          "provider": "Airalo",
+          "price": 14.99,
           "currency": "USD",
           "data_gb": 10.0,
           "unlimited": false,
-          "price_per_gb": 2.8,
+          "price_per_gb": 1.5,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 62
+        },
+        {
+          "plan_name": "APAC 12 GB",
+          "provider": "3",
+          "price": 22.99,
+          "currency": "USD",
+          "data_gb": 12.0,
+          "unlimited": false,
+          "price_per_gb": 1.92,
           "validity_days": 30,
           "network": "4G",
           "hotspot": true,
@@ -8204,65 +8828,13 @@
           "value_score": 61
         },
         {
-          "plan_name": "Asia Premium Short Trip",
-          "provider": "TSimTech",
-          "price": 5.99,
-          "currency": "USD",
-          "data_gb": 3.0,
-          "unlimited": false,
-          "price_per_gb": 2.0,
-          "validity_days": 5,
-          "network": "5G",
-          "hotspot": true,
-          "value_score": 61
-        },
-        {
-          "plan_name": "Asia Premium 3 GB",
-          "provider": "TSimTech",
-          "price": 6.99,
-          "currency": "USD",
-          "data_gb": 3.0,
-          "unlimited": false,
-          "price_per_gb": 2.33,
-          "validity_days": 7,
-          "network": "5G",
-          "hotspot": true,
-          "value_score": 61
-        },
-        {
-          "plan_name": "APAC 7 GB",
-          "provider": "3",
-          "price": 13.99,
-          "currency": "USD",
-          "data_gb": 7.0,
-          "unlimited": false,
-          "price_per_gb": 2.0,
-          "validity_days": 30,
-          "network": "4G",
-          "hotspot": true,
-          "value_score": 61
-        },
-        {
-          "plan_name": "Discover Global 10 GB",
-          "provider": "Airalo",
-          "price": 35.99,
+          "plan_name": "Europe Asia and USA 10 GB",
+          "provider": "Sparks",
+          "price": 27.99,
           "currency": "USD",
           "data_gb": 10.0,
           "unlimited": false,
-          "price_per_gb": 3.6,
-          "validity_days": 30,
-          "network": "4G",
-          "hotspot": true,
-          "value_score": 61
-        },
-        {
-          "plan_name": "Best World 10 GB",
-          "provider": "Ubigi",
-          "price": 39.99,
-          "currency": "USD",
-          "data_gb": 10.0,
-          "unlimited": false,
-          "price_per_gb": 4.0,
+          "price_per_gb": 2.8,
           "validity_days": 30,
           "network": "4G",
           "hotspot": true,
@@ -8282,6 +8854,32 @@
           "value_score": 60
         },
         {
+          "plan_name": "Asia Premium Short Trip",
+          "provider": "TSimTech",
+          "price": 5.99,
+          "currency": "USD",
+          "data_gb": 3.0,
+          "unlimited": false,
+          "price_per_gb": 2.0,
+          "validity_days": 5,
+          "network": "5G",
+          "hotspot": true,
+          "value_score": 60
+        },
+        {
+          "plan_name": "Asia Premium 3 GB",
+          "provider": "TSimTech",
+          "price": 6.99,
+          "currency": "USD",
+          "data_gb": 3.0,
+          "unlimited": false,
+          "price_per_gb": 2.33,
+          "validity_days": 7,
+          "network": "5G",
+          "hotspot": true,
+          "value_score": 60
+        },
+        {
           "plan_name": "Asialink 5 GB",
           "provider": "Airalo",
           "price": 9.99,
@@ -8295,13 +8893,39 @@
           "value_score": 60
         },
         {
-          "plan_name": "Europe Asia and USA 5 GB",
-          "provider": "Sparks",
-          "price": 16.99,
+          "plan_name": "APAC 7 GB",
+          "provider": "3",
+          "price": 13.99,
           "currency": "USD",
-          "data_gb": 5.0,
+          "data_gb": 7.0,
           "unlimited": false,
-          "price_per_gb": 3.4,
+          "price_per_gb": 2.0,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 60
+        },
+        {
+          "plan_name": "Discover Global 10 GB",
+          "provider": "Airalo",
+          "price": 35.99,
+          "currency": "USD",
+          "data_gb": 10.0,
+          "unlimited": false,
+          "price_per_gb": 3.6,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 60
+        },
+        {
+          "plan_name": "Best World 10 GB",
+          "provider": "Ubigi",
+          "price": 39.99,
+          "currency": "USD",
+          "data_gb": 10.0,
+          "unlimited": false,
+          "price_per_gb": 4.0,
           "validity_days": 30,
           "network": "4G",
           "hotspot": true,
@@ -8321,13 +8945,13 @@
           "value_score": 59
         },
         {
-          "plan_name": "Discover Global 5 GB",
-          "provider": "Airalo",
-          "price": 21.99,
+          "plan_name": "Europe Asia and USA 5 GB",
+          "provider": "Sparks",
+          "price": 16.99,
           "currency": "USD",
           "data_gb": 5.0,
           "unlimited": false,
-          "price_per_gb": 4.4,
+          "price_per_gb": 3.4,
           "validity_days": 30,
           "network": "4G",
           "hotspot": true,
@@ -8347,6 +8971,19 @@
           "value_score": 58
         },
         {
+          "plan_name": "Discover Global 5 GB",
+          "provider": "Airalo",
+          "price": 21.99,
+          "currency": "USD",
+          "data_gb": 5.0,
+          "unlimited": false,
+          "price_per_gb": 4.4,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 58
+        },
+        {
           "plan_name": "Discover Global 3 GB",
           "provider": "Airalo",
           "price": 14.99,
@@ -8357,7 +8994,7 @@
           "validity_days": 30,
           "network": "4G",
           "hotspot": true,
-          "value_score": 58
+          "value_score": 57
         },
         {
           "plan_name": "Global Special 3 GB",
@@ -8370,7 +9007,20 @@
           "validity_days": 30,
           "network": "4G",
           "hotspot": true,
-          "value_score": 58
+          "value_score": 57
+        },
+        {
+          "plan_name": "48.83 GB · 30 days · Vietnam",
+          "provider": "MeiSIM",
+          "price": 50.57,
+          "currency": "USD",
+          "data_gb": 48.83,
+          "unlimited": false,
+          "price_per_gb": 1.04,
+          "validity_days": 30,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 57
         },
         {
           "plan_name": "Best World 3 GB",
@@ -8383,7 +9033,7 @@
           "validity_days": 30,
           "network": "4G",
           "hotspot": true,
-          "value_score": 57
+          "value_score": 56
         },
         {
           "plan_name": "Global Special 2 GB",
@@ -8397,19 +9047,6 @@
           "network": "4G",
           "hotspot": true,
           "value_score": 55
-        },
-        {
-          "plan_name": "Europe Asia and USA 1 GB",
-          "provider": "Sparks",
-          "price": 5.99,
-          "currency": "USD",
-          "data_gb": 1.0,
-          "unlimited": false,
-          "price_per_gb": 5.99,
-          "validity_days": 14,
-          "network": "4G",
-          "hotspot": true,
-          "value_score": 54
         },
         {
           "plan_name": "Best World 1 GB",
@@ -8438,6 +9075,19 @@
           "value_score": 54
         },
         {
+          "plan_name": "Europe Asia and USA 1 GB",
+          "provider": "Sparks",
+          "price": 5.99,
+          "currency": "USD",
+          "data_gb": 1.0,
+          "unlimited": false,
+          "price_per_gb": 5.99,
+          "validity_days": 14,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 53
+        },
+        {
           "plan_name": "Global Special 1 GB",
           "provider": "Sparks",
           "price": 7.49,
@@ -8464,6 +9114,32 @@
           "value_score": 50
         },
         {
+          "plan_name": "19.53 GB · 30 days · Vietnam",
+          "provider": "MeiSIM",
+          "price": 26.8,
+          "currency": "USD",
+          "data_gb": 19.53,
+          "unlimited": false,
+          "price_per_gb": 1.37,
+          "validity_days": 30,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 49
+        },
+        {
+          "plan_name": "9.77 GB · 30 days · Vietnam",
+          "provider": "MeiSIM",
+          "price": 12.6,
+          "currency": "USD",
+          "data_gb": 9.77,
+          "unlimited": false,
+          "price_per_gb": 1.29,
+          "validity_days": 30,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 47
+        },
+        {
           "plan_name": "4.88 GB · 30 days · Vietnam",
           "provider": "MeiSIM",
           "price": 8.41,
@@ -8474,7 +9150,7 @@
           "validity_days": 30,
           "network": "Unknown",
           "hotspot": false,
-          "value_score": 46
+          "value_score": 45
         },
         {
           "plan_name": "2.93 GB · 30 days · Vietnam",
