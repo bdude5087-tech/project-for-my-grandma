@@ -1,8 +1,8 @@
 {
   "meta": {
     "source": "meisim_usa_api",
-    "last_updated": "2026-12-26T17:44:43Z",
-    "plan_count": 402
+    "last_updated": "2026-12-27T06:00:24Z",
+    "plan_count": 368
   },
   "providers": [
     {
@@ -338,7 +338,7 @@
     {
       "name": "MeiSIM",
       "logo": null,
-      "plan_count": 116,
+      "plan_count": 80,
       "country_codes": [
         "ES",
         "FR",
@@ -454,7 +454,7 @@
     {
       "name": "Sparks",
       "logo": "https://meisimusa-backend.vercel.app/img/logo/d012f843ac652c615d80228c",
-      "plan_count": 83,
+      "plan_count": 84,
       "country_codes": [
         "AD",
         "AE",
@@ -661,13 +661,14 @@
     {
       "name": "Ubigi",
       "logo": "https://meisimusa-backend.vercel.app/img/logo/6b2d66e25c370537e497a946",
-      "plan_count": 6,
+      "plan_count": 7,
       "country_codes": [
         "AD",
         "AE",
         "AG",
         "AI",
         "AL",
+        "AM",
         "AR",
         "AT",
         "AU",
@@ -676,6 +677,7 @@
         "BA",
         "BB",
         "BE",
+        "BF",
         "BG",
         "BH",
         "BJ",
@@ -688,6 +690,7 @@
         "BS",
         "BW",
         "BY",
+        "BZ",
         "CA",
         "CG",
         "CH",
@@ -697,6 +700,7 @@
         "CN",
         "CO",
         "CR",
+        "CV",
         "CW",
         "CY",
         "CZ",
@@ -727,6 +731,7 @@
         "GP",
         "GR",
         "GT",
+        "GU",
         "GW",
         "GY",
         "HK",
@@ -759,6 +764,7 @@
         "LI",
         "LK",
         "LR",
+        "LS",
         "LT",
         "LU",
         "LV",
@@ -778,10 +784,13 @@
         "MU",
         "MX",
         "MY",
+        "MZ",
+        "NC",
         "NG",
         "NI",
         "NL",
         "NO",
+        "NP",
         "NR",
         "NZ",
         "OM",
@@ -814,6 +823,8 @@
         "SX",
         "SZ",
         "TC",
+        "TD",
+        "TG",
         "TH",
         "TJ",
         "TN",
