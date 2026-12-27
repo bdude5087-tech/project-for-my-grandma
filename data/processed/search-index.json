@@ -1,8 +1,8 @@
 {
   "meta": {
     "source": "meisim_usa_api",
-    "last_updated": "2026-12-27T06:00:24Z",
-    "plan_count": 368
+    "last_updated": "2026-12-27T18:08:00Z",
+    "plan_count": 400
   },
   "destinations": [
     {
@@ -10,7 +10,7 @@
       "name": "Japan",
       "slug": "japan",
       "url_name": null,
-      "plan_count": 103,
+      "plan_count": 99,
       "provider_count": 9,
       "cheapest_price": 3.99,
       "plans": [
@@ -366,19 +366,6 @@
           "value_score": 67
         },
         {
-          "plan_name": "Unlimited · 10 days · Japan",
-          "provider": "MeiSIM",
-          "price": 22.38,
-          "currency": "USD",
-          "data_gb": null,
-          "unlimited": true,
-          "price_per_gb": null,
-          "validity_days": 10,
-          "network": "Unknown",
-          "hotspot": false,
-          "value_score": 67
-        },
-        {
           "plan_name": "China Korea Japan 25 GB",
           "provider": "TSimTech",
           "price": 23.99,
@@ -402,19 +389,6 @@
           "validity_days": 30,
           "network": "5G",
           "hotspot": true,
-          "value_score": 67
-        },
-        {
-          "plan_name": "Unlimited · 15 days · Japan",
-          "provider": "MeiSIM",
-          "price": 33.14,
-          "currency": "USD",
-          "data_gb": null,
-          "unlimited": true,
-          "price_per_gb": null,
-          "validity_days": 15,
-          "network": "Unknown",
-          "hotspot": false,
           "value_score": 67
         },
         {
@@ -457,19 +431,6 @@
           "value_score": 66
         },
         {
-          "plan_name": "Unlimited · 5 days · Japan",
-          "provider": "MeiSIM",
-          "price": 12.13,
-          "currency": "USD",
-          "data_gb": null,
-          "unlimited": true,
-          "price_per_gb": null,
-          "validity_days": 5,
-          "network": "Unknown",
-          "hotspot": false,
-          "value_score": 66
-        },
-        {
           "plan_name": "Japan 15 GB",
           "provider": "TSimTech",
           "price": 12.99,
@@ -493,19 +454,6 @@
           "validity_days": 30,
           "network": "5G",
           "hotspot": true,
-          "value_score": 66
-        },
-        {
-          "plan_name": "Unlimited · 7 days · Japan",
-          "provider": "MeiSIM",
-          "price": 15.92,
-          "currency": "USD",
-          "data_gb": null,
-          "unlimited": true,
-          "price_per_gb": null,
-          "validity_days": 7,
-          "network": "Unknown",
-          "hotspot": false,
           "value_score": 66
         },
         {
@@ -964,6 +912,19 @@
           "value_score": 60
         },
         {
+          "plan_name": "Global 20 GB",
+          "provider": "RoamVault",
+          "price": 49.99,
+          "currency": "USD",
+          "data_gb": 20.0,
+          "unlimited": false,
+          "price_per_gb": 2.5,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 60
+        },
+        {
           "plan_name": "Europe Asia and USA 20 GB",
           "provider": "Sparks",
           "price": 52.99,
@@ -1023,6 +984,19 @@
           "data_gb": 10.0,
           "unlimited": false,
           "price_per_gb": 2.8,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 59
+        },
+        {
+          "plan_name": "Global 10 GB",
+          "provider": "RoamVault",
+          "price": 31.99,
+          "currency": "USD",
+          "data_gb": 10.0,
+          "unlimited": false,
+          "price_per_gb": 3.2,
           "validity_days": 30,
           "network": "4G",
           "hotspot": true,
@@ -1094,6 +1068,19 @@
           "value_score": 58
         },
         {
+          "plan_name": "Global 5 GB",
+          "provider": "RoamVault",
+          "price": 18.99,
+          "currency": "USD",
+          "data_gb": 5.0,
+          "unlimited": false,
+          "price_per_gb": 3.8,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 58
+        },
+        {
           "plan_name": "Best World 10 GB",
           "provider": "Ubigi",
           "price": 39.99,
@@ -1159,16 +1146,29 @@
           "value_score": 56
         },
         {
-          "plan_name": "97.66 GB · 30 days · Japan",
-          "provider": "MeiSIM",
-          "price": 92.85,
+          "plan_name": "Global 2 GB",
+          "provider": "RoamVault",
+          "price": 8.49,
           "currency": "USD",
-          "data_gb": 97.66,
+          "data_gb": 2.0,
           "unlimited": false,
-          "price_per_gb": 0.95,
-          "validity_days": 30,
-          "network": "Unknown",
-          "hotspot": false,
+          "price_per_gb": 4.25,
+          "validity_days": 15,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 55
+        },
+        {
+          "plan_name": "Global 3 GB",
+          "provider": "RoamVault",
+          "price": 11.99,
+          "currency": "USD",
+          "data_gb": 3.0,
+          "unlimited": false,
+          "price_per_gb": 4.0,
+          "validity_days": 15,
+          "network": "4G",
+          "hotspot": true,
           "value_score": 55
         },
         {
@@ -1250,58 +1250,6 @@
           "value_score": 50
         },
         {
-          "plan_name": "48.83 GB · 30 days · Japan",
-          "provider": "MeiSIM",
-          "price": 59.06,
-          "currency": "USD",
-          "data_gb": 48.83,
-          "unlimited": false,
-          "price_per_gb": 1.21,
-          "validity_days": 30,
-          "network": "Unknown",
-          "hotspot": false,
-          "value_score": 50
-        },
-        {
-          "plan_name": "World 1 GB",
-          "provider": "Ubigi",
-          "price": 15.99,
-          "currency": "USD",
-          "data_gb": 1.0,
-          "unlimited": false,
-          "price_per_gb": 15.99,
-          "validity_days": 30,
-          "network": "4G",
-          "hotspot": true,
-          "value_score": 49
-        },
-        {
-          "plan_name": "19.53 GB · 30 days · Japan",
-          "provider": "MeiSIM",
-          "price": 23.65,
-          "currency": "USD",
-          "data_gb": 19.53,
-          "unlimited": false,
-          "price_per_gb": 1.21,
-          "validity_days": 30,
-          "network": "Unknown",
-          "hotspot": false,
-          "value_score": 46
-        },
-        {
-          "plan_name": "9.77 GB · 30 days · Japan",
-          "provider": "MeiSIM",
-          "price": 14.91,
-          "currency": "USD",
-          "data_gb": 9.77,
-          "unlimited": false,
-          "price_per_gb": 1.53,
-          "validity_days": 30,
-          "network": "Unknown",
-          "hotspot": false,
-          "value_score": 45
-        },
-        {
           "plan_name": "4.88 GB · 30 days · Japan",
           "provider": "MeiSIM",
           "price": 9.32,
@@ -1360,7 +1308,7 @@
       "name": "United States",
       "slug": "usa",
       "url_name": "USA",
-      "plan_count": 124,
+      "plan_count": 128,
       "provider_count": 7,
       "cheapest_price": 2.99,
       "plans": [
@@ -2223,6 +2171,19 @@
           "value_score": 62
         },
         {
+          "plan_name": "Global 20 GB",
+          "provider": "RoamVault",
+          "price": 49.99,
+          "currency": "USD",
+          "data_gb": 20.0,
+          "unlimited": false,
+          "price_per_gb": 2.5,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 62
+        },
+        {
           "plan_name": "Europe Asia and USA 20 GB",
           "provider": "Sparks",
           "price": 52.99,
@@ -2334,6 +2295,19 @@
           "data_gb": 10.0,
           "unlimited": false,
           "price_per_gb": 3.0,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 60
+        },
+        {
+          "plan_name": "Global 10 GB",
+          "provider": "RoamVault",
+          "price": 31.99,
+          "currency": "USD",
+          "data_gb": 10.0,
+          "unlimited": false,
+          "price_per_gb": 3.2,
           "validity_days": 30,
           "network": "4G",
           "hotspot": true,
@@ -2477,6 +2451,19 @@
           "data_gb": 3.0,
           "unlimited": false,
           "price_per_gb": 4.0,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 58
+        },
+        {
+          "plan_name": "Global 5 GB",
+          "provider": "RoamVault",
+          "price": 18.99,
+          "currency": "USD",
+          "data_gb": 5.0,
+          "unlimited": false,
+          "price_per_gb": 3.8,
           "validity_days": 30,
           "network": "4G",
           "hotspot": true,
@@ -2639,6 +2626,19 @@
           "value_score": 55
         },
         {
+          "plan_name": "Global 2 GB",
+          "provider": "RoamVault",
+          "price": 8.49,
+          "currency": "USD",
+          "data_gb": 2.0,
+          "unlimited": false,
+          "price_per_gb": 4.25,
+          "validity_days": 15,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 55
+        },
+        {
           "plan_name": "USA 2 GB 20 Minutes",
           "provider": "Airalo",
           "price": 8.99,
@@ -2646,6 +2646,19 @@
           "data_gb": 2.0,
           "unlimited": false,
           "price_per_gb": 4.5,
+          "validity_days": 15,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 55
+        },
+        {
+          "plan_name": "Global 3 GB",
+          "provider": "RoamVault",
+          "price": 11.99,
+          "currency": "USD",
+          "data_gb": 3.0,
+          "unlimited": false,
+          "price_per_gb": 4.0,
           "validity_days": 15,
           "network": "4G",
           "hotspot": true,
@@ -2873,19 +2886,6 @@
           "value_score": 50
         },
         {
-          "plan_name": "World 1 GB",
-          "provider": "Ubigi",
-          "price": 15.99,
-          "currency": "USD",
-          "data_gb": 1.0,
-          "unlimited": false,
-          "price_per_gb": 15.99,
-          "validity_days": 30,
-          "network": "4G",
-          "hotspot": true,
-          "value_score": 49
-        },
-        {
           "plan_name": "19.53 GB · 30 days · United States",
           "provider": "MeiSIM",
           "price": 25.67,
@@ -2983,8 +2983,8 @@
       "name": "India",
       "slug": "india",
       "url_name": null,
-      "plan_count": 53,
-      "provider_count": 7,
+      "plan_count": 57,
+      "provider_count": 8,
       "cheapest_price": 3.99,
       "plans": [
         {
@@ -3235,6 +3235,19 @@
           "value_score": 68
         },
         {
+          "plan_name": "Global 20 GB",
+          "provider": "RoamVault",
+          "price": 49.99,
+          "currency": "USD",
+          "data_gb": 20.0,
+          "unlimited": false,
+          "price_per_gb": 2.5,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 68
+        },
+        {
           "plan_name": "Europe Asia and USA 20 GB",
           "provider": "Sparks",
           "price": 52.99,
@@ -3378,6 +3391,19 @@
           "value_score": 63
         },
         {
+          "plan_name": "Global 10 GB",
+          "provider": "RoamVault",
+          "price": 31.99,
+          "currency": "USD",
+          "data_gb": 10.0,
+          "unlimited": false,
+          "price_per_gb": 3.2,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 63
+        },
+        {
           "plan_name": "APAC 7 GB",
           "provider": "3",
           "price": 13.99,
@@ -3469,6 +3495,19 @@
           "value_score": 60
         },
         {
+          "plan_name": "Global 5 GB",
+          "provider": "RoamVault",
+          "price": 18.99,
+          "currency": "USD",
+          "data_gb": 5.0,
+          "unlimited": false,
+          "price_per_gb": 3.8,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 60
+        },
+        {
           "plan_name": "India 1 GB",
           "provider": "Sparks",
           "price": 4.99,
@@ -3545,6 +3584,32 @@
           "network": "4G",
           "hotspot": true,
           "value_score": 57
+        },
+        {
+          "plan_name": "Global 2 GB",
+          "provider": "RoamVault",
+          "price": 8.49,
+          "currency": "USD",
+          "data_gb": 2.0,
+          "unlimited": false,
+          "price_per_gb": 4.25,
+          "validity_days": 15,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 56
+        },
+        {
+          "plan_name": "Global 3 GB",
+          "provider": "RoamVault",
+          "price": 11.99,
+          "currency": "USD",
+          "data_gb": 3.0,
+          "unlimited": false,
+          "price_per_gb": 4.0,
+          "validity_days": 15,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 56
         },
         {
           "plan_name": "Global Special 2 GB",
@@ -3638,19 +3703,6 @@
           "value_score": 50
         },
         {
-          "plan_name": "World 1 GB",
-          "provider": "Ubigi",
-          "price": 15.99,
-          "currency": "USD",
-          "data_gb": 1.0,
-          "unlimited": false,
-          "price_per_gb": 15.99,
-          "validity_days": 30,
-          "network": "4G",
-          "hotspot": true,
-          "value_score": 49
-        },
-        {
           "plan_name": "1.95 GB · 15 days · India",
           "provider": "MeiSIM",
           "price": 8.96,
@@ -3683,7 +3735,7 @@
       "name": "Thailand",
       "slug": "thailand",
       "url_name": null,
-      "plan_count": 81,
+      "plan_count": 85,
       "provider_count": 8,
       "cheapest_price": 3.49,
       "plans": [
@@ -4208,6 +4260,19 @@
           "value_score": 66
         },
         {
+          "plan_name": "Global 20 GB",
+          "provider": "RoamVault",
+          "price": 49.99,
+          "currency": "USD",
+          "data_gb": 20.0,
+          "unlimited": false,
+          "price_per_gb": 2.5,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 66
+        },
+        {
           "plan_name": "Europe Asia and USA 20 GB",
           "provider": "Sparks",
           "price": 52.99,
@@ -4390,6 +4455,19 @@
           "value_score": 62
         },
         {
+          "plan_name": "Global 10 GB",
+          "provider": "RoamVault",
+          "price": 31.99,
+          "currency": "USD",
+          "data_gb": 10.0,
+          "unlimited": false,
+          "price_per_gb": 3.2,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 62
+        },
+        {
           "plan_name": "Singapore Malaysia Thailand 3 GB",
           "provider": "TSimTech",
           "price": 3.49,
@@ -4533,6 +4611,19 @@
           "value_score": 59
         },
         {
+          "plan_name": "Global 5 GB",
+          "provider": "RoamVault",
+          "price": 18.99,
+          "currency": "USD",
+          "data_gb": 5.0,
+          "unlimited": false,
+          "price_per_gb": 3.8,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 59
+        },
+        {
           "plan_name": "Discover Global 5 GB",
           "provider": "Airalo",
           "price": 21.99,
@@ -4596,6 +4687,32 @@
           "network": "4G",
           "hotspot": true,
           "value_score": 57
+        },
+        {
+          "plan_name": "Global 3 GB",
+          "provider": "RoamVault",
+          "price": 11.99,
+          "currency": "USD",
+          "data_gb": 3.0,
+          "unlimited": false,
+          "price_per_gb": 4.0,
+          "validity_days": 15,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 56
+        },
+        {
+          "plan_name": "Global 2 GB",
+          "provider": "RoamVault",
+          "price": 8.49,
+          "currency": "USD",
+          "data_gb": 2.0,
+          "unlimited": false,
+          "price_per_gb": 4.25,
+          "validity_days": 15,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 55
         },
         {
           "plan_name": "Global Special 2 GB",
@@ -4676,19 +4793,6 @@
           "value_score": 50
         },
         {
-          "plan_name": "World 1 GB",
-          "provider": "Ubigi",
-          "price": 15.99,
-          "currency": "USD",
-          "data_gb": 1.0,
-          "unlimited": false,
-          "price_per_gb": 15.99,
-          "validity_days": 30,
-          "network": "4G",
-          "hotspot": true,
-          "value_score": 49
-        },
-        {
           "plan_name": "4.88 GB · 30 days · Thailand",
           "provider": "MeiSIM",
           "price": 9.82,
@@ -4747,8 +4851,8 @@
       "name": "Mexico",
       "slug": "mexico",
       "url_name": null,
-      "plan_count": 58,
-      "provider_count": 7,
+      "plan_count": 62,
+      "provider_count": 8,
       "cheapest_price": 3.99,
       "plans": [
         {
@@ -4863,6 +4967,19 @@
           "data_gb": 20.0,
           "unlimited": false,
           "price_per_gb": 2.25,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 68
+        },
+        {
+          "plan_name": "Global 20 GB",
+          "provider": "RoamVault",
+          "price": 49.99,
+          "currency": "USD",
+          "data_gb": 20.0,
+          "unlimited": false,
+          "price_per_gb": 2.5,
           "validity_days": 30,
           "network": "4G",
           "hotspot": true,
@@ -4986,6 +5103,19 @@
           "value_score": 63
         },
         {
+          "plan_name": "Global 10 GB",
+          "provider": "RoamVault",
+          "price": 31.99,
+          "currency": "USD",
+          "data_gb": 10.0,
+          "unlimited": false,
+          "price_per_gb": 3.2,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 63
+        },
+        {
           "plan_name": "Latin America 10 GB",
           "provider": "Airalo",
           "price": 33.99,
@@ -5084,6 +5214,19 @@
           "data_gb": 5.0,
           "unlimited": false,
           "price_per_gb": 3.4,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 60
+        },
+        {
+          "plan_name": "Global 5 GB",
+          "provider": "RoamVault",
+          "price": 18.99,
+          "currency": "USD",
+          "data_gb": 5.0,
+          "unlimited": false,
+          "price_per_gb": 3.8,
           "validity_days": 30,
           "network": "4G",
           "hotspot": true,
@@ -5311,6 +5454,32 @@
           "value_score": 56
         },
         {
+          "plan_name": "Global 2 GB",
+          "provider": "RoamVault",
+          "price": 8.49,
+          "currency": "USD",
+          "data_gb": 2.0,
+          "unlimited": false,
+          "price_per_gb": 4.25,
+          "validity_days": 15,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 56
+        },
+        {
+          "plan_name": "Global 3 GB",
+          "provider": "RoamVault",
+          "price": 11.99,
+          "currency": "USD",
+          "data_gb": 3.0,
+          "unlimited": false,
+          "price_per_gb": 4.0,
+          "validity_days": 15,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 56
+        },
+        {
           "plan_name": "LatAm 2 GB",
           "provider": "eSIMGo",
           "price": 9.49,
@@ -5491,19 +5660,6 @@
           "network": "4G",
           "hotspot": true,
           "value_score": 50
-        },
-        {
-          "plan_name": "World 1 GB",
-          "provider": "Ubigi",
-          "price": 15.99,
-          "currency": "USD",
-          "data_gb": 1.0,
-          "unlimited": false,
-          "price_per_gb": 15.99,
-          "validity_days": 30,
-          "network": "4G",
-          "hotspot": true,
-          "value_score": 49
         }
       ]
     },
@@ -5512,8 +5668,8 @@
       "name": "United Kingdom",
       "slug": "uk",
       "url_name": "UK",
-      "plan_count": 87,
-      "provider_count": 7,
+      "plan_count": 91,
+      "provider_count": 8,
       "cheapest_price": 2.49,
       "plans": [
         {
@@ -6232,6 +6388,19 @@
           "value_score": 62
         },
         {
+          "plan_name": "Global 20 GB",
+          "provider": "RoamVault",
+          "price": 49.99,
+          "currency": "USD",
+          "data_gb": 20.0,
+          "unlimited": false,
+          "price_per_gb": 2.5,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 62
+        },
+        {
           "plan_name": "Europe Asia and USA 20 GB",
           "provider": "Sparks",
           "price": 52.99,
@@ -6278,6 +6447,19 @@
           "data_gb": 10.0,
           "unlimited": false,
           "price_per_gb": 2.8,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 60
+        },
+        {
+          "plan_name": "Global 10 GB",
+          "provider": "RoamVault",
+          "price": 31.99,
+          "currency": "USD",
+          "data_gb": 10.0,
+          "unlimited": false,
+          "price_per_gb": 3.2,
           "validity_days": 30,
           "network": "4G",
           "hotspot": true,
@@ -6401,6 +6583,19 @@
           "value_score": 58
         },
         {
+          "plan_name": "Global 5 GB",
+          "provider": "RoamVault",
+          "price": 18.99,
+          "currency": "USD",
+          "data_gb": 5.0,
+          "unlimited": false,
+          "price_per_gb": 3.8,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 58
+        },
+        {
           "plan_name": "EUconnect 5 GB",
           "provider": "Airalo",
           "price": 19.0,
@@ -6464,6 +6659,32 @@
           "network": "4G",
           "hotspot": true,
           "value_score": 56
+        },
+        {
+          "plan_name": "Global 2 GB",
+          "provider": "RoamVault",
+          "price": 8.49,
+          "currency": "USD",
+          "data_gb": 2.0,
+          "unlimited": false,
+          "price_per_gb": 4.25,
+          "validity_days": 15,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 55
+        },
+        {
+          "plan_name": "Global 3 GB",
+          "provider": "RoamVault",
+          "price": 11.99,
+          "currency": "USD",
+          "data_gb": 3.0,
+          "unlimited": false,
+          "price_per_gb": 4.0,
+          "validity_days": 15,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 55
         },
         {
           "plan_name": "Balkans Special 1 GB",
@@ -6557,19 +6778,6 @@
           "value_score": 50
         },
         {
-          "plan_name": "World 1 GB",
-          "provider": "Ubigi",
-          "price": 15.99,
-          "currency": "USD",
-          "data_gb": 1.0,
-          "unlimited": false,
-          "price_per_gb": 15.99,
-          "validity_days": 30,
-          "network": "4G",
-          "hotspot": true,
-          "value_score": 49
-        },
-        {
           "plan_name": "19.53 GB · 30 days · United Kingdom",
           "provider": "MeiSIM",
           "price": 16.71,
@@ -6654,8 +6862,8 @@
       "name": "Italy",
       "slug": "italy",
       "url_name": null,
-      "plan_count": 76,
-      "provider_count": 7,
+      "plan_count": 92,
+      "provider_count": 8,
       "cheapest_price": 2.49,
       "plans": [
         {
@@ -6932,6 +7140,19 @@
           "value_score": 70
         },
         {
+          "plan_name": "Unlimited · 30 days · Italy",
+          "provider": "MeiSIM",
+          "price": 35.98,
+          "currency": "USD",
+          "data_gb": null,
+          "unlimited": true,
+          "price_per_gb": null,
+          "validity_days": 30,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 70
+        },
+        {
           "plan_name": "Global 13 GB Yearly",
           "provider": "3",
           "price": 41.99,
@@ -7010,6 +7231,19 @@
           "value_score": 67
         },
         {
+          "plan_name": "Unlimited · 10 days · Italy",
+          "provider": "MeiSIM",
+          "price": 12.92,
+          "currency": "USD",
+          "data_gb": null,
+          "unlimited": true,
+          "price_per_gb": null,
+          "validity_days": 10,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 67
+        },
+        {
           "plan_name": "Europe and USA 12 GB",
           "provider": "Sparks",
           "price": 12.99,
@@ -7062,6 +7296,19 @@
           "value_score": 67
         },
         {
+          "plan_name": "Unlimited · 15 days · Italy",
+          "provider": "MeiSIM",
+          "price": 18.77,
+          "currency": "USD",
+          "data_gb": null,
+          "unlimited": true,
+          "price_per_gb": null,
+          "validity_days": 15,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 67
+        },
+        {
           "plan_name": "Half Global 36 GB",
           "provider": "3",
           "price": 29.99,
@@ -7073,6 +7320,19 @@
           "network": "4G",
           "hotspot": true,
           "value_score": 67
+        },
+        {
+          "plan_name": "Unlimited · 5 days · Italy",
+          "provider": "MeiSIM",
+          "price": 7.12,
+          "currency": "USD",
+          "data_gb": null,
+          "unlimited": true,
+          "price_per_gb": null,
+          "validity_days": 5,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 66
         },
         {
           "plan_name": "Europe 7 GB",
@@ -7101,6 +7361,19 @@
           "value_score": 66
         },
         {
+          "plan_name": "Unlimited · 7 days · Italy",
+          "provider": "MeiSIM",
+          "price": 9.39,
+          "currency": "USD",
+          "data_gb": null,
+          "unlimited": true,
+          "price_per_gb": null,
+          "validity_days": 7,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 66
+        },
+        {
           "plan_name": "Europe Special 10 GB",
           "provider": "Sparks",
           "price": 11.99,
@@ -7122,6 +7395,19 @@
           "unlimited": true,
           "price_per_gb": null,
           "validity_days": 1,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 65
+        },
+        {
+          "plan_name": "Unlimited · 3 days · Italy",
+          "provider": "MeiSIM",
+          "price": 4.74,
+          "currency": "USD",
+          "data_gb": null,
+          "unlimited": true,
+          "price_per_gb": null,
+          "validity_days": 3,
           "network": "Unknown",
           "hotspot": false,
           "value_score": 65
@@ -7163,6 +7449,19 @@
           "validity_days": 5,
           "network": "4G",
           "hotspot": true,
+          "value_score": 65
+        },
+        {
+          "plan_name": "97.66 GB · 30 days · Italy",
+          "provider": "MeiSIM",
+          "price": 53.25,
+          "currency": "USD",
+          "data_gb": 97.66,
+          "unlimited": false,
+          "price_per_gb": 0.55,
+          "validity_days": 30,
+          "network": "Unknown",
+          "hotspot": false,
           "value_score": 65
         },
         {
@@ -7283,6 +7582,19 @@
           "value_score": 62
         },
         {
+          "plan_name": "Global 20 GB",
+          "provider": "RoamVault",
+          "price": 49.99,
+          "currency": "USD",
+          "data_gb": 20.0,
+          "unlimited": false,
+          "price_per_gb": 2.5,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 62
+        },
+        {
           "plan_name": "Europe Asia and USA 20 GB",
           "provider": "Sparks",
           "price": 52.99,
@@ -7329,6 +7641,19 @@
           "data_gb": 10.0,
           "unlimited": false,
           "price_per_gb": 2.8,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 60
+        },
+        {
+          "plan_name": "Global 10 GB",
+          "provider": "RoamVault",
+          "price": 31.99,
+          "currency": "USD",
+          "data_gb": 10.0,
+          "unlimited": false,
+          "price_per_gb": 3.2,
           "validity_days": 30,
           "network": "4G",
           "hotspot": true,
@@ -7452,6 +7777,19 @@
           "value_score": 58
         },
         {
+          "plan_name": "Global 5 GB",
+          "provider": "RoamVault",
+          "price": 18.99,
+          "currency": "USD",
+          "data_gb": 5.0,
+          "unlimited": false,
+          "price_per_gb": 3.8,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 58
+        },
+        {
           "plan_name": "EUconnect 5 GB",
           "provider": "Airalo",
           "price": 19.0,
@@ -7515,6 +7853,45 @@
           "network": "4G",
           "hotspot": true,
           "value_score": 56
+        },
+        {
+          "plan_name": "Global 2 GB",
+          "provider": "RoamVault",
+          "price": 8.49,
+          "currency": "USD",
+          "data_gb": 2.0,
+          "unlimited": false,
+          "price_per_gb": 4.25,
+          "validity_days": 15,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 55
+        },
+        {
+          "plan_name": "Global 3 GB",
+          "provider": "RoamVault",
+          "price": 11.99,
+          "currency": "USD",
+          "data_gb": 3.0,
+          "unlimited": false,
+          "price_per_gb": 4.0,
+          "validity_days": 15,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 55
+        },
+        {
+          "plan_name": "48.83 GB · 30 days · Italy",
+          "provider": "MeiSIM",
+          "price": 27.15,
+          "currency": "USD",
+          "data_gb": 48.83,
+          "unlimited": false,
+          "price_per_gb": 0.56,
+          "validity_days": 30,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 55
         },
         {
           "plan_name": "Balkans Special 1 GB",
@@ -7608,17 +7985,56 @@
           "value_score": 50
         },
         {
-          "plan_name": "World 1 GB",
-          "provider": "Ubigi",
-          "price": 15.99,
+          "plan_name": "19.53 GB · 30 days · Italy",
+          "provider": "MeiSIM",
+          "price": 12.72,
           "currency": "USD",
-          "data_gb": 1.0,
+          "data_gb": 19.53,
           "unlimited": false,
-          "price_per_gb": 15.99,
+          "price_per_gb": 0.65,
           "validity_days": 30,
-          "network": "4G",
-          "hotspot": true,
+          "network": "Unknown",
+          "hotspot": false,
           "value_score": 49
+        },
+        {
+          "plan_name": "9.77 GB · 30 days · Italy",
+          "provider": "MeiSIM",
+          "price": 7.81,
+          "currency": "USD",
+          "data_gb": 9.77,
+          "unlimited": false,
+          "price_per_gb": 0.8,
+          "validity_days": 30,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 46
+        },
+        {
+          "plan_name": "2.93 GB · 30 days · Italy",
+          "provider": "MeiSIM",
+          "price": 4.49,
+          "currency": "USD",
+          "data_gb": 2.93,
+          "unlimited": false,
+          "price_per_gb": 1.53,
+          "validity_days": 30,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 45
+        },
+        {
+          "plan_name": "4.88 GB · 30 days · Italy",
+          "provider": "MeiSIM",
+          "price": 4.7,
+          "currency": "USD",
+          "data_gb": 4.88,
+          "unlimited": false,
+          "price_per_gb": 0.96,
+          "validity_days": 30,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 45
         },
         {
           "plan_name": "1.95 GB · 15 days · Italy",
@@ -7653,8 +8069,8 @@
       "name": "Vietnam",
       "slug": "vietnam",
       "url_name": null,
-      "plan_count": 71,
-      "provider_count": 7,
+      "plan_count": 75,
+      "provider_count": 8,
       "cheapest_price": 3.53,
       "plans": [
         {
@@ -8087,6 +8503,19 @@
           "value_score": 66
         },
         {
+          "plan_name": "Global 20 GB",
+          "provider": "RoamVault",
+          "price": 49.99,
+          "currency": "USD",
+          "data_gb": 20.0,
+          "unlimited": false,
+          "price_per_gb": 2.5,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 66
+        },
+        {
           "plan_name": "Europe Asia and USA 20 GB",
           "provider": "Sparks",
           "price": 52.99,
@@ -8243,6 +8672,19 @@
           "value_score": 62
         },
         {
+          "plan_name": "Global 10 GB",
+          "provider": "RoamVault",
+          "price": 31.99,
+          "currency": "USD",
+          "data_gb": 10.0,
+          "unlimited": false,
+          "price_per_gb": 3.2,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 62
+        },
+        {
           "plan_name": "Vietnam Plus 3 GB",
           "provider": "TSimTech",
           "price": 5.49,
@@ -8373,6 +8815,19 @@
           "value_score": 59
         },
         {
+          "plan_name": "Global 5 GB",
+          "provider": "RoamVault",
+          "price": 18.99,
+          "currency": "USD",
+          "data_gb": 5.0,
+          "unlimited": false,
+          "price_per_gb": 3.8,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 59
+        },
+        {
           "plan_name": "Discover Global 5 GB",
           "provider": "Airalo",
           "price": 21.99,
@@ -8436,6 +8891,32 @@
           "network": "4G",
           "hotspot": true,
           "value_score": 57
+        },
+        {
+          "plan_name": "Global 3 GB",
+          "provider": "RoamVault",
+          "price": 11.99,
+          "currency": "USD",
+          "data_gb": 3.0,
+          "unlimited": false,
+          "price_per_gb": 4.0,
+          "validity_days": 15,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 56
+        },
+        {
+          "plan_name": "Global 2 GB",
+          "provider": "RoamVault",
+          "price": 8.49,
+          "currency": "USD",
+          "data_gb": 2.0,
+          "unlimited": false,
+          "price_per_gb": 4.25,
+          "validity_days": 15,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 55
         },
         {
           "plan_name": "Global Special 2 GB",
@@ -8516,19 +8997,6 @@
           "value_score": 50
         },
         {
-          "plan_name": "World 1 GB",
-          "provider": "Ubigi",
-          "price": 15.99,
-          "currency": "USD",
-          "data_gb": 1.0,
-          "unlimited": false,
-          "price_per_gb": 15.99,
-          "validity_days": 30,
-          "network": "4G",
-          "hotspot": true,
-          "value_score": 49
-        },
-        {
           "plan_name": "4.88 GB · 30 days · Vietnam",
           "provider": "MeiSIM",
           "price": 8.41,
@@ -8587,8 +9055,8 @@
       "name": "Spain",
       "slug": "spain",
       "url_name": null,
-      "plan_count": 80,
-      "provider_count": 7,
+      "plan_count": 96,
+      "provider_count": 8,
       "cheapest_price": 2.49,
       "plans": [
         {
@@ -8865,6 +9333,19 @@
           "value_score": 70
         },
         {
+          "plan_name": "Unlimited · 30 days · Spain",
+          "provider": "MeiSIM",
+          "price": 37.46,
+          "currency": "USD",
+          "data_gb": null,
+          "unlimited": true,
+          "price_per_gb": null,
+          "validity_days": 30,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 70
+        },
+        {
           "plan_name": "Global 13 GB Yearly",
           "provider": "3",
           "price": 41.99,
@@ -8956,6 +9437,19 @@
           "value_score": 67
         },
         {
+          "plan_name": "Unlimited · 10 days · Spain",
+          "provider": "MeiSIM",
+          "price": 13.56,
+          "currency": "USD",
+          "data_gb": null,
+          "unlimited": true,
+          "price_per_gb": null,
+          "validity_days": 10,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 67
+        },
+        {
           "plan_name": "Europe and USA 15 GB",
           "provider": "Sparks",
           "price": 14.99,
@@ -8995,6 +9489,19 @@
           "value_score": 67
         },
         {
+          "plan_name": "Unlimited · 15 days · Spain",
+          "provider": "MeiSIM",
+          "price": 19.8,
+          "currency": "USD",
+          "data_gb": null,
+          "unlimited": true,
+          "price_per_gb": null,
+          "validity_days": 15,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 67
+        },
+        {
           "plan_name": "Half Global 36 GB",
           "provider": "3",
           "price": 29.99,
@@ -9006,6 +9513,19 @@
           "network": "4G",
           "hotspot": true,
           "value_score": 67
+        },
+        {
+          "plan_name": "Unlimited · 5 days · Spain",
+          "provider": "MeiSIM",
+          "price": 7.26,
+          "currency": "USD",
+          "data_gb": null,
+          "unlimited": true,
+          "price_per_gb": null,
+          "validity_days": 5,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 66
         },
         {
           "plan_name": "Europe 7 GB",
@@ -9031,6 +9551,19 @@
           "validity_days": 30,
           "network": "5G",
           "hotspot": true,
+          "value_score": 66
+        },
+        {
+          "plan_name": "Unlimited · 7 days · Spain",
+          "provider": "MeiSIM",
+          "price": 9.85,
+          "currency": "USD",
+          "data_gb": null,
+          "unlimited": true,
+          "price_per_gb": null,
+          "validity_days": 7,
+          "network": "Unknown",
+          "hotspot": false,
           "value_score": 66
         },
         {
@@ -9068,6 +9601,19 @@
           "unlimited": true,
           "price_per_gb": null,
           "validity_days": 1,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 65
+        },
+        {
+          "plan_name": "Unlimited · 3 days · Spain",
+          "provider": "MeiSIM",
+          "price": 5.03,
+          "currency": "USD",
+          "data_gb": null,
+          "unlimited": true,
+          "price_per_gb": null,
+          "validity_days": 3,
           "network": "Unknown",
           "hotspot": false,
           "value_score": 65
@@ -9122,6 +9668,19 @@
           "validity_days": 5,
           "network": "4G",
           "hotspot": true,
+          "value_score": 65
+        },
+        {
+          "plan_name": "97.66 GB · 30 days · Spain",
+          "provider": "MeiSIM",
+          "price": 55.2,
+          "currency": "USD",
+          "data_gb": 97.66,
+          "unlimited": false,
+          "price_per_gb": 0.57,
+          "validity_days": 30,
+          "network": "Unknown",
+          "hotspot": false,
           "value_score": 65
         },
         {
@@ -9229,6 +9788,19 @@
           "value_score": 62
         },
         {
+          "plan_name": "Global 20 GB",
+          "provider": "RoamVault",
+          "price": 49.99,
+          "currency": "USD",
+          "data_gb": 20.0,
+          "unlimited": false,
+          "price_per_gb": 2.5,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 62
+        },
+        {
           "plan_name": "Europe Asia and USA 20 GB",
           "provider": "Sparks",
           "price": 52.99,
@@ -9301,6 +9873,19 @@
           "data_gb": 10.0,
           "unlimited": false,
           "price_per_gb": 2.8,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 60
+        },
+        {
+          "plan_name": "Global 10 GB",
+          "provider": "RoamVault",
+          "price": 31.99,
+          "currency": "USD",
+          "data_gb": 10.0,
+          "unlimited": false,
+          "price_per_gb": 3.2,
           "validity_days": 30,
           "network": "4G",
           "hotspot": true,
@@ -9437,6 +10022,19 @@
           "value_score": 58
         },
         {
+          "plan_name": "Global 5 GB",
+          "provider": "RoamVault",
+          "price": 18.99,
+          "currency": "USD",
+          "data_gb": 5.0,
+          "unlimited": false,
+          "price_per_gb": 3.8,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 58
+        },
+        {
           "plan_name": "EUconnect 5 GB",
           "provider": "Airalo",
           "price": 19.0,
@@ -9500,6 +10098,45 @@
           "network": "4G",
           "hotspot": true,
           "value_score": 56
+        },
+        {
+          "plan_name": "Global 2 GB",
+          "provider": "RoamVault",
+          "price": 8.49,
+          "currency": "USD",
+          "data_gb": 2.0,
+          "unlimited": false,
+          "price_per_gb": 4.25,
+          "validity_days": 15,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 55
+        },
+        {
+          "plan_name": "Global 3 GB",
+          "provider": "RoamVault",
+          "price": 11.99,
+          "currency": "USD",
+          "data_gb": 3.0,
+          "unlimited": false,
+          "price_per_gb": 4.0,
+          "validity_days": 15,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 55
+        },
+        {
+          "plan_name": "48.83 GB · 30 days · Spain",
+          "provider": "MeiSIM",
+          "price": 28.3,
+          "currency": "USD",
+          "data_gb": 48.83,
+          "unlimited": false,
+          "price_per_gb": 0.58,
+          "validity_days": 30,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 55
         },
         {
           "plan_name": "Balkans Special 1 GB",
@@ -9593,17 +10230,56 @@
           "value_score": 50
         },
         {
-          "plan_name": "World 1 GB",
-          "provider": "Ubigi",
-          "price": 15.99,
+          "plan_name": "19.53 GB · 30 days · Spain",
+          "provider": "MeiSIM",
+          "price": 15.19,
           "currency": "USD",
-          "data_gb": 1.0,
+          "data_gb": 19.53,
           "unlimited": false,
-          "price_per_gb": 15.99,
+          "price_per_gb": 0.78,
           "validity_days": 30,
-          "network": "4G",
-          "hotspot": true,
+          "network": "Unknown",
+          "hotspot": false,
           "value_score": 49
+        },
+        {
+          "plan_name": "9.77 GB · 30 days · Spain",
+          "provider": "MeiSIM",
+          "price": 9.23,
+          "currency": "USD",
+          "data_gb": 9.77,
+          "unlimited": false,
+          "price_per_gb": 0.94,
+          "validity_days": 30,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 46
+        },
+        {
+          "plan_name": "4.88 GB · 30 days · Spain",
+          "provider": "MeiSIM",
+          "price": 5.49,
+          "currency": "USD",
+          "data_gb": 4.88,
+          "unlimited": false,
+          "price_per_gb": 1.12,
+          "validity_days": 30,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 45
+        },
+        {
+          "plan_name": "2.93 GB · 30 days · Spain",
+          "provider": "MeiSIM",
+          "price": 4.99,
+          "currency": "USD",
+          "data_gb": 2.93,
+          "unlimited": false,
+          "price_per_gb": 1.7,
+          "validity_days": 30,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 44
         },
         {
           "plan_name": "1.95 GB · 15 days · Spain",
@@ -9638,8 +10314,8 @@
       "name": "France",
       "slug": "france",
       "url_name": null,
-      "plan_count": 87,
-      "provider_count": 7,
+      "plan_count": 103,
+      "provider_count": 8,
       "cheapest_price": 2.49,
       "plans": [
         {
@@ -9968,6 +10644,19 @@
           "value_score": 70
         },
         {
+          "plan_name": "Unlimited · 30 days · France",
+          "provider": "MeiSIM",
+          "price": 35.98,
+          "currency": "USD",
+          "data_gb": null,
+          "unlimited": true,
+          "price_per_gb": null,
+          "validity_days": 30,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 70
+        },
+        {
           "plan_name": "Global 13 GB Yearly",
           "provider": "3",
           "price": 41.99,
@@ -10046,6 +10735,19 @@
           "value_score": 67
         },
         {
+          "plan_name": "Unlimited · 10 days · France",
+          "provider": "MeiSIM",
+          "price": 12.92,
+          "currency": "USD",
+          "data_gb": null,
+          "unlimited": true,
+          "price_per_gb": null,
+          "validity_days": 10,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 67
+        },
+        {
           "plan_name": "Europe and USA 12 GB",
           "provider": "Sparks",
           "price": 12.99,
@@ -10111,6 +10813,19 @@
           "value_score": 67
         },
         {
+          "plan_name": "Unlimited · 15 days · France",
+          "provider": "MeiSIM",
+          "price": 18.77,
+          "currency": "USD",
+          "data_gb": null,
+          "unlimited": true,
+          "price_per_gb": null,
+          "validity_days": 15,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 67
+        },
+        {
           "plan_name": "Half Global 36 GB",
           "provider": "3",
           "price": 29.99,
@@ -10122,6 +10837,19 @@
           "network": "4G",
           "hotspot": true,
           "value_score": 67
+        },
+        {
+          "plan_name": "Unlimited · 5 days · France",
+          "provider": "MeiSIM",
+          "price": 7.12,
+          "currency": "USD",
+          "data_gb": null,
+          "unlimited": true,
+          "price_per_gb": null,
+          "validity_days": 5,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 66
         },
         {
           "plan_name": "Europe 7 GB",
@@ -10163,6 +10891,19 @@
           "value_score": 66
         },
         {
+          "plan_name": "Unlimited · 7 days · France",
+          "provider": "MeiSIM",
+          "price": 9.39,
+          "currency": "USD",
+          "data_gb": null,
+          "unlimited": true,
+          "price_per_gb": null,
+          "validity_days": 7,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 66
+        },
+        {
           "plan_name": "Europe Special 10 GB",
           "provider": "Sparks",
           "price": 11.99,
@@ -10197,6 +10938,19 @@
           "unlimited": true,
           "price_per_gb": null,
           "validity_days": 1,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 65
+        },
+        {
+          "plan_name": "Unlimited · 3 days · France",
+          "provider": "MeiSIM",
+          "price": 4.74,
+          "currency": "USD",
+          "data_gb": null,
+          "unlimited": true,
+          "price_per_gb": null,
+          "validity_days": 3,
           "network": "Unknown",
           "hotspot": false,
           "value_score": 65
@@ -10251,6 +11005,19 @@
           "validity_days": 5,
           "network": "4G",
           "hotspot": true,
+          "value_score": 65
+        },
+        {
+          "plan_name": "97.66 GB · 30 days · France",
+          "provider": "MeiSIM",
+          "price": 36.26,
+          "currency": "USD",
+          "data_gb": 97.66,
+          "unlimited": false,
+          "price_per_gb": 0.37,
+          "validity_days": 30,
+          "network": "Unknown",
+          "hotspot": false,
           "value_score": 65
         },
         {
@@ -10384,6 +11151,19 @@
           "value_score": 62
         },
         {
+          "plan_name": "Global 20 GB",
+          "provider": "RoamVault",
+          "price": 49.99,
+          "currency": "USD",
+          "data_gb": 20.0,
+          "unlimited": false,
+          "price_per_gb": 2.5,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 62
+        },
+        {
           "plan_name": "Europe Asia and USA 20 GB",
           "provider": "Sparks",
           "price": 52.99,
@@ -10443,6 +11223,19 @@
           "data_gb": 10.0,
           "unlimited": false,
           "price_per_gb": 2.8,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 60
+        },
+        {
+          "plan_name": "Global 10 GB",
+          "provider": "RoamVault",
+          "price": 31.99,
+          "currency": "USD",
+          "data_gb": 10.0,
+          "unlimited": false,
+          "price_per_gb": 3.2,
           "validity_days": 30,
           "network": "4G",
           "hotspot": true,
@@ -10579,6 +11372,19 @@
           "value_score": 58
         },
         {
+          "plan_name": "Global 5 GB",
+          "provider": "RoamVault",
+          "price": 18.99,
+          "currency": "USD",
+          "data_gb": 5.0,
+          "unlimited": false,
+          "price_per_gb": 3.8,
+          "validity_days": 30,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 58
+        },
+        {
           "plan_name": "EUconnect 5 GB",
           "provider": "Airalo",
           "price": 19.0,
@@ -10642,6 +11448,45 @@
           "network": "4G",
           "hotspot": true,
           "value_score": 56
+        },
+        {
+          "plan_name": "Global 2 GB",
+          "provider": "RoamVault",
+          "price": 8.49,
+          "currency": "USD",
+          "data_gb": 2.0,
+          "unlimited": false,
+          "price_per_gb": 4.25,
+          "validity_days": 15,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 55
+        },
+        {
+          "plan_name": "Global 3 GB",
+          "provider": "RoamVault",
+          "price": 11.99,
+          "currency": "USD",
+          "data_gb": 3.0,
+          "unlimited": false,
+          "price_per_gb": 4.0,
+          "validity_days": 15,
+          "network": "4G",
+          "hotspot": true,
+          "value_score": 55
+        },
+        {
+          "plan_name": "48.83 GB · 30 days · France",
+          "provider": "MeiSIM",
+          "price": 27.15,
+          "currency": "USD",
+          "data_gb": 48.83,
+          "unlimited": false,
+          "price_per_gb": 0.56,
+          "validity_days": 30,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 55
         },
         {
           "plan_name": "Balkans Special 1 GB",
@@ -10735,17 +11580,56 @@
           "value_score": 50
         },
         {
-          "plan_name": "World 1 GB",
-          "provider": "Ubigi",
-          "price": 15.99,
+          "plan_name": "19.53 GB · 30 days · France",
+          "provider": "MeiSIM",
+          "price": 12.72,
           "currency": "USD",
-          "data_gb": 1.0,
+          "data_gb": 19.53,
           "unlimited": false,
-          "price_per_gb": 15.99,
+          "price_per_gb": 0.65,
           "validity_days": 30,
-          "network": "4G",
-          "hotspot": true,
+          "network": "Unknown",
+          "hotspot": false,
           "value_score": 49
+        },
+        {
+          "plan_name": "9.77 GB · 30 days · France",
+          "provider": "MeiSIM",
+          "price": 7.81,
+          "currency": "USD",
+          "data_gb": 9.77,
+          "unlimited": false,
+          "price_per_gb": 0.8,
+          "validity_days": 30,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 46
+        },
+        {
+          "plan_name": "2.93 GB · 30 days · France",
+          "provider": "MeiSIM",
+          "price": 4.49,
+          "currency": "USD",
+          "data_gb": 2.93,
+          "unlimited": false,
+          "price_per_gb": 1.53,
+          "validity_days": 30,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 45
+        },
+        {
+          "plan_name": "4.88 GB · 30 days · France",
+          "provider": "MeiSIM",
+          "price": 4.7,
+          "currency": "USD",
+          "data_gb": 4.88,
+          "unlimited": false,
+          "price_per_gb": 0.96,
+          "validity_days": 30,
+          "network": "Unknown",
+          "hotspot": false,
+          "value_score": 45
         },
         {
           "plan_name": "1.95 GB · 15 days · France",
