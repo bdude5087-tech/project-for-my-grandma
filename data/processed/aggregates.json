@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "meisim_usa_api",
-    "last_updated": "2026-12-31T19:58:50Z",
+    "last_updated": "2027-01-01T07:15:33Z",
     "plan_count": 452
   },
   "aggregates": {
@@ -171,7 +171,7 @@
           "value_score": 71
         }
       ],
-      "last_updated": "2026-12-31T19:58:50Z"
+      "last_updated": "2027-01-01T07:15:33Z"
     },
     "US": {
       "country_code": "US",
@@ -337,7 +337,7 @@
           "value_score": 73
         }
       ],
-      "last_updated": "2026-12-31T19:58:50Z"
+      "last_updated": "2027-01-01T07:15:33Z"
     },
     "IN": {
       "country_code": "IN",
@@ -504,7 +504,7 @@
           "value_score": 71
         }
       ],
-      "last_updated": "2026-12-31T19:58:50Z"
+      "last_updated": "2027-01-01T07:15:33Z"
     },
     "TH": {
       "country_code": "TH",
@@ -671,7 +671,7 @@
           "value_score": 73
         }
       ],
-      "last_updated": "2026-12-31T19:58:50Z"
+      "last_updated": "2027-01-01T07:15:33Z"
     },
     "MX": {
       "country_code": "MX",
@@ -839,7 +839,7 @@
           "value_score": 67
         }
       ],
-      "last_updated": "2026-12-31T19:58:50Z"
+      "last_updated": "2027-01-01T07:15:33Z"
     },
     "GB": {
       "country_code": "GB",
@@ -1006,7 +1006,7 @@
           "value_score": 77
         }
       ],
-      "last_updated": "2026-12-31T19:58:50Z"
+      "last_updated": "2027-01-01T07:15:33Z"
     },
     "IT": {
       "country_code": "IT",
@@ -1173,7 +1173,7 @@
           "value_score": 77
         }
       ],
-      "last_updated": "2026-12-31T19:58:50Z"
+      "last_updated": "2027-01-01T07:15:33Z"
     },
     "VN": {
       "country_code": "VN",
@@ -1340,7 +1340,7 @@
           "value_score": 73
         }
       ],
-      "last_updated": "2026-12-31T19:58:50Z"
+      "last_updated": "2027-01-01T07:15:33Z"
     },
     "ES": {
       "country_code": "ES",
@@ -1507,7 +1507,7 @@
           "value_score": 77
         }
       ],
-      "last_updated": "2026-12-31T19:58:50Z"
+      "last_updated": "2027-01-01T07:15:33Z"
     },
     "FR": {
       "country_code": "FR",
@@ -1674,7 +1674,7 @@
           "value_score": 79
         }
       ],
-      "last_updated": "2026-12-31T19:58:50Z"
+      "last_updated": "2027-01-01T07:15:33Z"
     }
   }
 }
