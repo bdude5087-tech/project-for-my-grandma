@@ -1,8 +1,8 @@
 {
   "meta": {
     "source": "meisim_usa_api",
-    "last_updated": "2027-01-01T07:15:33Z",
-    "plan_count": 452
+    "last_updated": "2027-01-01T20:04:04Z",
+    "plan_count": 448
   },
   "providers": [
     {
@@ -592,7 +592,7 @@
     {
       "name": "Sparks",
       "logo": "https://meisimusa-backend.vercel.app/img/logo/d012f843ac652c615d80228c",
-      "plan_count": 84,
+      "plan_count": 80,
       "country_codes": [
         "AD",
         "AE",
@@ -615,7 +615,6 @@
         "BJ",
         "BN",
         "BO",
-        "BQ",
         "BR",
         "BS",
         "BW",
@@ -707,7 +706,6 @@
         "MZ",
         "NE",
         "NG",
-        "NI",
         "NL",
         "NO",
         "NP",
@@ -734,7 +732,6 @@
         "SL",
         "SM",
         "SN",
-        "SV",
         "TC",
         "TD",
         "TH",
