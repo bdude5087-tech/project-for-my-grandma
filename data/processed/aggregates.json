@@ -1,8 +1,8 @@
 {
   "meta": {
     "source": "meisim_usa_api",
-    "last_updated": "2027-01-01T20:04:04Z",
-    "plan_count": 448
+    "last_updated": "2027-01-02T06:46:57Z",
+    "plan_count": 439
   },
   "aggregates": {
     "JP": {
@@ -171,11 +171,11 @@
           "value_score": 71
         }
       ],
-      "last_updated": "2027-01-01T20:04:04Z"
+      "last_updated": "2027-01-02T06:46:57Z"
     },
     "US": {
       "country_code": "US",
-      "plan_count": 124,
+      "plan_count": 115,
       "provider_count": 7,
       "provider_names": [
         "3",
@@ -209,8 +209,8 @@
         "network": "4G"
       },
       "best_value_score": 94,
-      "median_price_per_gb": 2.8,
-      "avg_price_per_gb": 3.36,
+      "median_price_per_gb": 2.75,
+      "avg_price_per_gb": 2.92,
       "price_range": {
         "min": 2.99,
         "max": 288.0
@@ -337,7 +337,7 @@
           "value_score": 73
         }
       ],
-      "last_updated": "2027-01-01T20:04:04Z"
+      "last_updated": "2027-01-02T06:46:57Z"
     },
     "IN": {
       "country_code": "IN",
@@ -504,7 +504,7 @@
           "value_score": 71
         }
       ],
-      "last_updated": "2027-01-01T20:04:04Z"
+      "last_updated": "2027-01-02T06:46:57Z"
     },
     "TH": {
       "country_code": "TH",
@@ -671,7 +671,7 @@
           "value_score": 73
         }
       ],
-      "last_updated": "2027-01-01T20:04:04Z"
+      "last_updated": "2027-01-02T06:46:57Z"
     },
     "MX": {
       "country_code": "MX",
@@ -839,7 +839,7 @@
           "value_score": 67
         }
       ],
-      "last_updated": "2027-01-01T20:04:04Z"
+      "last_updated": "2027-01-02T06:46:57Z"
     },
     "GB": {
       "country_code": "GB",
@@ -1006,7 +1006,7 @@
           "value_score": 77
         }
       ],
-      "last_updated": "2027-01-01T20:04:04Z"
+      "last_updated": "2027-01-02T06:46:57Z"
     },
     "IT": {
       "country_code": "IT",
@@ -1173,7 +1173,7 @@
           "value_score": 77
         }
       ],
-      "last_updated": "2027-01-01T20:04:04Z"
+      "last_updated": "2027-01-02T06:46:57Z"
     },
     "VN": {
       "country_code": "VN",
@@ -1340,7 +1340,7 @@
           "value_score": 73
         }
       ],
-      "last_updated": "2027-01-01T20:04:04Z"
+      "last_updated": "2027-01-02T06:46:57Z"
     },
     "ES": {
       "country_code": "ES",
@@ -1507,7 +1507,7 @@
           "value_score": 77
         }
       ],
-      "last_updated": "2027-01-01T20:04:04Z"
+      "last_updated": "2027-01-02T06:46:57Z"
     },
     "FR": {
       "country_code": "FR",
@@ -1674,7 +1674,7 @@
           "value_score": 79
         }
       ],
-      "last_updated": "2027-01-01T20:04:04Z"
+      "last_updated": "2027-01-02T06:46:57Z"
     }
   }
 }

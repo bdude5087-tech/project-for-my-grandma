@@ -1,8 +1,8 @@
 {
   "meta": {
     "source": "meisim_usa_api",
-    "last_updated": "2027-01-01T20:04:04Z",
-    "plan_count": 448
+    "last_updated": "2027-01-02T06:46:57Z",
+    "plan_count": 439
   },
   "destinations": [
     {
@@ -1412,7 +1412,7 @@
       "name": "United States",
       "slug": "usa",
       "url_name": "USA",
-      "plan_count": 124,
+      "plan_count": 115,
       "provider_count": 7,
       "cheapest_price": 2.99,
       "plans": [
@@ -1612,32 +1612,6 @@
           "value_score": 71
         },
         {
-          "plan_name": "Lycamobile · $15 international Plan",
-          "provider": "MeiSIM",
-          "price": 15.0,
-          "currency": "USD",
-          "data_gb": null,
-          "unlimited": true,
-          "price_per_gb": null,
-          "validity_days": 30,
-          "network": "Unknown",
-          "hotspot": false,
-          "value_score": 70
-        },
-        {
-          "plan_name": "Lycamobile · $19 Unlimited International Plan",
-          "provider": "MeiSIM",
-          "price": 19.0,
-          "currency": "USD",
-          "data_gb": null,
-          "unlimited": true,
-          "price_per_gb": null,
-          "validity_days": 30,
-          "network": "Unknown",
-          "hotspot": false,
-          "value_score": 70
-        },
-        {
           "plan_name": "USA 25 GB",
           "provider": "NextLink",
           "price": 19.99,
@@ -1648,19 +1622,6 @@
           "validity_days": 30,
           "network": "5G",
           "hotspot": true,
-          "value_score": 70
-        },
-        {
-          "plan_name": "Lycamobile · $23 Unlimited International Plan",
-          "provider": "MeiSIM",
-          "price": 23.0,
-          "currency": "USD",
-          "data_gb": null,
-          "unlimited": true,
-          "price_per_gb": null,
-          "validity_days": 30,
-          "network": "Unknown",
-          "hotspot": false,
           "value_score": 70
         },
         {
@@ -1677,45 +1638,6 @@
           "value_score": 70
         },
         {
-          "plan_name": "Lycamobile · $29 Unlimited International Plan",
-          "provider": "MeiSIM",
-          "price": 29.0,
-          "currency": "USD",
-          "data_gb": null,
-          "unlimited": true,
-          "price_per_gb": null,
-          "validity_days": 30,
-          "network": "Unknown",
-          "hotspot": false,
-          "value_score": 70
-        },
-        {
-          "plan_name": "Lycamobile · $33 High Data Plan",
-          "provider": "MeiSIM",
-          "price": 33.0,
-          "currency": "USD",
-          "data_gb": null,
-          "unlimited": true,
-          "price_per_gb": null,
-          "validity_days": 30,
-          "network": "Unknown",
-          "hotspot": false,
-          "value_score": 70
-        },
-        {
-          "plan_name": "Lycamobile · $39 Unlimited International Plan",
-          "provider": "MeiSIM",
-          "price": 39.0,
-          "currency": "USD",
-          "data_gb": null,
-          "unlimited": true,
-          "price_per_gb": null,
-          "validity_days": 30,
-          "network": "Unknown",
-          "hotspot": false,
-          "value_score": 70
-        },
-        {
           "plan_name": "Global 13 GB Yearly",
           "provider": "3",
           "price": 41.99,
@@ -1726,32 +1648,6 @@
           "validity_days": 365,
           "network": "4G",
           "hotspot": true,
-          "value_score": 70
-        },
-        {
-          "plan_name": "Lycamobile · $49 High Data Plan",
-          "provider": "MeiSIM",
-          "price": 49.0,
-          "currency": "USD",
-          "data_gb": null,
-          "unlimited": true,
-          "price_per_gb": null,
-          "validity_days": 30,
-          "network": "Unknown",
-          "hotspot": false,
-          "value_score": 70
-        },
-        {
-          "plan_name": "Lycamobile · $59 Unlimited International Plan",
-          "provider": "MeiSIM",
-          "price": 59.0,
-          "currency": "USD",
-          "data_gb": null,
-          "unlimited": true,
-          "price_per_gb": null,
-          "validity_days": 30,
-          "network": "Unknown",
-          "hotspot": false,
           "value_score": 70
         },
         {
@@ -3014,19 +2910,6 @@
           "network": "Unknown",
           "hotspot": false,
           "value_score": 39
-        },
-        {
-          "plan_name": "Lycamobile · $10-300 MB + 3000 mins&sms-national",
-          "provider": "MeiSIM",
-          "price": 15.0,
-          "currency": "USD",
-          "data_gb": 0.29296875,
-          "unlimited": false,
-          "price_per_gb": 51.2,
-          "validity_days": 30,
-          "network": "Unknown",
-          "hotspot": false,
-          "value_score": 10
         }
       ]
     },
